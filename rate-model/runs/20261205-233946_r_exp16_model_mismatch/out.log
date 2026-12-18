@@ -1,0 +1,27 @@
+[run] config=r_exp16_model_mismatch.py kind=r_exp16_model_mismatch run_dir=runs/20261205-233946_r_exp16_model_mismatch smoke=False
+n_links=3 mismatch=length_scale=0.5       scalar= 56.3%  geom=  0.0%  direct=  0.0%  (23.5s elapsed)
+n_links=3 mismatch=length_scale=0.75      scalar= 56.3%  geom=  0.0%  direct=  0.0%  (44.9s elapsed)
+n_links=3 mismatch=length_scale=0.9       scalar= 56.3%  geom= 38.7%  direct=  0.0%  (64.4s elapsed)
+n_links=3 mismatch=length_scale=1.1       scalar= 56.3%  geom=  7.9%  direct=  0.8%  (85.4s elapsed)
+n_links=3 mismatch=length_scale=1.25      scalar= 56.3%  geom= 10.2%  direct=  0.0%  (106.1s elapsed)
+n_links=3 mismatch=length_scale=1.5       scalar= 56.3%  geom=  7.0%  direct=  0.0%  (126.9s elapsed)
+n_links=3 mismatch=angle_offset=-0.3      scalar= 56.3%  geom=  0.0%  direct=  0.0%  (148.3s elapsed)
+n_links=3 mismatch=angle_offset=-0.1      scalar= 56.3%  geom=  2.1%  direct=  0.0%  (169.5s elapsed)
+n_links=3 mismatch=angle_offset=0.1       scalar= 56.3%  geom=  2.5%  direct=  0.0%  (190.4s elapsed)
+n_links=3 mismatch=angle_offset=0.3       scalar= 56.3%  geom=  0.0%  direct=  0.0%  (210.1s elapsed)
+n_links=3 mismatch=true                   scalar= 56.3%  geom= 28.6%  direct= 98.3%  (228.1s elapsed)
+n_links=5 mismatch=length_scale=0.5       scalar=  6.7%  geom=  0.0%  direct=  0.0%  (257.7s elapsed)
+n_links=5 mismatch=length_scale=0.75      scalar=  6.7%  geom=  0.0%  direct=  0.0%  (279.5s elapsed)
+n_links=5 mismatch=length_scale=0.9       scalar=  6.7%  geom= 22.0%  direct=  0.0%  (300.3s elapsed)
+n_links=5 mismatch=length_scale=1.1       scalar=  6.7%  geom=  2.5%  direct=  0.6%  (321.8s elapsed)
+n_links=5 mismatch=length_scale=1.25      scalar=  6.7%  geom=  0.7%  direct=  0.3%  (343.4s elapsed)
+n_links=5 mismatch=length_scale=1.5       scalar=  6.7%  geom=  0.2%  direct=  0.1%  (365.1s elapsed)
+n_links=5 mismatch=angle_offset=-0.3      scalar=  6.7%  geom=  0.0%  direct=  0.0%  (386.8s elapsed)
+n_links=5 mismatch=angle_offset=-0.1      scalar=  6.7%  geom=  2.4%  direct=  0.0%  (408.3s elapsed)
+n_links=5 mismatch=angle_offset=0.1       scalar=  6.7%  geom= 12.7%  direct=  0.0%  (429.5s elapsed)
+n_links=5 mismatch=angle_offset=0.3       scalar=  6.7%  geom=  0.0%  direct=  0.0%  (451.2s elapsed)
+n_links=5 mismatch=true                   scalar=  6.7%  geom= 39.1%  direct= 56.2%  (470.9s elapsed)
+
+total wall time: 470.9s
+
+[run] total wall time: 470.9s

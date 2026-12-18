@@ -1,0 +1,21 @@
+[run] config=rate_scaling.py kind=credit_scaling run_dir=runs/20261202-232747_rate_scaling smoke=False
+n_links=2 variant=          intended  frozen_succ= 68.9%(+/-38.8)  frozen_d=0.0931  tail_succ= 61.0%  [done]
+n_links=2 variant=            vector  frozen_succ= 53.8%(+/- 4.5)  frozen_d=0.5550  tail_succ= 53.9%  [done]
+n_links=2 variant=       vector_pinv  frozen_succ=  5.3%(+/- 5.5)  frozen_d=0.9966  tail_succ=  7.2%  [done]
+n_links=3 variant=          intended  frozen_succ= 56.3%(+/-46.2)  frozen_d=0.0949  tail_succ= 62.7%  [done]
+n_links=3 variant=            vector  frozen_succ= 28.6%(+/-16.2)  frozen_d=0.1961  tail_succ= 24.3%  [done]
+n_links=3 variant=       vector_pinv  frozen_succ= 11.4%(+/-14.7)  frozen_d=0.8641  tail_succ= 10.7%  [done]
+n_links=4 variant=          intended  frozen_succ= 12.9%(+/-17.4)  frozen_d=1.0497  tail_succ= 26.7%  [done]
+n_links=4 variant=            vector  frozen_succ= 33.8%(+/-15.2)  frozen_d=0.5099  tail_succ= 36.5%  [done]
+n_links=4 variant=       vector_pinv  frozen_succ= 12.6%(+/-15.1)  frozen_d=0.6270  tail_succ= 14.2%  [done]
+n_links=5 variant=          intended  frozen_succ=  6.7%(+/- 9.8)  frozen_d=2.3830  tail_succ=  5.5%  [done]
+n_links=5 variant=            vector  frozen_succ= 39.1%(+/-14.8)  frozen_d=0.3295  tail_succ= 36.1%  [done]
+n_links=5 variant=       vector_pinv  frozen_succ= 29.9%(+/-12.1)  frozen_d=0.3593  tail_succ= 31.4%  [done]
+n_links=6 variant=          intended  frozen_succ=  0.7%(+/- 0.8)  frozen_d=3.0258  tail_succ=  1.7%  [done]
+n_links=6 variant=            vector  frozen_succ= 27.4%(+/-15.1)  frozen_d=0.4185  tail_succ= 26.3%  [done]
+n_links=6 variant=       vector_pinv  frozen_succ= 22.5%(+/-16.4)  frozen_d=0.7500  tail_succ= 24.3%  [done]
+
+gap (vector-scalar) at n_links=2: -15.1
+gap (vector-scalar) at n_links=6: 26.7
+
+[run] total wall time: 181.6s

@@ -1,0 +1,10 @@
+[run] config=r_exp8_action_noise_only.py kind=r_exp8_action_noise_only run_dir=runs/20261205-233958_r_exp8_action_noise_only smoke=False
+n_links=2 variant=action_only  frozen_succ= 55.4% held=0.065  (10.2s elapsed)
+n_links=3 variant=action_only  frozen_succ= 18.1% held=0.171  (22.5s elapsed)
+n_links=4 variant=action_only  frozen_succ= 61.7% held=0.118  (34.7s elapsed)
+n_links=5 variant=action_only  frozen_succ= 49.2% held=0.143  (47.5s elapsed)
+n_links=6 variant=action_only  frozen_succ= 40.2% held=0.128  (61.3s elapsed)
+
+total wall time: 61.3s
+
+[run] total wall time: 61.3s

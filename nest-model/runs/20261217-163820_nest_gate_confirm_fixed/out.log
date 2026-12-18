@@ -1,0 +1,52 @@
+
+             -- N E S T --
+
+ Copyright (C) 2004 The NEST Initiative
+
+ Version: 3.10.0
+ Built  : Jun 10 2026 07:01:20
+
+ This program is provided AS IS and comes with NO WARRANTY.
+ See the file LICENSE for details.
+
+ Problems or suggestions?
+   Visit https://www.nest-simulator.org
+
+ Type 'nest.help()' to find out more about NEST.
+
+  [baseline] scalar tail_succ=0.000 tail_d=1.1834  ({'w_init': 150.0, 'dopsyn_a_plus': 0.05, 'adopsyn_a_minus': 0.05, 'reward_scale': 400.0})
+  [w_init=80] scalar tail_succ=0.000 tail_d=1.2320  ({'w_init': 80.0, 'dopsyn_a_plus': 0.05, 'adopsyn_a_minus': 0.05, 'reward_scale': 400.0})
+  [w_init=250] scalar tail_succ=0.000 tail_d=1.2603  ({'w_init': 250.0, 'dopsyn_a_plus': 0.05, 'adopsyn_a_minus': 0.05, 'reward_scale': 400.0})
+  [a_rate=0.02] scalar tail_succ=0.000 tail_d=1.2368  ({'w_init': 150.0, 'dopsyn_a_plus': 0.02, 'adopsyn_a_minus': 0.02, 'reward_scale': 400.0})
+  [a_rate=0.15] scalar tail_succ=0.000 tail_d=1.2473  ({'w_init': 150.0, 'dopsyn_a_plus': 0.15, 'adopsyn_a_minus': 0.15, 'reward_scale': 400.0})
+  [reward_scale=150] scalar tail_succ=0.000 tail_d=1.1951  ({'w_init': 150.0, 'dopsyn_a_plus': 0.05, 'adopsyn_a_minus': 0.05, 'reward_scale': 150.0})
+  [reward_scale=800] scalar tail_succ=0.000 tail_d=1.2367  ({'w_init': 150.0, 'dopsyn_a_plus': 0.05, 'adopsyn_a_minus': 0.05, 'reward_scale': 800.0})
+
+best single-factor setting: baseline ({'w_init': 150.0, 'dopsyn_a_plus': 0.05, 'adopsyn_a_minus': 0.05, 'reward_scale': 400.0}) tail_succ=0.000
+calibration wall time: 1056.3s
+
+confirming best setting on BOTH conditions, same scale as the gate (600 episodes, 10 seeds)...
+  [scalar] seed=1 tail_succ=0.000 peak_succ=0.017 held=False tail_d=1.2268
+  [scalar] seed=2 tail_succ=0.000 peak_succ=0.000 held=False tail_d=1.2104
+  [scalar] seed=3 tail_succ=0.000 peak_succ=0.000 held=False tail_d=1.2233
+  [scalar] seed=4 tail_succ=0.000 peak_succ=0.017 held=False tail_d=1.2145
+  [scalar] seed=5 tail_succ=0.000 peak_succ=0.008 held=False tail_d=1.2141
+  [scalar] seed=6 tail_succ=0.000 peak_succ=0.017 held=False tail_d=1.2088
+  [scalar] seed=7 tail_succ=0.000 peak_succ=0.000 held=False tail_d=1.2091
+  [scalar] seed=8 tail_succ=0.000 peak_succ=0.000 held=False tail_d=1.2719
+  [scalar] seed=9 tail_succ=0.000 peak_succ=0.058 held=False tail_d=1.2415
+  [scalar] seed=10 tail_succ=0.000 peak_succ=0.000 held=False tail_d=1.2105
+scalar: mean_tail_succ=0.0% mean_peak_succ=1.2% held=0/10
+  [vector] seed=1 tail_succ=0.125 peak_succ=0.125 held=True tail_d=0.9947
+  [vector] seed=2 tail_succ=0.100 peak_succ=0.192 held=True tail_d=1.0188
+  [vector] seed=3 tail_succ=0.117 peak_succ=0.150 held=True tail_d=1.0116
+  [vector] seed=4 tail_succ=0.175 peak_succ=0.175 held=True tail_d=0.9514
+  [vector] seed=5 tail_succ=0.058 peak_succ=0.183 held=False tail_d=1.0852
+  [vector] seed=6 tail_succ=0.100 peak_succ=0.175 held=True tail_d=1.0295
+  [vector] seed=7 tail_succ=0.083 peak_succ=0.142 held=True tail_d=1.0479
+  [vector] seed=8 tail_succ=0.117 peak_succ=0.158 held=True tail_d=1.0153
+  [vector] seed=9 tail_succ=0.083 peak_succ=0.142 held=True tail_d=1.0448
+  [vector] seed=10 tail_succ=0.117 peak_succ=0.200 held=True tail_d=1.0088
+vector: mean_tail_succ=10.8% mean_peak_succ=16.4% held=9/10
+
+total wall time: 38105.9s

@@ -1,0 +1,15 @@
+[run] config=r_exp23_shuffled_credit_deterministic.py kind=r_exp23_shuffled_credit_deterministic run_dir=runs/20261207-171523_r_exp23_shuffled_credit_deterministic smoke=False
+n_links=2 method=geometric_correct_deterministic    succ= 53.9%  (19.6s elapsed)
+n_links=2 method=geometric_shuffled_deterministic   succ=  0.0%  (19.6s elapsed)
+n_links=3 method=geometric_correct_deterministic    succ= 19.2%  (41.3s elapsed)
+n_links=3 method=geometric_shuffled_deterministic   succ=  4.2%  (41.3s elapsed)
+n_links=4 method=geometric_correct_deterministic    succ= 52.7%  (62.9s elapsed)
+n_links=4 method=geometric_shuffled_deterministic   succ=  4.6%  (62.9s elapsed)
+n_links=5 method=geometric_correct_deterministic    succ= 49.7%  (85.2s elapsed)
+n_links=5 method=geometric_shuffled_deterministic   succ=  2.0%  (85.2s elapsed)
+n_links=6 method=geometric_correct_deterministic    succ= 44.5%  (107.5s elapsed)
+n_links=6 method=geometric_shuffled_deterministic   succ=  2.9%  (107.5s elapsed)
+
+total wall time: 107.5s
+
+[run] total wall time: 107.5s

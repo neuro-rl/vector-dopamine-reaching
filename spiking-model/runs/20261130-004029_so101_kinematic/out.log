@@ -1,0 +1,37 @@
+[run] config=so101_kinematic.py kind=so101_kinematic_spiking run_dir=runs/20261130-004029_so101_kinematic smoke=False
+  [calib scalar] eta=1e-05: last-20%-tail succ=0.000
+  [calib scalar] eta=3e-05: last-20%-tail succ=0.000
+  [calib scalar] eta=0.0001: last-20%-tail succ=0.000
+  [calib scalar] eta=0.0003: last-20%-tail succ=0.000
+  [calib scalar] eta=0.001: last-20%-tail succ=0.000
+[calib] scalar: chosen eta=1e-05
+  [calib vector] eta=1e-07: last-20%-tail succ=0.000
+  [calib vector] eta=3e-07: last-20%-tail succ=0.000
+  [calib vector] eta=1e-06: last-20%-tail succ=0.000
+  [calib vector] eta=3e-06: last-20%-tail succ=0.000
+  [calib vector] eta=1e-05: last-20%-tail succ=0.000
+[calib] vector: chosen eta=1e-07
+  [scalar] seed=0 tail_succ=0.000 tail_d_mm=245.3  EVAL succ=0.000 d_mm=245.3
+  [scalar] seed=1 tail_succ=0.000 tail_d_mm=572.1  EVAL succ=0.000 d_mm=572.1
+  [scalar] seed=2 tail_succ=0.000 tail_d_mm=378.2  EVAL succ=0.005 d_mm=376.7
+  [scalar] seed=3 tail_succ=0.000 tail_d_mm=307.6  EVAL succ=0.000 d_mm=305.1
+  [scalar] seed=4 tail_succ=0.000 tail_d_mm=523.2  EVAL succ=0.000 d_mm=531.9
+  [scalar] seed=5 tail_succ=0.000 tail_d_mm=371.6  EVAL succ=0.000 d_mm=360.0
+  [scalar] seed=6 tail_succ=0.000 tail_d_mm=358.3  EVAL succ=0.000 d_mm=359.9
+  [scalar] seed=7 tail_succ=0.000 tail_d_mm=351.0  EVAL succ=0.000 d_mm=352.5
+  [scalar] seed=8 tail_succ=0.000 tail_d_mm=450.0  EVAL succ=0.000 d_mm=443.7
+  [scalar] seed=9 tail_succ=0.000 tail_d_mm=374.7  EVAL succ=0.000 d_mm=367.0
+scalar: eta=1e-05 tail_succ=0.000 tail_d_mm=393.2  EVAL_succ=0.001 EVAL_d_mm=391.4 (10 seeds)
+  [vector] seed=0 tail_succ=0.000 tail_d_mm=245.3  EVAL succ=0.000 d_mm=245.3
+  [vector] seed=1 tail_succ=0.030 tail_d_mm=241.0  EVAL succ=0.040 d_mm=283.3
+  [vector] seed=2 tail_succ=0.020 tail_d_mm=369.7  EVAL succ=0.000 d_mm=376.9
+  [vector] seed=3 tail_succ=0.000 tail_d_mm=303.1  EVAL succ=0.000 d_mm=292.2
+  [vector] seed=4 tail_succ=0.000 tail_d_mm=281.3  EVAL succ=0.000 d_mm=287.3
+  [vector] seed=5 tail_succ=0.000 tail_d_mm=250.9  EVAL succ=0.000 d_mm=252.9
+  [vector] seed=6 tail_succ=0.000 tail_d_mm=395.0  EVAL succ=0.000 d_mm=395.3
+  [vector] seed=7 tail_succ=0.000 tail_d_mm=297.6  EVAL succ=0.000 d_mm=267.1
+  [vector] seed=8 tail_succ=0.000 tail_d_mm=132.6  EVAL succ=0.000 d_mm=118.6
+  [vector] seed=9 tail_succ=0.020 tail_d_mm=125.1  EVAL succ=0.000 d_mm=158.2
+vector: eta=1e-07 tail_succ=0.007 tail_d_mm=264.2  EVAL_succ=0.004 EVAL_d_mm=267.7 (10 seeds)
+
+[run] total wall time: 487.1s

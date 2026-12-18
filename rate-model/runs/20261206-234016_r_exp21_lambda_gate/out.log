@@ -1,0 +1,57 @@
+[run] config=r_exp21_lambda_gate.py kind=r_exp21_lambda_gate run_dir=runs/20261206-234016_r_exp21_lambda_gate smoke=False
+=== Part 1: E[G]=1, Var[G]=2*lambda^2 (Monte Carlo, 2e6 samples) ===
+  lambda=0.00  mean(G)=1.00000  var(G)=0.00000 (predicted 0.00000)
+  lambda=0.10  mean(G)=0.99997  var(G)=0.02002 (predicted 0.02000)
+  lambda=0.25  mean(G)=0.99991  var(G)=0.12511 (predicted 0.12500)
+  lambda=0.50  mean(G)=0.99983  var(G)=0.50045 (predicted 0.50000)
+  lambda=0.75  mean(G)=0.99974  var(G)=1.12602 (predicted 1.12500)
+  lambda=1.00  mean(G)=0.99966  var(G)=2.00181 (predicted 2.00000)
+[Part 1 coupling fact] verified by reading train.py/credit.py: the xi inside VectorCredit's squared gate IS the same draw used to form the executed action a=clip(mu+xi) -- coupled, not a separately drawn noise. See this module's own docstring for the exact call-path evidence.
+
+=== Part 2: lambda dose-response ===
+n_links=3 lambda=0.00  dist=0.1083 succ= 39.1%  gate_var=0.000  (34.9s elapsed)
+n_links=3 lambda=0.10  dist=0.1139 succ= 37.5%  gate_var=0.020  (69.4s elapsed)
+n_links=3 lambda=0.25  dist=0.1108 succ= 37.1%  gate_var=0.125  (103.8s elapsed)
+n_links=3 lambda=0.50  dist=0.1123 succ= 39.9%  gate_var=0.499  (137.9s elapsed)
+n_links=3 lambda=0.75  dist=0.1211 succ= 39.2%  gate_var=1.121  (171.9s elapsed)
+n_links=3 lambda=1.00  dist=0.1288 succ= 39.2%  gate_var=1.995  (205.9s elapsed)
+n_links=4 lambda=0.00  dist=0.0981 succ= 83.3%  gate_var=0.000  (237.0s elapsed)
+n_links=4 lambda=0.10  dist=0.0986 succ= 86.7%  gate_var=0.020  (267.9s elapsed)
+n_links=4 lambda=0.25  dist=0.0918 succ= 77.8%  gate_var=0.125  (299.7s elapsed)
+n_links=4 lambda=0.50  dist=0.1079 succ= 74.4%  gate_var=0.498  (332.3s elapsed)
+n_links=4 lambda=0.75  dist=0.1404 succ= 69.5%  gate_var=1.122  (365.2s elapsed)
+n_links=4 lambda=1.00  dist=0.1683 succ= 67.8%  gate_var=1.993  (398.4s elapsed)
+n_links=5 lambda=0.00  dist=0.0395 succ= 94.0%  gate_var=0.000  (426.6s elapsed)
+n_links=5 lambda=0.10  dist=0.0394 succ= 94.2%  gate_var=0.020  (454.8s elapsed)
+n_links=5 lambda=0.25  dist=0.0537 succ= 90.6%  gate_var=0.125  (483.8s elapsed)
+n_links=5 lambda=0.50  dist=0.0673 succ= 88.0%  gate_var=0.498  (513.5s elapsed)
+n_links=5 lambda=0.75  dist=0.0586 succ= 90.3%  gate_var=1.122  (543.7s elapsed)
+n_links=5 lambda=1.00  dist=0.1032 succ= 81.0%  gate_var=1.995  (575.6s elapsed)
+n_links=6 lambda=0.00  dist=0.0490 succ= 93.9%  gate_var=0.000  (604.3s elapsed)
+n_links=6 lambda=0.10  dist=0.0581 succ= 91.8%  gate_var=0.020  (633.0s elapsed)
+n_links=6 lambda=0.25  dist=0.0662 succ= 93.8%  gate_var=0.125  (662.1s elapsed)
+n_links=6 lambda=0.50  dist=0.1192 succ= 84.5%  gate_var=0.499  (692.7s elapsed)
+n_links=6 lambda=0.75  dist=0.1114 succ= 83.5%  gate_var=1.123  (724.6s elapsed)
+n_links=6 lambda=1.00  dist=0.1244 succ= 81.3%  gate_var=1.995  (757.1s elapsed)
+
+=== Part 3: gate shape controls (lambda=1 variance, n in {4,5}) ===
+n_links=4 gate_type=coupled_chi2  dist=0.1683 succ= 67.8%  gate_var=1.993  (790.2s elapsed)
+n_links=4 gate_type=indep_chi2    dist=0.1342 succ= 69.4%  gate_var=2.007  (822.6s elapsed)
+n_links=4 gate_type=bernoulli     dist=0.1463 succ= 67.0%  gate_var=1.999  (855.5s elapsed)
+n_links=5 gate_type=coupled_chi2  dist=0.1032 succ= 81.0%  gate_var=1.995  (887.3s elapsed)
+n_links=5 gate_type=indep_chi2    dist=0.0755 succ= 84.5%  gate_var=2.007  (918.0s elapsed)
+n_links=5 gate_type=bernoulli     dist=0.1250 succ= 73.2%  gate_var=1.999  (949.9s elapsed)
+
+=== Part 4: sigma robustness (lambda=1, n in {4,5}) ===
+n_links=4 sigma=0.1    dist=0.1746 succ= 65.7%  gate_var=1.994  (983.3s elapsed)
+n_links=4 sigma=0.2    dist=0.1543 succ= 61.4%  gate_var=1.995  (1016.9s elapsed)
+n_links=4 sigma=0.4    dist=0.1683 succ= 67.8%  gate_var=1.993  (1050.0s elapsed)
+n_links=4 sigma=0.8    dist=0.1337 succ= 70.6%  gate_var=1.993  (1083.2s elapsed)
+n_links=5 sigma=0.1    dist=0.0855 succ= 82.4%  gate_var=1.995  (1114.6s elapsed)
+n_links=5 sigma=0.2    dist=0.1139 succ= 76.7%  gate_var=1.996  (1147.1s elapsed)
+n_links=5 sigma=0.4    dist=0.1032 succ= 81.0%  gate_var=1.995  (1179.1s elapsed)
+n_links=5 sigma=0.8    dist=0.0674 succ= 88.5%  gate_var=1.997  (1210.1s elapsed)
+
+total wall time: 1210.1s
+
+[run] total wall time: 1210.1s

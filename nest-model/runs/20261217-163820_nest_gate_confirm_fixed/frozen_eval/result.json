@@ -1,0 +1,382 @@
+[
+  {
+    "checkpoint": "scalar_seed1.npz",
+    "credit_variant": "scalar",
+    "train_seed": 1,
+    "eval_seed": 901,
+    "n_episodes": 200,
+    "frozen_succ": 0.0,
+    "mean_d": 1.1771308924600858,
+    "sem_d": 0.006874615322311758,
+    "verify": {
+      "max_abs_weight_change": {
+        "dopsyn_j0": 0.0,
+        "adopsyn_j0": 0.0,
+        "dopsyn_j1": 0.0,
+        "adopsyn_j1": 0.0
+      },
+      "all_unchanged": true
+    }
+  },
+  {
+    "checkpoint": "scalar_seed10.npz",
+    "credit_variant": "scalar",
+    "train_seed": 10,
+    "eval_seed": 910,
+    "n_episodes": 200,
+    "frozen_succ": 0.0,
+    "mean_d": 1.1654290967766927,
+    "sem_d": 0.0048817000263497645,
+    "verify": {
+      "max_abs_weight_change": {
+        "dopsyn_j0": 0.0,
+        "adopsyn_j0": 0.0,
+        "dopsyn_j1": 0.0,
+        "adopsyn_j1": 0.0
+      },
+      "all_unchanged": true
+    }
+  },
+  {
+    "checkpoint": "scalar_seed2.npz",
+    "credit_variant": "scalar",
+    "train_seed": 2,
+    "eval_seed": 902,
+    "n_episodes": 200,
+    "frozen_succ": 0.0,
+    "mean_d": 1.1664170854728935,
+    "sem_d": 0.005756611341679256,
+    "verify": {
+      "max_abs_weight_change": {
+        "dopsyn_j0": 0.0,
+        "adopsyn_j0": 0.0,
+        "dopsyn_j1": 0.0,
+        "adopsyn_j1": 0.0
+      },
+      "all_unchanged": true
+    }
+  },
+  {
+    "checkpoint": "scalar_seed3.npz",
+    "credit_variant": "scalar",
+    "train_seed": 3,
+    "eval_seed": 903,
+    "n_episodes": 200,
+    "frozen_succ": 0.0,
+    "mean_d": 1.2336025535493402,
+    "sem_d": 0.010471869404640493,
+    "verify": {
+      "max_abs_weight_change": {
+        "dopsyn_j0": 0.0,
+        "adopsyn_j0": 0.0,
+        "dopsyn_j1": 0.0,
+        "adopsyn_j1": 0.0
+      },
+      "all_unchanged": true
+    }
+  },
+  {
+    "checkpoint": "scalar_seed4.npz",
+    "credit_variant": "scalar",
+    "train_seed": 4,
+    "eval_seed": 904,
+    "n_episodes": 200,
+    "frozen_succ": 0.0,
+    "mean_d": 1.205175106167887,
+    "sem_d": 0.008353919157631088,
+    "verify": {
+      "max_abs_weight_change": {
+        "dopsyn_j0": 0.0,
+        "adopsyn_j0": 0.0,
+        "dopsyn_j1": 0.0,
+        "adopsyn_j1": 0.0
+      },
+      "all_unchanged": true
+    }
+  },
+  {
+    "checkpoint": "scalar_seed5.npz",
+    "credit_variant": "scalar",
+    "train_seed": 5,
+    "eval_seed": 905,
+    "n_episodes": 200,
+    "frozen_succ": 0.0,
+    "mean_d": 1.2738699889615182,
+    "sem_d": 0.006366494729739975,
+    "verify": {
+      "max_abs_weight_change": {
+        "dopsyn_j0": 0.0,
+        "adopsyn_j0": 0.0,
+        "dopsyn_j1": 0.0,
+        "adopsyn_j1": 0.0
+      },
+      "all_unchanged": true
+    }
+  },
+  {
+    "checkpoint": "scalar_seed6.npz",
+    "credit_variant": "scalar",
+    "train_seed": 6,
+    "eval_seed": 906,
+    "n_episodes": 200,
+    "frozen_succ": 0.0,
+    "mean_d": 1.2091206280544553,
+    "sem_d": 0.009316323061729088,
+    "verify": {
+      "max_abs_weight_change": {
+        "dopsyn_j0": 0.0,
+        "adopsyn_j0": 0.0,
+        "dopsyn_j1": 0.0,
+        "adopsyn_j1": 0.0
+      },
+      "all_unchanged": true
+    }
+  },
+  {
+    "checkpoint": "scalar_seed7.npz",
+    "credit_variant": "scalar",
+    "train_seed": 7,
+    "eval_seed": 907,
+    "n_episodes": 200,
+    "frozen_succ": 0.0,
+    "mean_d": 1.2075143128598738,
+    "sem_d": 0.006130031838050715,
+    "verify": {
+      "max_abs_weight_change": {
+        "dopsyn_j0": 0.0,
+        "adopsyn_j0": 0.0,
+        "dopsyn_j1": 0.0,
+        "adopsyn_j1": 0.0
+      },
+      "all_unchanged": true
+    }
+  },
+  {
+    "checkpoint": "scalar_seed8.npz",
+    "credit_variant": "scalar",
+    "train_seed": 8,
+    "eval_seed": 908,
+    "n_episodes": 200,
+    "frozen_succ": 0.0,
+    "mean_d": 1.3542527718801214,
+    "sem_d": 0.009390241867729897,
+    "verify": {
+      "max_abs_weight_change": {
+        "dopsyn_j0": 0.0,
+        "adopsyn_j0": 0.0,
+        "dopsyn_j1": 0.0,
+        "adopsyn_j1": 0.0
+      },
+      "all_unchanged": true
+    }
+  },
+  {
+    "checkpoint": "scalar_seed9.npz",
+    "credit_variant": "scalar",
+    "train_seed": 9,
+    "eval_seed": 909,
+    "n_episodes": 200,
+    "frozen_succ": 0.0,
+    "mean_d": 1.1706897337961895,
+    "sem_d": 0.005111701072084403,
+    "verify": {
+      "max_abs_weight_change": {
+        "dopsyn_j0": 0.0,
+        "adopsyn_j0": 0.0,
+        "dopsyn_j1": 0.0,
+        "adopsyn_j1": 0.0
+      },
+      "all_unchanged": true
+    }
+  },
+  {
+    "checkpoint": "vector_seed1.npz",
+    "credit_variant": "vector",
+    "train_seed": 1,
+    "eval_seed": 901,
+    "n_episodes": 200,
+    "frozen_succ": 0.185,
+    "mean_d": 0.9344742072237345,
+    "sem_d": 0.03086554217969974,
+    "verify": {
+      "max_abs_weight_change": {
+        "dopsyn_j0": 0.0,
+        "adopsyn_j0": 0.0,
+        "dopsyn_j1": 0.0,
+        "adopsyn_j1": 0.0
+      },
+      "all_unchanged": true
+    }
+  },
+  {
+    "checkpoint": "vector_seed10.npz",
+    "credit_variant": "vector",
+    "train_seed": 10,
+    "eval_seed": 910,
+    "n_episodes": 200,
+    "frozen_succ": 0.09,
+    "mean_d": 1.053355650924951,
+    "sem_d": 0.023324798352212097,
+    "verify": {
+      "max_abs_weight_change": {
+        "dopsyn_j0": 0.0,
+        "adopsyn_j0": 0.0,
+        "dopsyn_j1": 0.0,
+        "adopsyn_j1": 0.0
+      },
+      "all_unchanged": true
+    }
+  },
+  {
+    "checkpoint": "vector_seed2.npz",
+    "credit_variant": "vector",
+    "train_seed": 2,
+    "eval_seed": 902,
+    "n_episodes": 200,
+    "frozen_succ": 0.105,
+    "mean_d": 1.0207663126119773,
+    "sem_d": 0.024507916566288975,
+    "verify": {
+      "max_abs_weight_change": {
+        "dopsyn_j0": 0.0,
+        "adopsyn_j0": 0.0,
+        "dopsyn_j1": 0.0,
+        "adopsyn_j1": 0.0
+      },
+      "all_unchanged": true
+    }
+  },
+  {
+    "checkpoint": "vector_seed3.npz",
+    "credit_variant": "vector",
+    "train_seed": 3,
+    "eval_seed": 903,
+    "n_episodes": 200,
+    "frozen_succ": 0.115,
+    "mean_d": 1.014103017077749,
+    "sem_d": 0.025499906323483743,
+    "verify": {
+      "max_abs_weight_change": {
+        "dopsyn_j0": 0.0,
+        "adopsyn_j0": 0.0,
+        "dopsyn_j1": 0.0,
+        "adopsyn_j1": 0.0
+      },
+      "all_unchanged": true
+    }
+  },
+  {
+    "checkpoint": "vector_seed4.npz",
+    "credit_variant": "vector",
+    "train_seed": 4,
+    "eval_seed": 904,
+    "n_episodes": 200,
+    "frozen_succ": 0.145,
+    "mean_d": 0.9578925431615416,
+    "sem_d": 0.027712257562927205,
+    "verify": {
+      "max_abs_weight_change": {
+        "dopsyn_j0": 0.0,
+        "adopsyn_j0": 0.0,
+        "dopsyn_j1": 0.0,
+        "adopsyn_j1": 0.0
+      },
+      "all_unchanged": true
+    }
+  },
+  {
+    "checkpoint": "vector_seed5.npz",
+    "credit_variant": "vector",
+    "train_seed": 5,
+    "eval_seed": 905,
+    "n_episodes": 200,
+    "frozen_succ": 0.11,
+    "mean_d": 1.0228798241518382,
+    "sem_d": 0.025041875027129366,
+    "verify": {
+      "max_abs_weight_change": {
+        "dopsyn_j0": 0.0,
+        "adopsyn_j0": 0.0,
+        "dopsyn_j1": 0.0,
+        "adopsyn_j1": 0.0
+      },
+      "all_unchanged": true
+    }
+  },
+  {
+    "checkpoint": "vector_seed6.npz",
+    "credit_variant": "vector",
+    "train_seed": 6,
+    "eval_seed": 906,
+    "n_episodes": 200,
+    "frozen_succ": 0.11,
+    "mean_d": 1.0233663314688837,
+    "sem_d": 0.025216647045678685,
+    "verify": {
+      "max_abs_weight_change": {
+        "dopsyn_j0": 0.0,
+        "adopsyn_j0": 0.0,
+        "dopsyn_j1": 0.0,
+        "adopsyn_j1": 0.0
+      },
+      "all_unchanged": true
+    }
+  },
+  {
+    "checkpoint": "vector_seed7.npz",
+    "credit_variant": "vector",
+    "train_seed": 7,
+    "eval_seed": 907,
+    "n_episodes": 200,
+    "frozen_succ": 0.135,
+    "mean_d": 0.9903492993055772,
+    "sem_d": 0.027125077698102105,
+    "verify": {
+      "max_abs_weight_change": {
+        "dopsyn_j0": 0.0,
+        "adopsyn_j0": 0.0,
+        "dopsyn_j1": 0.0,
+        "adopsyn_j1": 0.0
+      },
+      "all_unchanged": true
+    }
+  },
+  {
+    "checkpoint": "vector_seed8.npz",
+    "credit_variant": "vector",
+    "train_seed": 8,
+    "eval_seed": 908,
+    "n_episodes": 200,
+    "frozen_succ": 0.09,
+    "mean_d": 1.0451336346927411,
+    "sem_d": 0.023072851887578287,
+    "verify": {
+      "max_abs_weight_change": {
+        "dopsyn_j0": 0.0,
+        "adopsyn_j0": 0.0,
+        "dopsyn_j1": 0.0,
+        "adopsyn_j1": 0.0
+      },
+      "all_unchanged": true
+    }
+  },
+  {
+    "checkpoint": "vector_seed9.npz",
+    "credit_variant": "vector",
+    "train_seed": 9,
+    "eval_seed": 909,
+    "n_episodes": 200,
+    "frozen_succ": 0.1,
+    "mean_d": 1.0337924508609162,
+    "sem_d": 0.024053426754018364,
+    "verify": {
+      "max_abs_weight_change": {
+        "dopsyn_j0": 0.0,
+        "adopsyn_j0": 0.0,
+        "dopsyn_j1": 0.0,
+        "adopsyn_j1": 0.0
+      },
+      "all_unchanged": true
+    }
+  }
+]

@@ -1,0 +1,20 @@
+[run] config=r_exp7_squared_noise_ablation.py kind=r_exp7_squared_noise_ablation run_dir=runs/20261205-233954_r_exp7_squared_noise_ablation smoke=False
+n_links=2 variant=squared        frozen_succ= 53.8% held=0.064  (10.2s elapsed)
+n_links=2 variant=deterministic  frozen_succ= 53.9% held=0.064  (20.2s elapsed)
+n_links=2 variant=signed         frozen_succ=  1.2% held=0.060  (33.8s elapsed)
+n_links=3 variant=squared        frozen_succ= 28.6% held=0.151  (46.8s elapsed)
+n_links=3 variant=deterministic  frozen_succ= 19.2% held=0.202  (59.4s elapsed)
+n_links=3 variant=signed         frozen_succ=  0.0% held=nan  (73.9s elapsed)
+n_links=4 variant=squared        frozen_succ= 33.8% held=0.130  (87.3s elapsed)
+n_links=4 variant=deterministic  frozen_succ= 52.7% held=0.150  (99.6s elapsed)
+n_links=4 variant=signed         frozen_succ=  0.7% held=0.100  (114.5s elapsed)
+n_links=5 variant=squared        frozen_succ= 39.1% held=0.089  (128.6s elapsed)
+n_links=5 variant=deterministic  frozen_succ= 49.7% held=0.145  (141.1s elapsed)
+n_links=5 variant=signed         frozen_succ=  0.2% held=0.059  (156.6s elapsed)
+n_links=6 variant=squared        frozen_succ= 27.4% held=0.126  (171.7s elapsed)
+n_links=6 variant=deterministic  frozen_succ= 44.5% held=0.120  (184.7s elapsed)
+n_links=6 variant=signed         frozen_succ=  0.0% held=nan  (199.6s elapsed)
+
+total wall time: 199.6s
+
+[run] total wall time: 199.6s

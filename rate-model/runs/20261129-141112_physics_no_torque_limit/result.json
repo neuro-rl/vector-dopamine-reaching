@@ -1,0 +1,85 @@
+{
+  "config": "physics_no_torque_limit.py",
+  "kind": "physics_training",
+  "cfg": {
+    "gravity": -9.81,
+    "torque": 1000.0,
+    "pool_torque": 1.91229675,
+    "n_targets": 300,
+    "pool_seed": 12345,
+    "etas_grid": {
+      "intended": [
+        0.03,
+        0.1,
+        0.3,
+        1.0,
+        3.0,
+        10.0
+      ],
+      "vector": [
+        0.03,
+        0.1,
+        0.3,
+        1.0,
+        3.0,
+        10.0
+      ]
+    },
+    "calib_seeds": [
+      1,
+      2,
+      3
+    ],
+    "calib_episodes": 300,
+    "seeds": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109
+    ],
+    "n_episodes": 1500,
+    "n_frozen_episodes": 200,
+    "max_steps": 60,
+    "q_step": 0.08,
+    "success_radius": 0.015,
+    "sigma": 0.4,
+    "video_episodes": 6,
+    "video_dir": "runs/20261129-141112_physics_no_torque_limit/video",
+    "checkpoint_dir": "runs/20261129-141112_physics_no_torque_limit/checkpoints"
+  },
+  "results": {
+    "intended": {
+      "eta": 10.0,
+      "tail_succ": 0.10533333333333332,
+      "tail_d_mm": 114.9796626018664,
+      "frozen_succ": 0.019999999999999997,
+      "frozen_d_mm": 146.42774365037798
+    },
+    "vector": {
+      "eta": 0.03,
+      "tail_succ": 0.08333333333333334,
+      "tail_d_mm": 77.37480701764088,
+      "frozen_succ": 0.03200000000000001,
+      "frozen_d_mm": 97.60551002808339
+    },
+    "videos": {
+      "intended": {
+        "path": "runs/20261129-141112_physics_no_torque_limit/video/intended.mp4",
+        "n_success": 0,
+        "n_episodes": 6
+      },
+      "vector": {
+        "path": "runs/20261129-141112_physics_no_torque_limit/video/vector.mp4",
+        "n_success": 0,
+        "n_episodes": 6
+      }
+    }
+  },
+  "wall_s": 1647.3932209014893
+}

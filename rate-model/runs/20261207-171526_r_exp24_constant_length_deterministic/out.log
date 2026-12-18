@@ -1,0 +1,15 @@
+[run] config=r_exp24_constant_length_deterministic.py kind=r_exp24_constant_length_deterministic run_dir=runs/20261207-171526_r_exp24_constant_length_deterministic smoke=False
+[variable_length] n_links=2 link_length=1.000 variant=deterministic succ= 53.9%  (8.2s elapsed)
+[variable_length] n_links=3 link_length=1.000 variant=deterministic succ= 19.2%  (18.5s elapsed)
+[variable_length] n_links=4 link_length=1.000 variant=deterministic succ= 52.7%  (28.7s elapsed)
+[variable_length] n_links=5 link_length=1.000 variant=deterministic succ= 49.7%  (39.0s elapsed)
+[variable_length] n_links=6 link_length=1.000 variant=deterministic succ= 44.5%  (49.8s elapsed)
+[constant_length] n_links=2 link_length=1.000 variant=deterministic succ= 53.9%  (57.9s elapsed)
+[constant_length] n_links=3 link_length=0.667 variant=deterministic succ= 35.1%  (67.0s elapsed)
+[constant_length] n_links=4 link_length=0.500 variant=deterministic succ= 80.1%  (75.0s elapsed)
+[constant_length] n_links=5 link_length=0.400 variant=deterministic succ= 89.8%  (82.1s elapsed)
+[constant_length] n_links=6 link_length=0.333 variant=deterministic succ= 95.7%  (89.1s elapsed)
+
+total wall time: 89.1s
+
+[run] total wall time: 89.1s

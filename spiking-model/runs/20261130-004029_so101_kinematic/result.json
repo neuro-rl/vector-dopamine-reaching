@@ -1,0 +1,65 @@
+{
+  "config": "so101_kinematic.py",
+  "kind": "so101_kinematic_spiking",
+  "cfg": {
+    "m": 5,
+    "etas_grid": {
+      "scalar": [
+        1e-05,
+        3e-05,
+        0.0001,
+        0.0003,
+        0.001
+      ],
+      "vector": [
+        1e-07,
+        3e-07,
+        1e-06,
+        3e-06,
+        1e-05
+      ]
+    },
+    "calib_seeds": [
+      500,
+      501,
+      502
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "n_episodes": 600,
+    "n_eval_episodes": 200,
+    "max_steps": 100,
+    "q_step": 0.08,
+    "success_radius": 0.015,
+    "video_episodes": 6,
+    "video_dir": "runs/_latest_video",
+    "checkpoint_dir": "runs/20261130-004029_so101_kinematic/checkpoints"
+  },
+  "results": {
+    "scalar": {
+      "eta": 1e-05,
+      "tail_succ": 0.0,
+      "tail_d_mm": 393.19770432288857,
+      "eval_succ": 0.0005,
+      "eval_d_mm": 391.42908360513235
+    },
+    "vector": {
+      "eta": 1e-07,
+      "tail_succ": 0.007000000000000001,
+      "tail_d_mm": 264.1547782135775,
+      "eval_succ": 0.004,
+      "eval_d_mm": 267.71566887100056
+    }
+  },
+  "wall_s": 487.0911135673523
+}

@@ -1,0 +1,3344 @@
+{
+  "config": "r_exp7_squared_noise_ablation.py",
+  "kind": "r_exp7_squared_noise_ablation",
+  "cfg": {
+    "n_links": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "n_episodes": 600,
+    "checkpoints": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600
+    ],
+    "sigma": 0.4,
+    "eta": 0.1,
+    "action_limit": 1.0
+  },
+  "results": {
+    "rows": [
+      {
+        "n_links": 2,
+        "variant": "squared",
+        "seed": 0,
+        "succ": 57.99999999999999,
+        "held_frac": 0.06369933351624393,
+        "dist_mean": 0.50867429002761,
+        "n_touched": 87
+      },
+      {
+        "n_links": 2,
+        "variant": "squared",
+        "seed": 1,
+        "succ": 50.0,
+        "held_frac": 0.07214574165657756,
+        "dist_mean": 0.6036925664033953,
+        "n_touched": 75
+      },
+      {
+        "n_links": 2,
+        "variant": "squared",
+        "seed": 2,
+        "succ": 50.66666666666667,
+        "held_frac": 0.06712506048755436,
+        "dist_mean": 0.5900439744593399,
+        "n_touched": 76
+      },
+      {
+        "n_links": 2,
+        "variant": "squared",
+        "seed": 3,
+        "succ": 49.333333333333336,
+        "held_frac": 0.0599562722627738,
+        "dist_mean": 0.6052265731722364,
+        "n_touched": 74
+      },
+      {
+        "n_links": 2,
+        "variant": "squared",
+        "seed": 4,
+        "succ": 60.66666666666667,
+        "held_frac": 0.06108911175806355,
+        "dist_mean": 0.47937263726214413,
+        "n_touched": 91
+      },
+      {
+        "n_links": 2,
+        "variant": "squared",
+        "seed": 5,
+        "succ": 61.33333333333333,
+        "held_frac": 0.06447868525747445,
+        "dist_mean": 0.4689858292091982,
+        "n_touched": 92
+      },
+      {
+        "n_links": 2,
+        "variant": "squared",
+        "seed": 6,
+        "succ": 53.333333333333336,
+        "held_frac": 0.06273087045823114,
+        "dist_mean": 0.5613680770351734,
+        "n_touched": 80
+      },
+      {
+        "n_links": 2,
+        "variant": "squared",
+        "seed": 7,
+        "succ": 51.33333333333333,
+        "held_frac": 0.0642513899861815,
+        "dist_mean": 0.5771704341634517,
+        "n_touched": 77
+      },
+      {
+        "n_links": 2,
+        "variant": "squared",
+        "seed": 8,
+        "succ": 48.66666666666667,
+        "held_frac": 0.05996074064853487,
+        "dist_mean": 0.6103074614771041,
+        "n_touched": 73
+      },
+      {
+        "n_links": 2,
+        "variant": "squared",
+        "seed": 9,
+        "succ": 54.666666666666664,
+        "held_frac": 0.06170403714058851,
+        "dist_mean": 0.5450709402431746,
+        "n_touched": 82
+      },
+      {
+        "n_links": 2,
+        "variant": "deterministic",
+        "seed": 0,
+        "succ": 57.333333333333336,
+        "held_frac": 0.06043975933906813,
+        "dist_mean": 0.5187687958209863,
+        "n_touched": 86
+      },
+      {
+        "n_links": 2,
+        "variant": "deterministic",
+        "seed": 1,
+        "succ": 58.666666666666664,
+        "held_frac": 0.06208829733140175,
+        "dist_mean": 0.49984940406952644,
+        "n_touched": 88
+      },
+      {
+        "n_links": 2,
+        "variant": "deterministic",
+        "seed": 2,
+        "succ": 50.0,
+        "held_frac": 0.06390888242591028,
+        "dist_mean": 0.5953727717551522,
+        "n_touched": 75
+      },
+      {
+        "n_links": 2,
+        "variant": "deterministic",
+        "seed": 3,
+        "succ": 53.333333333333336,
+        "held_frac": 0.06376872369761302,
+        "dist_mean": 0.5545766051156478,
+        "n_touched": 80
+      },
+      {
+        "n_links": 2,
+        "variant": "deterministic",
+        "seed": 4,
+        "succ": 53.333333333333336,
+        "held_frac": 0.06357708344502075,
+        "dist_mean": 0.5621307293048454,
+        "n_touched": 80
+      },
+      {
+        "n_links": 2,
+        "variant": "deterministic",
+        "seed": 5,
+        "succ": 56.00000000000001,
+        "held_frac": 0.06800028291486716,
+        "dist_mean": 0.5334325279364047,
+        "n_touched": 84
+      },
+      {
+        "n_links": 2,
+        "variant": "deterministic",
+        "seed": 6,
+        "succ": 57.333333333333336,
+        "held_frac": 0.06585962831777864,
+        "dist_mean": 0.5158650167564286,
+        "n_touched": 86
+      },
+      {
+        "n_links": 2,
+        "variant": "deterministic",
+        "seed": 7,
+        "succ": 62.0,
+        "held_frac": 0.06917546030948606,
+        "dist_mean": 0.46509053490703006,
+        "n_touched": 93
+      },
+      {
+        "n_links": 2,
+        "variant": "deterministic",
+        "seed": 8,
+        "succ": 44.0,
+        "held_frac": 0.058773630519338364,
+        "dist_mean": 0.6666871061973207,
+        "n_touched": 66
+      },
+      {
+        "n_links": 2,
+        "variant": "deterministic",
+        "seed": 9,
+        "succ": 46.666666666666664,
+        "held_frac": 0.06364811554605891,
+        "dist_mean": 0.6327184645118807,
+        "n_touched": 70
+      },
+      {
+        "n_links": 2,
+        "variant": "signed",
+        "seed": 0,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 1.2355916562092615,
+        "n_touched": 0
+      },
+      {
+        "n_links": 2,
+        "variant": "signed",
+        "seed": 1,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 1.2347561475188442,
+        "n_touched": 0
+      },
+      {
+        "n_links": 2,
+        "variant": "signed",
+        "seed": 2,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 2.885386702089421,
+        "n_touched": 0
+      },
+      {
+        "n_links": 2,
+        "variant": "signed",
+        "seed": 3,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 2.844649776980523,
+        "n_touched": 0
+      },
+      {
+        "n_links": 2,
+        "variant": "signed",
+        "seed": 4,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 1.1830627247757486,
+        "n_touched": 0
+      },
+      {
+        "n_links": 2,
+        "variant": "signed",
+        "seed": 5,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 2.478549654770533,
+        "n_touched": 0
+      },
+      {
+        "n_links": 2,
+        "variant": "signed",
+        "seed": 6,
+        "succ": 12.0,
+        "held_frac": 0.06040363026302139,
+        "dist_mean": 1.0292109185013552,
+        "n_touched": 18
+      },
+      {
+        "n_links": 2,
+        "variant": "signed",
+        "seed": 7,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 1.9803593439365466,
+        "n_touched": 0
+      },
+      {
+        "n_links": 2,
+        "variant": "signed",
+        "seed": 8,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 1.2441249498403806,
+        "n_touched": 0
+      },
+      {
+        "n_links": 2,
+        "variant": "signed",
+        "seed": 9,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 2.0372790712567816,
+        "n_touched": 0
+      },
+      {
+        "n_links": 3,
+        "variant": "squared",
+        "seed": 0,
+        "succ": 20.0,
+        "held_frac": 0.0659142892424626,
+        "dist_mean": 0.28001138293556044,
+        "n_touched": 30
+      },
+      {
+        "n_links": 3,
+        "variant": "squared",
+        "seed": 1,
+        "succ": 12.666666666666668,
+        "held_frac": 0.06338854101197265,
+        "dist_mean": 0.3334096731732273,
+        "n_touched": 19
+      },
+      {
+        "n_links": 3,
+        "variant": "squared",
+        "seed": 2,
+        "succ": 40.0,
+        "held_frac": 0.1633471968053522,
+        "dist_mean": 0.16845211586240344,
+        "n_touched": 60
+      },
+      {
+        "n_links": 3,
+        "variant": "squared",
+        "seed": 3,
+        "succ": 6.666666666666667,
+        "held_frac": 0.11242071871483635,
+        "dist_mean": 0.23776713234066307,
+        "n_touched": 10
+      },
+      {
+        "n_links": 3,
+        "variant": "squared",
+        "seed": 4,
+        "succ": 45.33333333333333,
+        "held_frac": 0.09035918213580475,
+        "dist_mean": 0.12202186799532477,
+        "n_touched": 68
+      },
+      {
+        "n_links": 3,
+        "variant": "squared",
+        "seed": 5,
+        "succ": 21.333333333333336,
+        "held_frac": 0.26565907717768467,
+        "dist_mean": 0.1606132229300986,
+        "n_touched": 32
+      },
+      {
+        "n_links": 3,
+        "variant": "squared",
+        "seed": 6,
+        "succ": 56.00000000000001,
+        "held_frac": 0.13922216530024387,
+        "dist_mean": 0.18544516096322697,
+        "n_touched": 84
+      },
+      {
+        "n_links": 3,
+        "variant": "squared",
+        "seed": 7,
+        "succ": 22.666666666666664,
+        "held_frac": 0.19163808318519981,
+        "dist_mean": 0.15562681206249435,
+        "n_touched": 34
+      },
+      {
+        "n_links": 3,
+        "variant": "squared",
+        "seed": 8,
+        "succ": 14.000000000000002,
+        "held_frac": 0.21388411743249527,
+        "dist_mean": 0.179911365753457,
+        "n_touched": 21
+      },
+      {
+        "n_links": 3,
+        "variant": "squared",
+        "seed": 9,
+        "succ": 47.333333333333336,
+        "held_frac": 0.20822082653054744,
+        "dist_mean": 0.13780391073630388,
+        "n_touched": 71
+      },
+      {
+        "n_links": 3,
+        "variant": "deterministic",
+        "seed": 0,
+        "succ": 17.333333333333336,
+        "held_frac": 0.30544336954082546,
+        "dist_mean": 0.19431547282376702,
+        "n_touched": 26
+      },
+      {
+        "n_links": 3,
+        "variant": "deterministic",
+        "seed": 1,
+        "succ": 24.0,
+        "held_frac": 0.10957731011037693,
+        "dist_mean": 0.17406574864562074,
+        "n_touched": 36
+      },
+      {
+        "n_links": 3,
+        "variant": "deterministic",
+        "seed": 2,
+        "succ": 14.000000000000002,
+        "held_frac": 0.26995799026912615,
+        "dist_mean": 0.23114757595301463,
+        "n_touched": 21
+      },
+      {
+        "n_links": 3,
+        "variant": "deterministic",
+        "seed": 3,
+        "succ": 18.666666666666668,
+        "held_frac": 0.14927849448879818,
+        "dist_mean": 0.16948058929587007,
+        "n_touched": 28
+      },
+      {
+        "n_links": 3,
+        "variant": "deterministic",
+        "seed": 4,
+        "succ": 21.333333333333336,
+        "held_frac": 0.20943797238812972,
+        "dist_mean": 0.17731140151219402,
+        "n_touched": 32
+      },
+      {
+        "n_links": 3,
+        "variant": "deterministic",
+        "seed": 5,
+        "succ": 16.0,
+        "held_frac": 0.14563097388341018,
+        "dist_mean": 0.17321635900201524,
+        "n_touched": 24
+      },
+      {
+        "n_links": 3,
+        "variant": "deterministic",
+        "seed": 6,
+        "succ": 21.333333333333336,
+        "held_frac": 0.2594909759520423,
+        "dist_mean": 0.16855065732911653,
+        "n_touched": 32
+      },
+      {
+        "n_links": 3,
+        "variant": "deterministic",
+        "seed": 7,
+        "succ": 18.666666666666668,
+        "held_frac": 0.09808951420494386,
+        "dist_mean": 0.21845455873941072,
+        "n_touched": 28
+      },
+      {
+        "n_links": 3,
+        "variant": "deterministic",
+        "seed": 8,
+        "succ": 15.333333333333332,
+        "held_frac": 0.2532548903543384,
+        "dist_mean": 0.1767129208954548,
+        "n_touched": 23
+      },
+      {
+        "n_links": 3,
+        "variant": "deterministic",
+        "seed": 9,
+        "succ": 25.333333333333336,
+        "held_frac": 0.21608932134406628,
+        "dist_mean": 0.17781310721194288,
+        "n_touched": 38
+      },
+      {
+        "n_links": 3,
+        "variant": "signed",
+        "seed": 0,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 2.605198285130543,
+        "n_touched": 0
+      },
+      {
+        "n_links": 3,
+        "variant": "signed",
+        "seed": 1,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 1.1857293879236939,
+        "n_touched": 0
+      },
+      {
+        "n_links": 3,
+        "variant": "signed",
+        "seed": 2,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 1.9684440501581908,
+        "n_touched": 0
+      },
+      {
+        "n_links": 3,
+        "variant": "signed",
+        "seed": 3,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 2.1538533139286495,
+        "n_touched": 0
+      },
+      {
+        "n_links": 3,
+        "variant": "signed",
+        "seed": 4,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 2.608628022555351,
+        "n_touched": 0
+      },
+      {
+        "n_links": 3,
+        "variant": "signed",
+        "seed": 5,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 4.560230675239701,
+        "n_touched": 0
+      },
+      {
+        "n_links": 3,
+        "variant": "signed",
+        "seed": 6,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 2.685971648694457,
+        "n_touched": 0
+      },
+      {
+        "n_links": 3,
+        "variant": "signed",
+        "seed": 7,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 2.5144516883656403,
+        "n_touched": 0
+      },
+      {
+        "n_links": 3,
+        "variant": "signed",
+        "seed": 8,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 2.6033662956730077,
+        "n_touched": 0
+      },
+      {
+        "n_links": 3,
+        "variant": "signed",
+        "seed": 9,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 2.5954425416306104,
+        "n_touched": 0
+      },
+      {
+        "n_links": 4,
+        "variant": "squared",
+        "seed": 0,
+        "succ": 46.666666666666664,
+        "held_frac": 0.0681071704303756,
+        "dist_mean": 0.3259687143371957,
+        "n_touched": 70
+      },
+      {
+        "n_links": 4,
+        "variant": "squared",
+        "seed": 1,
+        "succ": 53.333333333333336,
+        "held_frac": 0.20542391066965368,
+        "dist_mean": 0.11875538208909778,
+        "n_touched": 80
+      },
+      {
+        "n_links": 4,
+        "variant": "squared",
+        "seed": 2,
+        "succ": 20.666666666666668,
+        "held_frac": 0.3229670715945313,
+        "dist_mean": 0.23558517545025576,
+        "n_touched": 31
+      },
+      {
+        "n_links": 4,
+        "variant": "squared",
+        "seed": 3,
+        "succ": 22.666666666666664,
+        "held_frac": 0.08899350613316359,
+        "dist_mean": 1.0089509859172208,
+        "n_touched": 34
+      },
+      {
+        "n_links": 4,
+        "variant": "squared",
+        "seed": 4,
+        "succ": 45.33333333333333,
+        "held_frac": 0.1586877204803129,
+        "dist_mean": 0.274678016463404,
+        "n_touched": 68
+      },
+      {
+        "n_links": 4,
+        "variant": "squared",
+        "seed": 5,
+        "succ": 24.0,
+        "held_frac": 0.10999471434520454,
+        "dist_mean": 0.7201848749715054,
+        "n_touched": 36
+      },
+      {
+        "n_links": 4,
+        "variant": "squared",
+        "seed": 6,
+        "succ": 46.666666666666664,
+        "held_frac": 0.11378578424000622,
+        "dist_mean": 0.3928003295405438,
+        "n_touched": 70
+      },
+      {
+        "n_links": 4,
+        "variant": "squared",
+        "seed": 7,
+        "succ": 2.0,
+        "held_frac": 0.04353315766359245,
+        "dist_mean": 1.2628849359233838,
+        "n_touched": 3
+      },
+      {
+        "n_links": 4,
+        "variant": "squared",
+        "seed": 8,
+        "succ": 40.0,
+        "held_frac": 0.09927377361200888,
+        "dist_mean": 0.3925322809804594,
+        "n_touched": 60
+      },
+      {
+        "n_links": 4,
+        "variant": "squared",
+        "seed": 9,
+        "succ": 36.666666666666664,
+        "held_frac": 0.0864079464101858,
+        "dist_mean": 0.3671248827009643,
+        "n_touched": 55
+      },
+      {
+        "n_links": 4,
+        "variant": "deterministic",
+        "seed": 0,
+        "succ": 58.666666666666664,
+        "held_frac": 0.11243428805528471,
+        "dist_mean": 0.36395460517640826,
+        "n_touched": 88
+      },
+      {
+        "n_links": 4,
+        "variant": "deterministic",
+        "seed": 1,
+        "succ": 56.00000000000001,
+        "held_frac": 0.12966475168956276,
+        "dist_mean": 0.23927600232570423,
+        "n_touched": 84
+      },
+      {
+        "n_links": 4,
+        "variant": "deterministic",
+        "seed": 2,
+        "succ": 7.333333333333333,
+        "held_frac": 0.22976970986852407,
+        "dist_mean": 0.21487341537456678,
+        "n_touched": 11
+      },
+      {
+        "n_links": 4,
+        "variant": "deterministic",
+        "seed": 3,
+        "succ": 59.333333333333336,
+        "held_frac": 0.08069693173155765,
+        "dist_mean": 0.3483012150736091,
+        "n_touched": 89
+      },
+      {
+        "n_links": 4,
+        "variant": "deterministic",
+        "seed": 4,
+        "succ": 70.66666666666667,
+        "held_frac": 0.1081962298933113,
+        "dist_mean": 0.2576384877361485,
+        "n_touched": 106
+      },
+      {
+        "n_links": 4,
+        "variant": "deterministic",
+        "seed": 5,
+        "succ": 16.666666666666664,
+        "held_frac": 0.3044477794262691,
+        "dist_mean": 0.17776281632980764,
+        "n_touched": 25
+      },
+      {
+        "n_links": 4,
+        "variant": "deterministic",
+        "seed": 6,
+        "succ": 55.333333333333336,
+        "held_frac": 0.17756060004045754,
+        "dist_mean": 0.16577804097586604,
+        "n_touched": 83
+      },
+      {
+        "n_links": 4,
+        "variant": "deterministic",
+        "seed": 7,
+        "succ": 74.66666666666667,
+        "held_frac": 0.09849260523740844,
+        "dist_mean": 0.24170910946728866,
+        "n_touched": 112
+      },
+      {
+        "n_links": 4,
+        "variant": "deterministic",
+        "seed": 8,
+        "succ": 84.66666666666667,
+        "held_frac": 0.13315798112569088,
+        "dist_mean": 0.17742968567333983,
+        "n_touched": 127
+      },
+      {
+        "n_links": 4,
+        "variant": "deterministic",
+        "seed": 9,
+        "succ": 44.0,
+        "held_frac": 0.12263344774563048,
+        "dist_mean": 0.6118288839735141,
+        "n_touched": 66
+      },
+      {
+        "n_links": 4,
+        "variant": "signed",
+        "seed": 0,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 1.5550746647301834,
+        "n_touched": 0
+      },
+      {
+        "n_links": 4,
+        "variant": "signed",
+        "seed": 1,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 2.487228585357403,
+        "n_touched": 0
+      },
+      {
+        "n_links": 4,
+        "variant": "signed",
+        "seed": 2,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 2.342130683043319,
+        "n_touched": 0
+      },
+      {
+        "n_links": 4,
+        "variant": "signed",
+        "seed": 3,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 3.9402179099022474,
+        "n_touched": 0
+      },
+      {
+        "n_links": 4,
+        "variant": "signed",
+        "seed": 4,
+        "succ": 1.3333333333333335,
+        "held_frac": 0.03279569892473118,
+        "dist_mean": 2.2907530552342337,
+        "n_touched": 2
+      },
+      {
+        "n_links": 4,
+        "variant": "signed",
+        "seed": 5,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 3.9507256167129805,
+        "n_touched": 0
+      },
+      {
+        "n_links": 4,
+        "variant": "signed",
+        "seed": 6,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 2.748274438355236,
+        "n_touched": 0
+      },
+      {
+        "n_links": 4,
+        "variant": "signed",
+        "seed": 7,
+        "succ": 6.0,
+        "held_frac": 0.16693121693121693,
+        "dist_mean": 0.5087675637204578,
+        "n_touched": 9
+      },
+      {
+        "n_links": 4,
+        "variant": "signed",
+        "seed": 8,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 4.044510439521393,
+        "n_touched": 0
+      },
+      {
+        "n_links": 4,
+        "variant": "signed",
+        "seed": 9,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 2.5625000863911356,
+        "n_touched": 0
+      },
+      {
+        "n_links": 5,
+        "variant": "squared",
+        "seed": 0,
+        "succ": 31.333333333333336,
+        "held_frac": 0.08721318279131579,
+        "dist_mean": 0.35375830900825017,
+        "n_touched": 47
+      },
+      {
+        "n_links": 5,
+        "variant": "squared",
+        "seed": 1,
+        "succ": 56.666666666666664,
+        "held_frac": 0.11470441742666251,
+        "dist_mean": 0.20656323554887365,
+        "n_touched": 85
+      },
+      {
+        "n_links": 5,
+        "variant": "squared",
+        "seed": 2,
+        "succ": 42.0,
+        "held_frac": 0.07600056900746281,
+        "dist_mean": 0.2577179604948937,
+        "n_touched": 63
+      },
+      {
+        "n_links": 5,
+        "variant": "squared",
+        "seed": 3,
+        "succ": 23.333333333333332,
+        "held_frac": 0.10901556505315903,
+        "dist_mean": 0.32661790625097303,
+        "n_touched": 35
+      },
+      {
+        "n_links": 5,
+        "variant": "squared",
+        "seed": 4,
+        "succ": 8.666666666666668,
+        "held_frac": 0.07558925323571668,
+        "dist_mean": 0.6942193345375006,
+        "n_touched": 13
+      },
+      {
+        "n_links": 5,
+        "variant": "squared",
+        "seed": 5,
+        "succ": 53.333333333333336,
+        "held_frac": 0.07369013490230174,
+        "dist_mean": 0.20036137540809315,
+        "n_touched": 80
+      },
+      {
+        "n_links": 5,
+        "variant": "squared",
+        "seed": 6,
+        "succ": 40.0,
+        "held_frac": 0.09670740507579247,
+        "dist_mean": 0.5057632679088248,
+        "n_touched": 60
+      },
+      {
+        "n_links": 5,
+        "variant": "squared",
+        "seed": 7,
+        "succ": 38.0,
+        "held_frac": 0.10634459512087018,
+        "dist_mean": 0.30197078625672447,
+        "n_touched": 57
+      },
+      {
+        "n_links": 5,
+        "variant": "squared",
+        "seed": 8,
+        "succ": 60.0,
+        "held_frac": 0.07821771560844303,
+        "dist_mean": 0.14902510544354222,
+        "n_touched": 90
+      },
+      {
+        "n_links": 5,
+        "variant": "squared",
+        "seed": 9,
+        "succ": 37.333333333333336,
+        "held_frac": 0.07015781639769679,
+        "dist_mean": 0.2994259181829512,
+        "n_touched": 56
+      },
+      {
+        "n_links": 5,
+        "variant": "deterministic",
+        "seed": 0,
+        "succ": 54.666666666666664,
+        "held_frac": 0.14599189132543916,
+        "dist_mean": 0.12625880460551697,
+        "n_touched": 82
+      },
+      {
+        "n_links": 5,
+        "variant": "deterministic",
+        "seed": 1,
+        "succ": 44.666666666666664,
+        "held_frac": 0.11418602330976788,
+        "dist_mean": 0.22801579733621888,
+        "n_touched": 67
+      },
+      {
+        "n_links": 5,
+        "variant": "deterministic",
+        "seed": 2,
+        "succ": 60.66666666666667,
+        "held_frac": 0.12554872954352128,
+        "dist_mean": 0.15758010558438046,
+        "n_touched": 91
+      },
+      {
+        "n_links": 5,
+        "variant": "deterministic",
+        "seed": 3,
+        "succ": 57.333333333333336,
+        "held_frac": 0.07357857337954973,
+        "dist_mean": 0.1578499897027534,
+        "n_touched": 86
+      },
+      {
+        "n_links": 5,
+        "variant": "deterministic",
+        "seed": 4,
+        "succ": 54.666666666666664,
+        "held_frac": 0.20920609389732947,
+        "dist_mean": 0.1400761026150303,
+        "n_touched": 82
+      },
+      {
+        "n_links": 5,
+        "variant": "deterministic",
+        "seed": 5,
+        "succ": 58.666666666666664,
+        "held_frac": 0.16886802656547145,
+        "dist_mean": 0.12303535286003257,
+        "n_touched": 88
+      },
+      {
+        "n_links": 5,
+        "variant": "deterministic",
+        "seed": 6,
+        "succ": 48.0,
+        "held_frac": 0.23544660809082987,
+        "dist_mean": 0.17954641982012431,
+        "n_touched": 72
+      },
+      {
+        "n_links": 5,
+        "variant": "deterministic",
+        "seed": 7,
+        "succ": 32.666666666666664,
+        "held_frac": 0.09756434366515242,
+        "dist_mean": 0.26413388581164554,
+        "n_touched": 49
+      },
+      {
+        "n_links": 5,
+        "variant": "deterministic",
+        "seed": 8,
+        "succ": 48.66666666666667,
+        "held_frac": 0.17199845234249467,
+        "dist_mean": 0.213582015973219,
+        "n_touched": 73
+      },
+      {
+        "n_links": 5,
+        "variant": "deterministic",
+        "seed": 9,
+        "succ": 36.666666666666664,
+        "held_frac": 0.10373919377367163,
+        "dist_mean": 0.21851323354282465,
+        "n_touched": 55
+      },
+      {
+        "n_links": 5,
+        "variant": "signed",
+        "seed": 0,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 2.199262426655985,
+        "n_touched": 0
+      },
+      {
+        "n_links": 5,
+        "variant": "signed",
+        "seed": 1,
+        "succ": 2.0,
+        "held_frac": 0.05895969498910675,
+        "dist_mean": 1.9806819021338147,
+        "n_touched": 3
+      },
+      {
+        "n_links": 5,
+        "variant": "signed",
+        "seed": 2,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 3.7992762407078606,
+        "n_touched": 0
+      },
+      {
+        "n_links": 5,
+        "variant": "signed",
+        "seed": 3,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 3.7944436607673464,
+        "n_touched": 0
+      },
+      {
+        "n_links": 5,
+        "variant": "signed",
+        "seed": 4,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 2.2112694847994683,
+        "n_touched": 0
+      },
+      {
+        "n_links": 5,
+        "variant": "signed",
+        "seed": 5,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 2.660837517591919,
+        "n_touched": 0
+      },
+      {
+        "n_links": 5,
+        "variant": "signed",
+        "seed": 6,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 3.726620392208074,
+        "n_touched": 0
+      },
+      {
+        "n_links": 5,
+        "variant": "signed",
+        "seed": 7,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 3.8196925148089327,
+        "n_touched": 0
+      },
+      {
+        "n_links": 5,
+        "variant": "signed",
+        "seed": 8,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 3.861091311746412,
+        "n_touched": 0
+      },
+      {
+        "n_links": 5,
+        "variant": "signed",
+        "seed": 9,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 3.8410465960631304,
+        "n_touched": 0
+      },
+      {
+        "n_links": 6,
+        "variant": "squared",
+        "seed": 0,
+        "succ": 18.0,
+        "held_frac": 0.10967600388737775,
+        "dist_mean": 0.26299382393343723,
+        "n_touched": 27
+      },
+      {
+        "n_links": 6,
+        "variant": "squared",
+        "seed": 1,
+        "succ": 34.0,
+        "held_frac": 0.10595023550145763,
+        "dist_mean": 0.29673145064978806,
+        "n_touched": 51
+      },
+      {
+        "n_links": 6,
+        "variant": "squared",
+        "seed": 2,
+        "succ": 50.66666666666667,
+        "held_frac": 0.1907448264751215,
+        "dist_mean": 0.20217903218165545,
+        "n_touched": 76
+      },
+      {
+        "n_links": 6,
+        "variant": "squared",
+        "seed": 3,
+        "succ": 0.6666666666666667,
+        "held_frac": 0.034482758620689655,
+        "dist_mean": 1.0302093502960232,
+        "n_touched": 1
+      },
+      {
+        "n_links": 6,
+        "variant": "squared",
+        "seed": 4,
+        "succ": 22.0,
+        "held_frac": 0.19367677282115783,
+        "dist_mean": 0.4252235463388642,
+        "n_touched": 33
+      },
+      {
+        "n_links": 6,
+        "variant": "squared",
+        "seed": 5,
+        "succ": 14.666666666666666,
+        "held_frac": 0.06510633036632194,
+        "dist_mean": 0.7803552198246674,
+        "n_touched": 22
+      },
+      {
+        "n_links": 6,
+        "variant": "squared",
+        "seed": 6,
+        "succ": 25.333333333333336,
+        "held_frac": 0.0814627703268225,
+        "dist_mean": 0.3270596435778889,
+        "n_touched": 38
+      },
+      {
+        "n_links": 6,
+        "variant": "squared",
+        "seed": 7,
+        "succ": 22.0,
+        "held_frac": 0.1937350336793857,
+        "dist_mean": 0.33034585877732886,
+        "n_touched": 33
+      },
+      {
+        "n_links": 6,
+        "variant": "squared",
+        "seed": 8,
+        "succ": 52.0,
+        "held_frac": 0.09743764525896544,
+        "dist_mean": 0.24767219390606138,
+        "n_touched": 78
+      },
+      {
+        "n_links": 6,
+        "variant": "squared",
+        "seed": 9,
+        "succ": 34.66666666666667,
+        "held_frac": 0.189016758314799,
+        "dist_mean": 0.2819699363615074,
+        "n_touched": 52
+      },
+      {
+        "n_links": 6,
+        "variant": "deterministic",
+        "seed": 0,
+        "succ": 62.0,
+        "held_frac": 0.09298107054547233,
+        "dist_mean": 0.3193102197096851,
+        "n_touched": 93
+      },
+      {
+        "n_links": 6,
+        "variant": "deterministic",
+        "seed": 1,
+        "succ": 51.33333333333333,
+        "held_frac": 0.1213431672202332,
+        "dist_mean": 0.16026565594300388,
+        "n_touched": 77
+      },
+      {
+        "n_links": 6,
+        "variant": "deterministic",
+        "seed": 2,
+        "succ": 56.00000000000001,
+        "held_frac": 0.09165410087132192,
+        "dist_mean": 0.39992455239071384,
+        "n_touched": 84
+      },
+      {
+        "n_links": 6,
+        "variant": "deterministic",
+        "seed": 3,
+        "succ": 61.33333333333333,
+        "held_frac": 0.0923505727118991,
+        "dist_mean": 0.18303683034403861,
+        "n_touched": 92
+      },
+      {
+        "n_links": 6,
+        "variant": "deterministic",
+        "seed": 4,
+        "succ": 23.333333333333332,
+        "held_frac": 0.10569867589335796,
+        "dist_mean": 0.5014105883723259,
+        "n_touched": 35
+      },
+      {
+        "n_links": 6,
+        "variant": "deterministic",
+        "seed": 5,
+        "succ": 26.0,
+        "held_frac": 0.1947836932148673,
+        "dist_mean": 0.3961158376845173,
+        "n_touched": 39
+      },
+      {
+        "n_links": 6,
+        "variant": "deterministic",
+        "seed": 6,
+        "succ": 34.66666666666667,
+        "held_frac": 0.20260628794282642,
+        "dist_mean": 0.21003419857408384,
+        "n_touched": 52
+      },
+      {
+        "n_links": 6,
+        "variant": "deterministic",
+        "seed": 7,
+        "succ": 51.33333333333333,
+        "held_frac": 0.09974624820373935,
+        "dist_mean": 0.2078938083627356,
+        "n_touched": 77
+      },
+      {
+        "n_links": 6,
+        "variant": "deterministic",
+        "seed": 8,
+        "succ": 41.333333333333336,
+        "held_frac": 0.09587511518799756,
+        "dist_mean": 0.3058478525139061,
+        "n_touched": 62
+      },
+      {
+        "n_links": 6,
+        "variant": "deterministic",
+        "seed": 9,
+        "succ": 37.333333333333336,
+        "held_frac": 0.10562247706099984,
+        "dist_mean": 0.3437038845058878,
+        "n_touched": 56
+      },
+      {
+        "n_links": 6,
+        "variant": "signed",
+        "seed": 0,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 3.5842741694752385,
+        "n_touched": 0
+      },
+      {
+        "n_links": 6,
+        "variant": "signed",
+        "seed": 1,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 4.545646835595803,
+        "n_touched": 0
+      },
+      {
+        "n_links": 6,
+        "variant": "signed",
+        "seed": 2,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 3.6665699634478712,
+        "n_touched": 0
+      },
+      {
+        "n_links": 6,
+        "variant": "signed",
+        "seed": 3,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 3.2778720415076563,
+        "n_touched": 0
+      },
+      {
+        "n_links": 6,
+        "variant": "signed",
+        "seed": 4,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 3.5468727357914287,
+        "n_touched": 0
+      },
+      {
+        "n_links": 6,
+        "variant": "signed",
+        "seed": 5,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 3.6314164463217913,
+        "n_touched": 0
+      },
+      {
+        "n_links": 6,
+        "variant": "signed",
+        "seed": 6,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 3.613136319001493,
+        "n_touched": 0
+      },
+      {
+        "n_links": 6,
+        "variant": "signed",
+        "seed": 7,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 3.6473834267299874,
+        "n_touched": 0
+      },
+      {
+        "n_links": 6,
+        "variant": "signed",
+        "seed": 8,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 3.5715168186021433,
+        "n_touched": 0
+      },
+      {
+        "n_links": 6,
+        "variant": "signed",
+        "seed": 9,
+        "succ": 0.0,
+        "held_frac": NaN,
+        "dist_mean": 3.632572487927939,
+        "n_touched": 0
+      }
+    ],
+    "curves": [
+      {
+        "n_links": 2,
+        "variant": "squared",
+        "seed": 0,
+        "succ_curve": [
+          49.0,
+          40.0,
+          57.99999999999999,
+          51.0,
+          45.0,
+          56.99999999999999
+        ]
+      },
+      {
+        "n_links": 2,
+        "variant": "squared",
+        "seed": 1,
+        "succ_curve": [
+          43.0,
+          43.0,
+          48.0,
+          60.0,
+          53.0,
+          56.99999999999999
+        ]
+      },
+      {
+        "n_links": 2,
+        "variant": "squared",
+        "seed": 2,
+        "succ_curve": [
+          38.0,
+          46.0,
+          57.99999999999999,
+          48.0,
+          57.99999999999999,
+          57.99999999999999
+        ]
+      },
+      {
+        "n_links": 2,
+        "variant": "squared",
+        "seed": 3,
+        "succ_curve": [
+          47.0,
+          53.0,
+          56.99999999999999,
+          45.0,
+          49.0,
+          51.0
+        ]
+      },
+      {
+        "n_links": 2,
+        "variant": "squared",
+        "seed": 4,
+        "succ_curve": [
+          46.0,
+          59.0,
+          64.0,
+          51.0,
+          52.0,
+          52.0
+        ]
+      },
+      {
+        "n_links": 2,
+        "variant": "squared",
+        "seed": 5,
+        "succ_curve": [
+          55.00000000000001,
+          49.0,
+          55.00000000000001,
+          47.0,
+          50.0,
+          55.00000000000001
+        ]
+      },
+      {
+        "n_links": 2,
+        "variant": "squared",
+        "seed": 6,
+        "succ_curve": [
+          40.0,
+          36.0,
+          44.0,
+          47.0,
+          53.0,
+          50.0
+        ]
+      },
+      {
+        "n_links": 2,
+        "variant": "squared",
+        "seed": 7,
+        "succ_curve": [
+          42.0,
+          62.0,
+          49.0,
+          59.0,
+          66.0,
+          56.00000000000001
+        ]
+      },
+      {
+        "n_links": 2,
+        "variant": "squared",
+        "seed": 8,
+        "succ_curve": [
+          48.0,
+          42.0,
+          52.0,
+          48.0,
+          40.0,
+          53.0
+        ]
+      },
+      {
+        "n_links": 2,
+        "variant": "squared",
+        "seed": 9,
+        "succ_curve": [
+          53.0,
+          53.0,
+          41.0,
+          40.0,
+          49.0,
+          50.0
+        ]
+      },
+      {
+        "n_links": 2,
+        "variant": "deterministic",
+        "seed": 0,
+        "succ_curve": [
+          84.0,
+          91.0,
+          65.0,
+          48.0,
+          48.0,
+          54.0
+        ]
+      },
+      {
+        "n_links": 2,
+        "variant": "deterministic",
+        "seed": 1,
+        "succ_curve": [
+          84.0,
+          84.0,
+          69.0,
+          66.0,
+          54.0,
+          66.0
+        ]
+      },
+      {
+        "n_links": 2,
+        "variant": "deterministic",
+        "seed": 2,
+        "succ_curve": [
+          85.0,
+          75.0,
+          50.0,
+          43.0,
+          50.0,
+          63.0
+        ]
+      },
+      {
+        "n_links": 2,
+        "variant": "deterministic",
+        "seed": 3,
+        "succ_curve": [
+          91.0,
+          80.0,
+          54.0,
+          51.0,
+          65.0,
+          50.0
+        ]
+      },
+      {
+        "n_links": 2,
+        "variant": "deterministic",
+        "seed": 4,
+        "succ_curve": [
+          81.0,
+          87.0,
+          49.0,
+          55.00000000000001,
+          49.0,
+          59.0
+        ]
+      },
+      {
+        "n_links": 2,
+        "variant": "deterministic",
+        "seed": 5,
+        "succ_curve": [
+          77.0,
+          66.0,
+          59.0,
+          48.0,
+          65.0,
+          62.0
+        ]
+      },
+      {
+        "n_links": 2,
+        "variant": "deterministic",
+        "seed": 6,
+        "succ_curve": [
+          91.0,
+          75.0,
+          54.0,
+          52.0,
+          39.0,
+          56.00000000000001
+        ]
+      },
+      {
+        "n_links": 2,
+        "variant": "deterministic",
+        "seed": 7,
+        "succ_curve": [
+          85.0,
+          82.0,
+          54.0,
+          60.0,
+          64.0,
+          49.0
+        ]
+      },
+      {
+        "n_links": 2,
+        "variant": "deterministic",
+        "seed": 8,
+        "succ_curve": [
+          85.0,
+          76.0,
+          66.0,
+          54.0,
+          51.0,
+          50.0
+        ]
+      },
+      {
+        "n_links": 2,
+        "variant": "deterministic",
+        "seed": 9,
+        "succ_curve": [
+          86.0,
+          88.0,
+          61.0,
+          52.0,
+          56.99999999999999,
+          71.0
+        ]
+      },
+      {
+        "n_links": 2,
+        "variant": "signed",
+        "seed": 0,
+        "succ_curve": [
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 2,
+        "variant": "signed",
+        "seed": 1,
+        "succ_curve": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 2,
+        "variant": "signed",
+        "seed": 2,
+        "succ_curve": [
+          3.0,
+          12.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 2,
+        "variant": "signed",
+        "seed": 3,
+        "succ_curve": [
+          3.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          4.0
+        ]
+      },
+      {
+        "n_links": 2,
+        "variant": "signed",
+        "seed": 4,
+        "succ_curve": [
+          3.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 2,
+        "variant": "signed",
+        "seed": 5,
+        "succ_curve": [
+          2.0,
+          5.0,
+          11.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 2,
+        "variant": "signed",
+        "seed": 6,
+        "succ_curve": [
+          0.0,
+          10.0,
+          11.0,
+          9.0,
+          9.0,
+          13.0
+        ]
+      },
+      {
+        "n_links": 2,
+        "variant": "signed",
+        "seed": 7,
+        "succ_curve": [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 2,
+        "variant": "signed",
+        "seed": 8,
+        "succ_curve": [
+          2.0,
+          0.0,
+          0.0,
+          0.0,
+          2.0,
+          8.0
+        ]
+      },
+      {
+        "n_links": 2,
+        "variant": "signed",
+        "seed": 9,
+        "succ_curve": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 3,
+        "variant": "squared",
+        "seed": 0,
+        "succ_curve": [
+          9.0,
+          22.0,
+          23.0,
+          17.0,
+          17.0,
+          17.0
+        ]
+      },
+      {
+        "n_links": 3,
+        "variant": "squared",
+        "seed": 1,
+        "succ_curve": [
+          23.0,
+          19.0,
+          20.0,
+          21.0,
+          32.0,
+          18.0
+        ]
+      },
+      {
+        "n_links": 3,
+        "variant": "squared",
+        "seed": 2,
+        "succ_curve": [
+          45.0,
+          41.0,
+          33.0,
+          50.0,
+          21.0,
+          36.0
+        ]
+      },
+      {
+        "n_links": 3,
+        "variant": "squared",
+        "seed": 3,
+        "succ_curve": [
+          44.0,
+          36.0,
+          35.0,
+          28.999999999999996,
+          22.0,
+          28.999999999999996
+        ]
+      },
+      {
+        "n_links": 3,
+        "variant": "squared",
+        "seed": 4,
+        "succ_curve": [
+          42.0,
+          49.0,
+          30.0,
+          26.0,
+          16.0,
+          34.0
+        ]
+      },
+      {
+        "n_links": 3,
+        "variant": "squared",
+        "seed": 5,
+        "succ_curve": [
+          43.0,
+          38.0,
+          50.0,
+          31.0,
+          28.999999999999996,
+          27.0
+        ]
+      },
+      {
+        "n_links": 3,
+        "variant": "squared",
+        "seed": 6,
+        "succ_curve": [
+          41.0,
+          33.0,
+          25.0,
+          31.0,
+          32.0,
+          20.0
+        ]
+      },
+      {
+        "n_links": 3,
+        "variant": "squared",
+        "seed": 7,
+        "succ_curve": [
+          28.999999999999996,
+          42.0,
+          33.0,
+          32.0,
+          23.0,
+          18.0
+        ]
+      },
+      {
+        "n_links": 3,
+        "variant": "squared",
+        "seed": 8,
+        "succ_curve": [
+          47.0,
+          53.0,
+          25.0,
+          34.0,
+          15.0,
+          24.0
+        ]
+      },
+      {
+        "n_links": 3,
+        "variant": "squared",
+        "seed": 9,
+        "succ_curve": [
+          37.0,
+          40.0,
+          33.0,
+          37.0,
+          30.0,
+          20.0
+        ]
+      },
+      {
+        "n_links": 3,
+        "variant": "deterministic",
+        "seed": 0,
+        "succ_curve": [
+          76.0,
+          25.0,
+          23.0,
+          12.0,
+          16.0,
+          15.0
+        ]
+      },
+      {
+        "n_links": 3,
+        "variant": "deterministic",
+        "seed": 1,
+        "succ_curve": [
+          78.0,
+          19.0,
+          17.0,
+          20.0,
+          12.0,
+          15.0
+        ]
+      },
+      {
+        "n_links": 3,
+        "variant": "deterministic",
+        "seed": 2,
+        "succ_curve": [
+          67.0,
+          23.0,
+          16.0,
+          16.0,
+          17.0,
+          15.0
+        ]
+      },
+      {
+        "n_links": 3,
+        "variant": "deterministic",
+        "seed": 3,
+        "succ_curve": [
+          69.0,
+          25.0,
+          28.999999999999996,
+          24.0,
+          13.0,
+          20.0
+        ]
+      },
+      {
+        "n_links": 3,
+        "variant": "deterministic",
+        "seed": 4,
+        "succ_curve": [
+          76.0,
+          23.0,
+          21.0,
+          19.0,
+          15.0,
+          14.000000000000002
+        ]
+      },
+      {
+        "n_links": 3,
+        "variant": "deterministic",
+        "seed": 5,
+        "succ_curve": [
+          60.0,
+          25.0,
+          14.000000000000002,
+          16.0,
+          17.0,
+          11.0
+        ]
+      },
+      {
+        "n_links": 3,
+        "variant": "deterministic",
+        "seed": 6,
+        "succ_curve": [
+          73.0,
+          22.0,
+          23.0,
+          16.0,
+          24.0,
+          16.0
+        ]
+      },
+      {
+        "n_links": 3,
+        "variant": "deterministic",
+        "seed": 7,
+        "succ_curve": [
+          75.0,
+          21.0,
+          20.0,
+          19.0,
+          14.000000000000002,
+          8.0
+        ]
+      },
+      {
+        "n_links": 3,
+        "variant": "deterministic",
+        "seed": 8,
+        "succ_curve": [
+          70.0,
+          24.0,
+          18.0,
+          19.0,
+          20.0,
+          18.0
+        ]
+      },
+      {
+        "n_links": 3,
+        "variant": "deterministic",
+        "seed": 9,
+        "succ_curve": [
+          70.0,
+          34.0,
+          18.0,
+          22.0,
+          19.0,
+          19.0
+        ]
+      },
+      {
+        "n_links": 3,
+        "variant": "signed",
+        "seed": 0,
+        "succ_curve": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 3,
+        "variant": "signed",
+        "seed": 1,
+        "succ_curve": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 3,
+        "variant": "signed",
+        "seed": 2,
+        "succ_curve": [
+          0.0,
+          3.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "n_links": 3,
+        "variant": "signed",
+        "seed": 3,
+        "succ_curve": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          2.0
+        ]
+      },
+      {
+        "n_links": 3,
+        "variant": "signed",
+        "seed": 4,
+        "succ_curve": [
+          2.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 3,
+        "variant": "signed",
+        "seed": 5,
+        "succ_curve": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 3,
+        "variant": "signed",
+        "seed": 6,
+        "succ_curve": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 3,
+        "variant": "signed",
+        "seed": 7,
+        "succ_curve": [
+          2.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 3,
+        "variant": "signed",
+        "seed": 8,
+        "succ_curve": [
+          0.0,
+          0.0,
+          2.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 3,
+        "variant": "signed",
+        "seed": 9,
+        "succ_curve": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 4,
+        "variant": "squared",
+        "seed": 0,
+        "succ_curve": [
+          18.0,
+          31.0,
+          51.0,
+          49.0,
+          23.0,
+          36.0
+        ]
+      },
+      {
+        "n_links": 4,
+        "variant": "squared",
+        "seed": 1,
+        "succ_curve": [
+          30.0,
+          41.0,
+          30.0,
+          45.0,
+          34.0,
+          38.0
+        ]
+      },
+      {
+        "n_links": 4,
+        "variant": "squared",
+        "seed": 2,
+        "succ_curve": [
+          7.000000000000001,
+          33.0,
+          53.0,
+          46.0,
+          25.0,
+          38.0
+        ]
+      },
+      {
+        "n_links": 4,
+        "variant": "squared",
+        "seed": 3,
+        "succ_curve": [
+          21.0,
+          25.0,
+          31.0,
+          48.0,
+          27.0,
+          35.0
+        ]
+      },
+      {
+        "n_links": 4,
+        "variant": "squared",
+        "seed": 4,
+        "succ_curve": [
+          37.0,
+          28.999999999999996,
+          31.0,
+          30.0,
+          46.0,
+          34.0
+        ]
+      },
+      {
+        "n_links": 4,
+        "variant": "squared",
+        "seed": 5,
+        "succ_curve": [
+          28.999999999999996,
+          40.0,
+          25.0,
+          34.0,
+          40.0,
+          40.0
+        ]
+      },
+      {
+        "n_links": 4,
+        "variant": "squared",
+        "seed": 6,
+        "succ_curve": [
+          19.0,
+          23.0,
+          33.0,
+          36.0,
+          39.0,
+          49.0
+        ]
+      },
+      {
+        "n_links": 4,
+        "variant": "squared",
+        "seed": 7,
+        "succ_curve": [
+          5.0,
+          12.0,
+          2.0,
+          9.0,
+          10.0,
+          6.0
+        ]
+      },
+      {
+        "n_links": 4,
+        "variant": "squared",
+        "seed": 8,
+        "succ_curve": [
+          30.0,
+          32.0,
+          27.0,
+          32.0,
+          21.0,
+          35.0
+        ]
+      },
+      {
+        "n_links": 4,
+        "variant": "squared",
+        "seed": 9,
+        "succ_curve": [
+          31.0,
+          43.0,
+          33.0,
+          45.0,
+          54.0,
+          54.0
+        ]
+      },
+      {
+        "n_links": 4,
+        "variant": "deterministic",
+        "seed": 0,
+        "succ_curve": [
+          74.0,
+          70.0,
+          60.0,
+          57.99999999999999,
+          63.0,
+          63.0
+        ]
+      },
+      {
+        "n_links": 4,
+        "variant": "deterministic",
+        "seed": 1,
+        "succ_curve": [
+          70.0,
+          68.0,
+          30.0,
+          51.0,
+          56.00000000000001,
+          56.00000000000001
+        ]
+      },
+      {
+        "n_links": 4,
+        "variant": "deterministic",
+        "seed": 2,
+        "succ_curve": [
+          18.0,
+          18.0,
+          20.0,
+          12.0,
+          14.000000000000002,
+          22.0
+        ]
+      },
+      {
+        "n_links": 4,
+        "variant": "deterministic",
+        "seed": 3,
+        "succ_curve": [
+          63.0,
+          59.0,
+          65.0,
+          62.0,
+          59.0,
+          55.00000000000001
+        ]
+      },
+      {
+        "n_links": 4,
+        "variant": "deterministic",
+        "seed": 4,
+        "succ_curve": [
+          42.0,
+          53.0,
+          64.0,
+          69.0,
+          64.0,
+          68.0
+        ]
+      },
+      {
+        "n_links": 4,
+        "variant": "deterministic",
+        "seed": 5,
+        "succ_curve": [
+          12.0,
+          15.0,
+          22.0,
+          21.0,
+          18.0,
+          20.0
+        ]
+      },
+      {
+        "n_links": 4,
+        "variant": "deterministic",
+        "seed": 6,
+        "succ_curve": [
+          41.0,
+          61.0,
+          53.0,
+          51.0,
+          48.0,
+          49.0
+        ]
+      },
+      {
+        "n_links": 4,
+        "variant": "deterministic",
+        "seed": 7,
+        "succ_curve": [
+          68.0,
+          65.0,
+          61.0,
+          62.0,
+          64.0,
+          56.99999999999999
+        ]
+      },
+      {
+        "n_links": 4,
+        "variant": "deterministic",
+        "seed": 8,
+        "succ_curve": [
+          65.0,
+          61.0,
+          60.0,
+          40.0,
+          47.0,
+          60.0
+        ]
+      },
+      {
+        "n_links": 4,
+        "variant": "deterministic",
+        "seed": 9,
+        "succ_curve": [
+          69.0,
+          62.0,
+          66.0,
+          47.0,
+          51.0,
+          62.0
+        ]
+      },
+      {
+        "n_links": 4,
+        "variant": "signed",
+        "seed": 0,
+        "succ_curve": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 4,
+        "variant": "signed",
+        "seed": 1,
+        "succ_curve": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 4,
+        "variant": "signed",
+        "seed": 2,
+        "succ_curve": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 4,
+        "variant": "signed",
+        "seed": 3,
+        "succ_curve": [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 4,
+        "variant": "signed",
+        "seed": 4,
+        "succ_curve": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 4,
+        "variant": "signed",
+        "seed": 5,
+        "succ_curve": [
+          0.0,
+          3.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 4,
+        "variant": "signed",
+        "seed": 6,
+        "succ_curve": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 4,
+        "variant": "signed",
+        "seed": 7,
+        "succ_curve": [
+          0.0,
+          0.0,
+          2.0,
+          0.0,
+          2.0,
+          1.0
+        ]
+      },
+      {
+        "n_links": 4,
+        "variant": "signed",
+        "seed": 8,
+        "succ_curve": [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 4,
+        "variant": "signed",
+        "seed": 9,
+        "succ_curve": [
+          0.0,
+          1.0,
+          1.0,
+          2.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 5,
+        "variant": "squared",
+        "seed": 0,
+        "succ_curve": [
+          20.0,
+          37.0,
+          32.0,
+          51.0,
+          37.0,
+          43.0
+        ]
+      },
+      {
+        "n_links": 5,
+        "variant": "squared",
+        "seed": 1,
+        "succ_curve": [
+          5.0,
+          20.0,
+          31.0,
+          24.0,
+          24.0,
+          28.999999999999996
+        ]
+      },
+      {
+        "n_links": 5,
+        "variant": "squared",
+        "seed": 2,
+        "succ_curve": [
+          6.0,
+          17.0,
+          25.0,
+          22.0,
+          42.0,
+          39.0
+        ]
+      },
+      {
+        "n_links": 5,
+        "variant": "squared",
+        "seed": 3,
+        "succ_curve": [
+          18.0,
+          16.0,
+          21.0,
+          33.0,
+          39.0,
+          35.0
+        ]
+      },
+      {
+        "n_links": 5,
+        "variant": "squared",
+        "seed": 4,
+        "succ_curve": [
+          22.0,
+          39.0,
+          21.0,
+          47.0,
+          51.0,
+          45.0
+        ]
+      },
+      {
+        "n_links": 5,
+        "variant": "squared",
+        "seed": 5,
+        "succ_curve": [
+          17.0,
+          19.0,
+          20.0,
+          16.0,
+          24.0,
+          34.0
+        ]
+      },
+      {
+        "n_links": 5,
+        "variant": "squared",
+        "seed": 6,
+        "succ_curve": [
+          17.0,
+          28.000000000000004,
+          28.999999999999996,
+          25.0,
+          24.0,
+          30.0
+        ]
+      },
+      {
+        "n_links": 5,
+        "variant": "squared",
+        "seed": 7,
+        "succ_curve": [
+          19.0,
+          17.0,
+          18.0,
+          23.0,
+          30.0,
+          30.0
+        ]
+      },
+      {
+        "n_links": 5,
+        "variant": "squared",
+        "seed": 8,
+        "succ_curve": [
+          24.0,
+          25.0,
+          38.0,
+          50.0,
+          40.0,
+          37.0
+        ]
+      },
+      {
+        "n_links": 5,
+        "variant": "squared",
+        "seed": 9,
+        "succ_curve": [
+          9.0,
+          25.0,
+          14.000000000000002,
+          20.0,
+          26.0,
+          39.0
+        ]
+      },
+      {
+        "n_links": 5,
+        "variant": "deterministic",
+        "seed": 0,
+        "succ_curve": [
+          39.0,
+          71.0,
+          56.99999999999999,
+          52.0,
+          56.00000000000001,
+          56.00000000000001
+        ]
+      },
+      {
+        "n_links": 5,
+        "variant": "deterministic",
+        "seed": 1,
+        "succ_curve": [
+          36.0,
+          62.0,
+          59.0,
+          64.0,
+          54.0,
+          59.0
+        ]
+      },
+      {
+        "n_links": 5,
+        "variant": "deterministic",
+        "seed": 2,
+        "succ_curve": [
+          39.0,
+          80.0,
+          66.0,
+          55.00000000000001,
+          50.0,
+          53.0
+        ]
+      },
+      {
+        "n_links": 5,
+        "variant": "deterministic",
+        "seed": 3,
+        "succ_curve": [
+          33.0,
+          66.0,
+          55.00000000000001,
+          62.0,
+          51.0,
+          56.99999999999999
+        ]
+      },
+      {
+        "n_links": 5,
+        "variant": "deterministic",
+        "seed": 4,
+        "succ_curve": [
+          43.0,
+          76.0,
+          61.0,
+          64.0,
+          56.00000000000001,
+          50.0
+        ]
+      },
+      {
+        "n_links": 5,
+        "variant": "deterministic",
+        "seed": 5,
+        "succ_curve": [
+          51.0,
+          56.00000000000001,
+          62.0,
+          59.0,
+          48.0,
+          61.0
+        ]
+      },
+      {
+        "n_links": 5,
+        "variant": "deterministic",
+        "seed": 6,
+        "succ_curve": [
+          42.0,
+          63.0,
+          56.99999999999999,
+          53.0,
+          67.0,
+          56.99999999999999
+        ]
+      },
+      {
+        "n_links": 5,
+        "variant": "deterministic",
+        "seed": 7,
+        "succ_curve": [
+          42.0,
+          54.0,
+          48.0,
+          51.0,
+          39.0,
+          42.0
+        ]
+      },
+      {
+        "n_links": 5,
+        "variant": "deterministic",
+        "seed": 8,
+        "succ_curve": [
+          41.0,
+          73.0,
+          62.0,
+          59.0,
+          60.0,
+          53.0
+        ]
+      },
+      {
+        "n_links": 5,
+        "variant": "deterministic",
+        "seed": 9,
+        "succ_curve": [
+          52.0,
+          50.0,
+          49.0,
+          49.0,
+          47.0,
+          41.0
+        ]
+      },
+      {
+        "n_links": 5,
+        "variant": "signed",
+        "seed": 0,
+        "succ_curve": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 5,
+        "variant": "signed",
+        "seed": 1,
+        "succ_curve": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 5,
+        "variant": "signed",
+        "seed": 2,
+        "succ_curve": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 5,
+        "variant": "signed",
+        "seed": 3,
+        "succ_curve": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 5,
+        "variant": "signed",
+        "seed": 4,
+        "succ_curve": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 5,
+        "variant": "signed",
+        "seed": 5,
+        "succ_curve": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 5,
+        "variant": "signed",
+        "seed": 6,
+        "succ_curve": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 5,
+        "variant": "signed",
+        "seed": 7,
+        "succ_curve": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 5,
+        "variant": "signed",
+        "seed": 8,
+        "succ_curve": [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 5,
+        "variant": "signed",
+        "seed": 9,
+        "succ_curve": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 6,
+        "variant": "squared",
+        "seed": 0,
+        "succ_curve": [
+          5.0,
+          18.0,
+          22.0,
+          20.0,
+          36.0,
+          15.0
+        ]
+      },
+      {
+        "n_links": 6,
+        "variant": "squared",
+        "seed": 1,
+        "succ_curve": [
+          12.0,
+          14.000000000000002,
+          20.0,
+          21.0,
+          27.0,
+          21.0
+        ]
+      },
+      {
+        "n_links": 6,
+        "variant": "squared",
+        "seed": 2,
+        "succ_curve": [
+          8.0,
+          19.0,
+          21.0,
+          26.0,
+          25.0,
+          30.0
+        ]
+      },
+      {
+        "n_links": 6,
+        "variant": "squared",
+        "seed": 3,
+        "succ_curve": [
+          9.0,
+          26.0,
+          34.0,
+          26.0,
+          40.0,
+          32.0
+        ]
+      },
+      {
+        "n_links": 6,
+        "variant": "squared",
+        "seed": 4,
+        "succ_curve": [
+          12.0,
+          26.0,
+          11.0,
+          26.0,
+          36.0,
+          21.0
+        ]
+      },
+      {
+        "n_links": 6,
+        "variant": "squared",
+        "seed": 5,
+        "succ_curve": [
+          6.0,
+          10.0,
+          13.0,
+          18.0,
+          20.0,
+          24.0
+        ]
+      },
+      {
+        "n_links": 6,
+        "variant": "squared",
+        "seed": 6,
+        "succ_curve": [
+          5.0,
+          9.0,
+          9.0,
+          28.999999999999996,
+          21.0,
+          22.0
+        ]
+      },
+      {
+        "n_links": 6,
+        "variant": "squared",
+        "seed": 7,
+        "succ_curve": [
+          10.0,
+          24.0,
+          17.0,
+          11.0,
+          20.0,
+          24.0
+        ]
+      },
+      {
+        "n_links": 6,
+        "variant": "squared",
+        "seed": 8,
+        "succ_curve": [
+          5.0,
+          15.0,
+          36.0,
+          40.0,
+          21.0,
+          37.0
+        ]
+      },
+      {
+        "n_links": 6,
+        "variant": "squared",
+        "seed": 9,
+        "succ_curve": [
+          6.0,
+          15.0,
+          16.0,
+          17.0,
+          17.0,
+          37.0
+        ]
+      },
+      {
+        "n_links": 6,
+        "variant": "deterministic",
+        "seed": 0,
+        "succ_curve": [
+          27.0,
+          69.0,
+          67.0,
+          56.99999999999999,
+          49.0,
+          59.0
+        ]
+      },
+      {
+        "n_links": 6,
+        "variant": "deterministic",
+        "seed": 1,
+        "succ_curve": [
+          21.0,
+          52.0,
+          50.0,
+          47.0,
+          45.0,
+          56.99999999999999
+        ]
+      },
+      {
+        "n_links": 6,
+        "variant": "deterministic",
+        "seed": 2,
+        "succ_curve": [
+          36.0,
+          46.0,
+          56.99999999999999,
+          61.0,
+          57.99999999999999,
+          50.0
+        ]
+      },
+      {
+        "n_links": 6,
+        "variant": "deterministic",
+        "seed": 3,
+        "succ_curve": [
+          32.0,
+          51.0,
+          52.0,
+          59.0,
+          59.0,
+          46.0
+        ]
+      },
+      {
+        "n_links": 6,
+        "variant": "deterministic",
+        "seed": 4,
+        "succ_curve": [
+          38.0,
+          73.0,
+          56.00000000000001,
+          61.0,
+          50.0,
+          55.00000000000001
+        ]
+      },
+      {
+        "n_links": 6,
+        "variant": "deterministic",
+        "seed": 5,
+        "succ_curve": [
+          17.0,
+          30.0,
+          26.0,
+          28.000000000000004,
+          26.0,
+          36.0
+        ]
+      },
+      {
+        "n_links": 6,
+        "variant": "deterministic",
+        "seed": 6,
+        "succ_curve": [
+          15.0,
+          19.0,
+          24.0,
+          34.0,
+          36.0,
+          22.0
+        ]
+      },
+      {
+        "n_links": 6,
+        "variant": "deterministic",
+        "seed": 7,
+        "succ_curve": [
+          38.0,
+          54.0,
+          44.0,
+          56.00000000000001,
+          49.0,
+          52.0
+        ]
+      },
+      {
+        "n_links": 6,
+        "variant": "deterministic",
+        "seed": 8,
+        "succ_curve": [
+          26.0,
+          51.0,
+          56.99999999999999,
+          54.0,
+          47.0,
+          45.0
+        ]
+      },
+      {
+        "n_links": 6,
+        "variant": "deterministic",
+        "seed": 9,
+        "succ_curve": [
+          21.0,
+          39.0,
+          53.0,
+          51.0,
+          60.0,
+          56.00000000000001
+        ]
+      },
+      {
+        "n_links": 6,
+        "variant": "signed",
+        "seed": 0,
+        "succ_curve": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 6,
+        "variant": "signed",
+        "seed": 1,
+        "succ_curve": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 6,
+        "variant": "signed",
+        "seed": 2,
+        "succ_curve": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 6,
+        "variant": "signed",
+        "seed": 3,
+        "succ_curve": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 6,
+        "variant": "signed",
+        "seed": 4,
+        "succ_curve": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 6,
+        "variant": "signed",
+        "seed": 5,
+        "succ_curve": [
+          2.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 6,
+        "variant": "signed",
+        "seed": 6,
+        "succ_curve": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 6,
+        "variant": "signed",
+        "seed": 7,
+        "succ_curve": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 6,
+        "variant": "signed",
+        "seed": 8,
+        "succ_curve": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "n_links": 6,
+        "variant": "signed",
+        "seed": 9,
+        "succ_curve": [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "wall_s": 199.6172993183136
+}

@@ -1,0 +1,21 @@
+[run] config=r_exp22_deterministic_mismatch.py kind=r_exp22_deterministic_mismatch run_dir=runs/20261207-154637_r_exp22_deterministic_mismatch smoke=False
+n_links=3 exact            exact: sq= 34.0% det= 19.2%  (52.6s elapsed)
+n_links=3 nonuniform_length=±0.01 jac_only: sq= 28.6% det= 19.4%  state_only: sq= 28.5% det= 20.0%  combined: sq= 21.3% det= 19.8%  (205.5s elapsed)
+n_links=3 nonuniform_length=±0.1 jac_only: sq= 28.5% det= 19.7%  state_only: sq= 39.2% det= 21.0%  combined: sq= 33.1% det= 20.5%  (355.2s elapsed)
+n_links=3 nonuniform_length=±0.5 jac_only: sq= 34.6% det= 19.8%  state_only: sq= 16.1% det= 22.9%  combined: sq= 29.6% det= 21.6%  (503.9s elapsed)
+n_links=3 angle=+0.0       jac_only: sq= 34.0% det= 19.2%  state_only: sq= 34.0% det= 19.2%  combined: sq= 34.0% det= 19.2%  (653.3s elapsed)
+n_links=3 angle=+0.01      jac_only: sq= 21.3% det= 18.2%  state_only: sq= 27.1% det= 22.7%  combined: sq= 30.7% det= 21.0%  (801.4s elapsed)
+n_links=3 angle=+0.05      jac_only: sq= 24.5% det= 10.9%  state_only: sq= 19.8% det= 21.6%  combined: sq= 23.8% det= 20.6%  (949.9s elapsed)
+n_links=3 angle=+0.1       jac_only: sq= 18.2% det= 11.0%  state_only: sq=  4.1% det=  6.7%  combined: sq=  4.0% det=  4.0%  (1110.5s elapsed)
+n_links=5 exact            exact: sq= 37.2% det= 51.0%  (1163.2s elapsed)
+n_links=5 nonuniform_length=±0.01 jac_only: sq= 37.7% det= 53.2%  state_only: sq= 39.4% det= 53.1%  combined: sq= 34.3% det= 51.8%  (1321.2s elapsed)
+n_links=5 nonuniform_length=±0.1 jac_only: sq= 32.4% det= 52.3%  state_only: sq= 32.4% det= 41.6%  combined: sq= 31.8% det= 43.8%  (1483.5s elapsed)
+n_links=5 nonuniform_length=±0.5 jac_only: sq= 10.9% det= 19.3%  state_only: sq=  6.7% det=  9.6%  combined: sq= 12.5% det= 16.2%  (1657.2s elapsed)
+n_links=5 angle=+0.0       jac_only: sq= 37.2% det= 51.0%  state_only: sq= 37.2% det= 51.0%  combined: sq= 37.2% det= 51.0%  (1814.7s elapsed)
+n_links=5 angle=+0.01      jac_only: sq= 37.8% det= 51.5%  state_only: sq= 38.1% det= 45.1%  combined: sq= 38.0% det= 49.3%  (1973.8s elapsed)
+n_links=5 angle=+0.05      jac_only: sq= 38.6% det= 52.6%  state_only: sq= 17.4% det= 20.8%  combined: sq= 27.8% det= 38.8%  (2138.5s elapsed)
+n_links=5 angle=+0.1       jac_only: sq= 27.1% det= 37.9%  state_only: sq=  4.5% det=  5.1%  combined: sq= 12.3% det= 13.3%  (2312.6s elapsed)
+
+total wall time: 2312.6s
+
+[run] total wall time: 2312.6s

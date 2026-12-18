@@ -1,0 +1,24 @@
+[run] config=r_exp3_direct_controller.py kind=r_exp3_direct_controller run_dir=runs/20261205-233941_r_exp3_direct_controller smoke=False
+n_links=2 done (32.4s elapsed)
+n_links=3 done (71.0s elapsed)
+n_links=4 done (112.1s elapsed)
+n_links=5 done (155.2s elapsed)
+n_links=6 done (200.0s elapsed)
+
+=== summary (mean over seeds) ===
+--- ungated ---
+  n_links=2  | scalar: succ= 68.9% held=0.146 | geometric_learned: succ= 53.8% held=0.064 | direct_controller: succ= 97.5% held=0.598
+  n_links=3  | scalar: succ= 56.3% held=0.132 | geometric_learned: succ= 28.6% held=0.151 | direct_controller: succ= 98.3% held=0.332
+  n_links=4  | scalar: succ= 12.9% held=0.102 | geometric_learned: succ= 33.8% held=0.130 | direct_controller: succ= 82.2% held=0.198
+  n_links=5  | scalar: succ=  6.7% held=0.055 | geometric_learned: succ= 39.1% held=0.089 | direct_controller: succ= 56.2% held=0.128
+  n_links=6  | scalar: succ=  0.7% held=0.047 | geometric_learned: succ= 27.4% held=0.126 | direct_controller: succ= 34.4% held=0.081
+--- gated ---
+  n_links=2  | scalar: succ= 39.0% held=1.000 | geometric_learned: succ=  0.0% held=nan | direct_controller: succ= 37.7% held=1.000
+  n_links=3  | scalar: succ= 53.3% held=0.996 | geometric_learned: succ= 19.7% held=0.475 | direct_controller: succ= 86.8% held=1.000
+  n_links=4  | scalar: succ=  8.2% held=0.971 | geometric_learned: succ= 21.5% held=0.604 | direct_controller: succ= 96.5% held=1.000
+  n_links=5  | scalar: succ=  8.6% held=0.463 | geometric_learned: succ= 43.1% held=0.666 | direct_controller: succ= 97.5% held=1.000
+  n_links=6  | scalar: succ=  2.2% held=0.398 | geometric_learned: succ= 43.6% held=0.494 | direct_controller: succ= 96.9% held=1.000
+
+total wall time: 200.0s
+
+[run] total wall time: 200.0s

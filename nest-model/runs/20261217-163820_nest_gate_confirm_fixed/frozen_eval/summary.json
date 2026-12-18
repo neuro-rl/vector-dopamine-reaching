@@ -1,0 +1,62 @@
+{
+  "run_dir": "runs/20261217-163820_nest_gate_confirm_fixed",
+  "task1_training_tail_metrics": {
+    "tail_succ_vector_vs_scalar": {
+      "n": 10,
+      "mean_a": 0.1075,
+      "sd_a": 0.03129163892586431,
+      "mean_b": 0.0,
+      "sd_b": 0.0,
+      "mean_diff": 0.1075,
+      "median_diff": 0.10833333333333334,
+      "ci_lo": 0.09,
+      "ci_hi": 0.12666666666666668,
+      "rank_biserial": 1.0,
+      "p_exact": 0.001953125,
+      "n_tied_seeds": 0,
+      "note": "full-precision values from checkpoint meta"
+    },
+    "tail_d_vector_vs_scalar": {
+      "n": 10,
+      "mean_a": 1.0208000000000002,
+      "sd_a": 0.03542428545503774,
+      "mean_b": 1.22309,
+      "sd_b": 0.020025619701883015,
+      "mean_diff": -0.20229,
+      "median_diff": -0.19920000000000004,
+      "ci_lo": -0.22647999999999996,
+      "ci_hi": -0.17749925000000008,
+      "rank_biserial": -1.0,
+      "p_exact": 0.001953125,
+      "n_tied_seeds": 0,
+      "note": "values parsed from out.log at 3dp (tail_d not stored in checkpoint meta)"
+    }
+  },
+  "task2_frozen_eval": {
+    "n_episodes_per_checkpoint": 200,
+    "eval_seed_convention": "900 + train_seed (independent NEST-kernel reseed, same convention as rate-model replay_checkpoint.py)",
+    "verified_no_weight_change_all_20_checkpoints": true,
+    "scalar_mean_frozen_succ_pct": 0.0,
+    "scalar_sem_frozen_succ_pct": 0.0,
+    "vector_mean_frozen_succ_pct": 11.850000000000001,
+    "vector_sem_frozen_succ_pct": 0.9251126057585277,
+    "scalar_mean_distance": 1.216320216997906,
+    "scalar_sem_distance": 0.018734344408793957,
+    "vector_mean_distance": 1.0096113271479912,
+    "vector_sem_distance": 0.01200066396307298,
+    "frozen_succ_vector_vs_scalar": {
+      "n": 10,
+      "mean_a": 0.11850000000000002,
+      "sd_a": 0.029254629263303494,
+      "mean_b": 0.0,
+      "sd_b": 0.0,
+      "mean_diff": 0.11850000000000002,
+      "median_diff": 0.11,
+      "ci_lo": 0.10300000000000001,
+      "ci_hi": 0.1375,
+      "rank_biserial": 1.0,
+      "p_exact": 0.001953125,
+      "n_tied_seeds": 0
+    }
+  }
+}

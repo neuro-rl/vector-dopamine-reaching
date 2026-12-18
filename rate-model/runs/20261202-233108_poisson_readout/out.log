@@ -1,0 +1,16 @@
+[run] config=poisson_readout.py kind=credit_scaling run_dir=runs/20261202-233108_poisson_readout smoke=False
+n_links=2 variant=          intended  frozen_succ= 52.7%(+/- 5.9)  frozen_d=0.1886  tail_succ= 45.6%  [done]
+n_links=2 variant=            vector  frozen_succ= 72.8%(+/- 3.8)  frozen_d=0.1643  tail_succ= 68.6%  [done]
+n_links=3 variant=          intended  frozen_succ= 29.9%(+/-13.6)  frozen_d=0.2952  tail_succ= 36.6%  [done]
+n_links=3 variant=            vector  frozen_succ= 29.5%(+/- 7.1)  frozen_d=0.3170  tail_succ= 24.2%  [done]
+n_links=4 variant=          intended  frozen_succ= 15.4%(+/-13.3)  frozen_d=0.5906  tail_succ= 18.4%  [done]
+n_links=4 variant=            vector  frozen_succ= 38.7%(+/-17.5)  frozen_d=0.3668  tail_succ= 33.1%  [done]
+n_links=5 variant=          intended  frozen_succ=  6.2%(+/- 4.8)  frozen_d=1.5980  tail_succ=  4.7%  [done]
+n_links=5 variant=            vector  frozen_succ= 26.3%(+/-11.8)  frozen_d=0.6099  tail_succ= 24.9%  [done]
+n_links=6 variant=          intended  frozen_succ=  1.3%(+/- 1.7)  frozen_d=2.9890  tail_succ=  1.6%  [done]
+n_links=6 variant=            vector  frozen_succ= 13.8%(+/- 9.3)  frozen_d=1.0109  tail_succ= 17.9%  [done]
+
+gap (vector-scalar) at n_links=2: 20.1
+gap (vector-scalar) at n_links=6: 12.5
+
+[run] total wall time: 136.5s

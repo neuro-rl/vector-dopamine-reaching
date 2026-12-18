@@ -1,0 +1,25 @@
+[run] config=r_exp2_constant_length.py kind=r_exp2_constant_length run_dir=runs/20261205-234002_r_exp2_constant_length smoke=False
+[variable_length] n_links=2 link_length=1.000 variant=intended  succ= 68.9%  (19.5s elapsed)
+[variable_length] n_links=2 link_length=1.000 variant=vector    succ= 53.8%  (19.5s elapsed)
+[variable_length] n_links=3 link_length=1.000 variant=intended  succ= 56.3%  (41.2s elapsed)
+[variable_length] n_links=3 link_length=1.000 variant=vector    succ= 28.6%  (41.2s elapsed)
+[variable_length] n_links=4 link_length=1.000 variant=intended  succ= 12.9%  (65.0s elapsed)
+[variable_length] n_links=4 link_length=1.000 variant=vector    succ= 33.8%  (65.0s elapsed)
+[variable_length] n_links=5 link_length=1.000 variant=intended  succ=  6.7%  (89.9s elapsed)
+[variable_length] n_links=5 link_length=1.000 variant=vector    succ= 39.1%  (89.9s elapsed)
+[variable_length] n_links=6 link_length=1.000 variant=intended  succ=  0.7%  (116.4s elapsed)
+[variable_length] n_links=6 link_length=1.000 variant=vector    succ= 27.4%  (116.4s elapsed)
+[constant_length] n_links=2 link_length=1.000 variant=intended  succ= 68.9%  (136.0s elapsed)
+[constant_length] n_links=2 link_length=1.000 variant=vector    succ= 53.8%  (136.0s elapsed)
+[constant_length] n_links=3 link_length=0.667 variant=intended  succ= 46.1%  (156.2s elapsed)
+[constant_length] n_links=3 link_length=0.667 variant=vector    succ= 40.6%  (156.2s elapsed)
+[constant_length] n_links=4 link_length=0.500 variant=intended  succ= 58.3%  (175.9s elapsed)
+[constant_length] n_links=4 link_length=0.500 variant=vector    succ= 69.3%  (175.9s elapsed)
+[constant_length] n_links=5 link_length=0.400 variant=intended  succ= 50.1%  (194.1s elapsed)
+[constant_length] n_links=5 link_length=0.400 variant=vector    succ= 72.5%  (194.1s elapsed)
+[constant_length] n_links=6 link_length=0.333 variant=intended  succ= 48.6%  (213.7s elapsed)
+[constant_length] n_links=6 link_length=0.333 variant=vector    succ= 74.4%  (213.7s elapsed)
+
+total wall time: 213.7s
+
+[run] total wall time: 213.7s

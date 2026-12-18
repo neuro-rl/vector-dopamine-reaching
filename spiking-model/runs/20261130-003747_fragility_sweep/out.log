@@ -1,0 +1,234 @@
+[run] config=fragility_sweep.py kind=fragility_sweep run_dir=runs/20261130-003747_fragility_sweep smoke=False
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n3_seed0/ep0_spikes.npz
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n2_seed0/ep0_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n3_seed0/ep0_raster.pdf
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n2_seed0/ep0_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n3_seed0/ep0_rates.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n2_seed0/ep0_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n3_seed0/ep100_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n3_seed0/ep100_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n3_seed0/ep100_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n2_seed0/ep100_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n2_seed0/ep100_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n2_seed0/ep100_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n3_seed0/ep200_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n3_seed0/ep200_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n3_seed0/ep200_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n3_seed0/ep300_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n3_seed0/ep300_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n3_seed0/ep300_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n2_seed0/ep200_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n2_seed0/ep200_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n2_seed0/ep200_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n3_seed0/ep400_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n3_seed0/ep400_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n3_seed0/ep400_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n4_seed0/ep0_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n4_seed0/ep0_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n4_seed0/ep0_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n2_seed0/ep300_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n2_seed0/ep300_raster.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n3_seed0/ep500_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n3_seed0/ep500_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n2_seed0/ep300_rates.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n3_seed0/ep500_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n4_seed0/ep100_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n4_seed0/ep100_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n4_seed0/ep100_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n2_seed0/ep400_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n2_seed0/ep400_raster.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n3_seed0/ep599_spikes.npz
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n2_seed0/ep400_rates.pdf
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n3_seed0/ep599_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n3_seed0/ep599_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n4_seed0/ep200_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n4_seed0/ep200_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n4_seed0/ep200_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n2_seed0/ep500_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n2_seed0/ep500_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n2_seed0/ep500_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n5_seed0/ep0_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n5_seed0/ep0_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n5_seed0/ep0_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n2_seed0/ep599_spikes.npz
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n4_seed0/ep300_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n2_seed0/ep599_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n2_seed0/ep599_rates.pdf
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n4_seed0/ep300_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n4_seed0/ep300_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n5_seed0/ep100_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n5_seed0/ep100_raster.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n4_seed0/ep400_spikes.npz
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n5_seed0/ep100_rates.pdf
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n4_seed0/ep400_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n4_seed0/ep400_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n6_seed0/ep0_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n6_seed0/ep0_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n6_seed0/ep0_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n4_seed0/ep500_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n4_seed0/ep500_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n4_seed0/ep500_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n5_seed0/ep200_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n5_seed0/ep200_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n5_seed0/ep200_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n6_seed0/ep100_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n6_seed0/ep100_raster.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n4_seed0/ep599_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n4_seed0/ep599_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n6_seed0/ep100_rates.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n4_seed0/ep599_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n5_seed0/ep300_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n5_seed0/ep300_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n5_seed0/ep300_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n6_seed0/ep200_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n6_seed0/ep200_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n6_seed0/ep200_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n5_seed0/ep400_spikes.npz
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n6_seed0/ep300_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n5_seed0/ep400_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n5_seed0/ep400_rates.pdf
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n6_seed0/ep300_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n6_seed0/ep300_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/vector_n2_seed0/ep0_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/vector_n2_seed0/ep0_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/vector_n2_seed0/ep0_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n6_seed0/ep400_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n6_seed0/ep400_raster.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n5_seed0/ep500_spikes.npz
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n6_seed0/ep400_rates.pdf
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n5_seed0/ep500_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n5_seed0/ep500_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/vector_n2_seed0/ep100_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/vector_n2_seed0/ep100_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/vector_n2_seed0/ep100_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n6_seed0/ep500_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n6_seed0/ep500_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n6_seed0/ep500_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n5_seed0/ep599_spikes.npz
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/vector_n2_seed0/ep200_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/vector_n2_seed0/ep200_raster.pdf
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n5_seed0/ep599_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/vector_n2_seed0/ep200_rates.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n5_seed0/ep599_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/vector_n3_seed0/ep0_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/vector_n3_seed0/ep0_raster.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n6_seed0/ep599_spikes.npz
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/vector_n3_seed0/ep0_rates.pdf
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n6_seed0/ep599_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/scalar_n6_seed0/ep599_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/vector_n2_seed0/ep300_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/vector_n2_seed0/ep300_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/vector_n2_seed0/ep300_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/vector_n3_seed0/ep100_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/vector_n3_seed0/ep100_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/vector_n3_seed0/ep100_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/vector_n2_seed0/ep400_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/vector_n2_seed0/ep400_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/vector_n2_seed0/ep400_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/vector_n3_seed0/ep200_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/vector_n3_seed0/ep200_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/vector_n3_seed0/ep200_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/vector_n2_seed0/ep500_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/vector_n2_seed0/ep500_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/vector_n2_seed0/ep500_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/vector_n3_seed0/ep300_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/vector_n3_seed0/ep300_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/vector_n3_seed0/ep300_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/vector_n2_seed0/ep599_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/vector_n2_seed0/ep599_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/vector_n2_seed0/ep599_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/vector_n3_seed0/ep400_spikes.npz
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/vector_n4_seed0/ep0_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/vector_n3_seed0/ep400_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/vector_n3_seed0/ep400_rates.pdf
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/vector_n4_seed0/ep0_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/vector_n4_seed0/ep0_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/vector_n3_seed0/ep500_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/vector_n3_seed0/ep500_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/vector_n3_seed0/ep500_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/vector_n5_seed0/ep0_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/vector_n5_seed0/ep0_raster.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/vector_n4_seed0/ep100_spikes.npz
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/vector_n5_seed0/ep0_rates.pdf
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/vector_n4_seed0/ep100_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/vector_n4_seed0/ep100_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/vector_n3_seed0/ep599_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/vector_n3_seed0/ep599_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/vector_n3_seed0/ep599_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/vector_n5_seed0/ep100_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/vector_n5_seed0/ep100_raster.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/vector_n4_seed0/ep200_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/vector_n4_seed0/ep200_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/vector_n5_seed0/ep100_rates.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/vector_n4_seed0/ep200_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/vector_n5_seed0/ep200_spikes.npz
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/vector_n4_seed0/ep300_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/vector_n5_seed0/ep200_raster.pdf
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/vector_n4_seed0/ep300_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/vector_n5_seed0/ep200_rates.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/vector_n4_seed0/ep300_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/vector_n4_seed0/ep400_spikes.npz
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/vector_n5_seed0/ep300_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/vector_n4_seed0/ep400_raster.pdf
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/vector_n5_seed0/ep300_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/vector_n4_seed0/ep400_rates.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/vector_n5_seed0/ep300_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/vector_n6_seed0/ep0_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/vector_n6_seed0/ep0_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/vector_n6_seed0/ep0_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/vector_n4_seed0/ep500_spikes.npz
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/vector_n5_seed0/ep400_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/vector_n4_seed0/ep500_raster.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/vector_n6_seed0/ep100_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/vector_n5_seed0/ep400_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/vector_n4_seed0/ep500_rates.pdf
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/vector_n6_seed0/ep100_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/vector_n5_seed0/ep400_rates.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/vector_n6_seed0/ep100_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/vector_n4_seed0/ep599_spikes.npz
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/vector_n6_seed0/ep200_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/vector_n4_seed0/ep599_raster.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/vector_n5_seed0/ep500_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/vector_n6_seed0/ep200_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/vector_n4_seed0/ep599_rates.pdf
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/vector_n5_seed0/ep500_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/vector_n6_seed0/ep200_rates.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/vector_n5_seed0/ep500_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/vector_n6_seed0/ep300_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/vector_n6_seed0/ep300_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/vector_n6_seed0/ep300_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/vector_n5_seed0/ep599_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/vector_n5_seed0/ep599_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/vector_n5_seed0/ep599_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/vector_n6_seed0/ep400_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/vector_n6_seed0/ep400_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/vector_n6_seed0/ep400_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/vector_n6_seed0/ep500_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/vector_n6_seed0/ep500_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/vector_n6_seed0/ep500_rates.pdf
+[OK] Spike data saved to: runs/20261130-003747_fragility_sweep/debug/vector_n6_seed0/ep599_spikes.npz
+[OK] Raster PDF saved to: runs/20261130-003747_fragility_sweep/debug/vector_n6_seed0/ep599_raster.pdf
+[OK] Spike-bin PDF (Hz per neuron) saved to: runs/20261130-003747_fragility_sweep/debug/vector_n6_seed0/ep599_rates.pdf
+eta: scalar=7.50e-05  vector=1.50e-06
+learned criterion: last-100-episode success rate >= 10%
+
+ joints   scalar frac   vector frac     gap    scalar d    vector d
+      2           20%           60%      40       1.163       0.745
+      3            0%           60%      60       2.339       0.781
+      4            0%           20%      20       2.914       1.027
+      5            0%           40%      40       3.454       1.258
+      6            0%            0%       0       3.990       1.757
+
+per-seed success%, paired by seed:
+  joints=2 scalar: [17.  0.  7.  0.  0.  0.  0.  0. 16.  6.]
+  joints=2 vector: [42.  1. 31.  0. 26.  0. 25. 12.  0. 19.]
+  joints=3 scalar: [0. 0. 0. 0. 2. 3. 0. 0. 0. 0.]
+  joints=3 vector: [ 4. 17. 19. 23.  5.  6.  0. 16. 16. 12.]
+  joints=4 scalar: [0. 0. 3. 0. 0. 0. 0. 0. 0. 0.]
+  joints=4 vector: [12.  3.  5.  4.  0. 12.  9.  3.  6.  9.]
+  joints=5 scalar: [0. 0. 0. 1. 0. 0. 0. 0. 0. 0.]
+  joints=5 vector: [ 3. 10.  0. 10.  8.  3. 17. 11.  5.  2.]
+  joints=6 scalar: [0. 0. 0. 0. 0. 0. 0. 0. 0. 4.]
+  joints=6 vector: [0. 8. 0. 1. 0. 8. 2. 1. 0. 1.]
+
+[run] total wall time: 151.5s

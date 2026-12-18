@@ -1,0 +1,13 @@
+[run] config=r_exp13_gate_factorial.py kind=r_exp13_gate_factorial run_dir=runs/20261205-234006_r_exp13_gate_factorial smoke=False
+n_links=3 done (196.7s elapsed)
+n_links=5 done (395.2s elapsed)
+n_links=6 done (598.6s elapsed)
+
+=== summary (mean over seeds): gate effect (gated - ungated), per method ===
+  n_links=3  | scalar: d_succ=-57.9 d_held=+0.358 | geometric: d_succ=+11.1 d_held=+0.329 | direct_controller: d_succ=-11.5 d_held=+0.668
+  n_links=5  | scalar: d_succ= -1.6 d_held=+0.599 | geometric: d_succ=+19.3 d_held=+0.492 | direct_controller: d_succ=+41.3 d_held=+0.872
+  n_links=6  | scalar: d_succ= +2.1 d_held=+0.341 | geometric: d_succ=+27.8 d_held=+0.417 | direct_controller: d_succ=+62.5 d_held=+0.919
+
+total wall time: 598.6s
+
+[run] total wall time: 598.6s

@@ -1,0 +1,1282 @@
+{
+  "config": "r_exp23_shuffled_credit_deterministic.py",
+  "kind": "r_exp23_shuffled_credit_deterministic",
+  "cfg": {
+    "n_links": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "n_episodes": 600,
+    "eta": 0.1,
+    "action_limit": 1.0,
+    "video_episodes": null
+  },
+  "results": [
+    {
+      "n_links": 2,
+      "seed": 0,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 57.333333333333336,
+      "held_frac": 0.06043975933906813,
+      "dist_mean": 0.5187687958209863,
+      "n_touched": 86
+    },
+    {
+      "n_links": 2,
+      "seed": 0,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        1,
+        0
+      ],
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.807263325589808,
+      "n_touched": 0
+    },
+    {
+      "n_links": 2,
+      "seed": 1,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 58.666666666666664,
+      "held_frac": 0.06208829733140175,
+      "dist_mean": 0.49984940406952644,
+      "n_touched": 88
+    },
+    {
+      "n_links": 2,
+      "seed": 1,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        1,
+        0
+      ],
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.8060309881284563,
+      "n_touched": 0
+    },
+    {
+      "n_links": 2,
+      "seed": 2,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 50.0,
+      "held_frac": 0.06390888242591028,
+      "dist_mean": 0.5953727717551522,
+      "n_touched": 75
+    },
+    {
+      "n_links": 2,
+      "seed": 2,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        1,
+        0
+      ],
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.8062903849281654,
+      "n_touched": 0
+    },
+    {
+      "n_links": 2,
+      "seed": 3,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 53.333333333333336,
+      "held_frac": 0.06376872369761302,
+      "dist_mean": 0.5545766051156478,
+      "n_touched": 80
+    },
+    {
+      "n_links": 2,
+      "seed": 3,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        1,
+        0
+      ],
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.8051741851334954,
+      "n_touched": 0
+    },
+    {
+      "n_links": 2,
+      "seed": 4,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 53.333333333333336,
+      "held_frac": 0.06357708344502075,
+      "dist_mean": 0.5621307293048454,
+      "n_touched": 80
+    },
+    {
+      "n_links": 2,
+      "seed": 4,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        1,
+        0
+      ],
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.8068864821720594,
+      "n_touched": 0
+    },
+    {
+      "n_links": 2,
+      "seed": 5,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 56.00000000000001,
+      "held_frac": 0.06800028291486716,
+      "dist_mean": 0.5334325279364047,
+      "n_touched": 84
+    },
+    {
+      "n_links": 2,
+      "seed": 5,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        1,
+        0
+      ],
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.806156672701491,
+      "n_touched": 0
+    },
+    {
+      "n_links": 2,
+      "seed": 6,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 57.333333333333336,
+      "held_frac": 0.06585962831777864,
+      "dist_mean": 0.5158650167564286,
+      "n_touched": 86
+    },
+    {
+      "n_links": 2,
+      "seed": 6,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        1,
+        0
+      ],
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.8075132582131956,
+      "n_touched": 0
+    },
+    {
+      "n_links": 2,
+      "seed": 7,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 62.0,
+      "held_frac": 0.06917546030948606,
+      "dist_mean": 0.46509053490703006,
+      "n_touched": 93
+    },
+    {
+      "n_links": 2,
+      "seed": 7,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        1,
+        0
+      ],
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.8060093250483198,
+      "n_touched": 0
+    },
+    {
+      "n_links": 2,
+      "seed": 8,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 44.0,
+      "held_frac": 0.058773630519338364,
+      "dist_mean": 0.6666871061973207,
+      "n_touched": 66
+    },
+    {
+      "n_links": 2,
+      "seed": 8,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        1,
+        0
+      ],
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.8072360369981775,
+      "n_touched": 0
+    },
+    {
+      "n_links": 2,
+      "seed": 9,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 46.666666666666664,
+      "held_frac": 0.06364811554605891,
+      "dist_mean": 0.6327184645118807,
+      "n_touched": 70
+    },
+    {
+      "n_links": 2,
+      "seed": 9,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        1,
+        0
+      ],
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.8070060395005729,
+      "n_touched": 0
+    },
+    {
+      "n_links": 3,
+      "seed": 0,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 17.333333333333336,
+      "held_frac": 0.30544336954082546,
+      "dist_mean": 0.19431547282376702,
+      "n_touched": 26
+    },
+    {
+      "n_links": 3,
+      "seed": 0,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        2,
+        0,
+        1
+      ],
+      "succ": 4.0,
+      "held_frac": 0.05916680999885334,
+      "dist_mean": 0.8728590872700185,
+      "n_touched": 6
+    },
+    {
+      "n_links": 3,
+      "seed": 1,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 24.0,
+      "held_frac": 0.10957731011037693,
+      "dist_mean": 0.17406574864562074,
+      "n_touched": 36
+    },
+    {
+      "n_links": 3,
+      "seed": 1,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        2,
+        0,
+        1
+      ],
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 1.220374098361089,
+      "n_touched": 0
+    },
+    {
+      "n_links": 3,
+      "seed": 2,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 14.000000000000002,
+      "held_frac": 0.26995799026912615,
+      "dist_mean": 0.23114757595301463,
+      "n_touched": 21
+    },
+    {
+      "n_links": 3,
+      "seed": 2,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        2,
+        0,
+        1
+      ],
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 1.2227902232389127,
+      "n_touched": 0
+    },
+    {
+      "n_links": 3,
+      "seed": 3,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 18.666666666666668,
+      "held_frac": 0.14927849448879818,
+      "dist_mean": 0.16948058929587007,
+      "n_touched": 28
+    },
+    {
+      "n_links": 3,
+      "seed": 3,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        2,
+        1,
+        0
+      ],
+      "succ": 2.0,
+      "held_frac": 0.0395679012345679,
+      "dist_mean": 2.5966382825558596,
+      "n_touched": 3
+    },
+    {
+      "n_links": 3,
+      "seed": 4,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 21.333333333333336,
+      "held_frac": 0.20943797238812972,
+      "dist_mean": 0.17731140151219402,
+      "n_touched": 32
+    },
+    {
+      "n_links": 3,
+      "seed": 4,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        2,
+        0,
+        1
+      ],
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 1.2444086577750686,
+      "n_touched": 0
+    },
+    {
+      "n_links": 3,
+      "seed": 5,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 16.0,
+      "held_frac": 0.14563097388341018,
+      "dist_mean": 0.17321635900201524,
+      "n_touched": 24
+    },
+    {
+      "n_links": 3,
+      "seed": 5,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        1,
+        2,
+        0
+      ],
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 1.2088357549520818,
+      "n_touched": 0
+    },
+    {
+      "n_links": 3,
+      "seed": 6,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 21.333333333333336,
+      "held_frac": 0.2594909759520423,
+      "dist_mean": 0.16855065732911653,
+      "n_touched": 32
+    },
+    {
+      "n_links": 3,
+      "seed": 6,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        2,
+        1,
+        0
+      ],
+      "succ": 5.333333333333334,
+      "held_frac": 0.07129381035631036,
+      "dist_mean": 0.8492883682300342,
+      "n_touched": 8
+    },
+    {
+      "n_links": 3,
+      "seed": 7,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 18.666666666666668,
+      "held_frac": 0.09808951420494386,
+      "dist_mean": 0.21845455873941072,
+      "n_touched": 28
+    },
+    {
+      "n_links": 3,
+      "seed": 7,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        0,
+        2,
+        1
+      ],
+      "succ": 28.000000000000004,
+      "held_frac": 0.08218986411642847,
+      "dist_mean": 0.2584383711012838,
+      "n_touched": 42
+    },
+    {
+      "n_links": 3,
+      "seed": 8,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 15.333333333333332,
+      "held_frac": 0.2532548903543384,
+      "dist_mean": 0.1767129208954548,
+      "n_touched": 23
+    },
+    {
+      "n_links": 3,
+      "seed": 8,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        1,
+        2,
+        0
+      ],
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 1.2137696827637057,
+      "n_touched": 0
+    },
+    {
+      "n_links": 3,
+      "seed": 9,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 25.333333333333336,
+      "held_frac": 0.21608932134406628,
+      "dist_mean": 0.17781310721194288,
+      "n_touched": 38
+    },
+    {
+      "n_links": 3,
+      "seed": 9,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        2,
+        0,
+        1
+      ],
+      "succ": 2.666666666666667,
+      "held_frac": 0.0780175706646295,
+      "dist_mean": 0.7471533662785186,
+      "n_touched": 4
+    },
+    {
+      "n_links": 4,
+      "seed": 0,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 58.666666666666664,
+      "held_frac": 0.11243428805528471,
+      "dist_mean": 0.36395460517640826,
+      "n_touched": 88
+    },
+    {
+      "n_links": 4,
+      "seed": 0,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.82704140180493,
+      "n_touched": 0
+    },
+    {
+      "n_links": 4,
+      "seed": 1,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 56.00000000000001,
+      "held_frac": 0.12966475168956276,
+      "dist_mean": 0.23927600232570423,
+      "n_touched": 84
+    },
+    {
+      "n_links": 4,
+      "seed": 1,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "succ": 0.6666666666666667,
+      "held_frac": 0.05555555555555555,
+      "dist_mean": 2.232494595474021,
+      "n_touched": 1
+    },
+    {
+      "n_links": 4,
+      "seed": 2,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 7.333333333333333,
+      "held_frac": 0.22976970986852407,
+      "dist_mean": 0.21487341537456678,
+      "n_touched": 11
+    },
+    {
+      "n_links": 4,
+      "seed": 2,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "succ": 1.3333333333333335,
+      "held_frac": 0.05964912280701754,
+      "dist_mean": 2.1565307582056183,
+      "n_touched": 2
+    },
+    {
+      "n_links": 4,
+      "seed": 3,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 59.333333333333336,
+      "held_frac": 0.08069693173155765,
+      "dist_mean": 0.3483012150736091,
+      "n_touched": 89
+    },
+    {
+      "n_links": 4,
+      "seed": 3,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "succ": 1.3333333333333335,
+      "held_frac": 0.04380952380952381,
+      "dist_mean": 3.8430386670515677,
+      "n_touched": 2
+    },
+    {
+      "n_links": 4,
+      "seed": 4,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 70.66666666666667,
+      "held_frac": 0.1081962298933113,
+      "dist_mean": 0.2576384877361485,
+      "n_touched": 106
+    },
+    {
+      "n_links": 4,
+      "seed": 4,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "succ": 3.3333333333333335,
+      "held_frac": 0.05941520467836257,
+      "dist_mean": 2.1293232440136207,
+      "n_touched": 5
+    },
+    {
+      "n_links": 4,
+      "seed": 5,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 16.666666666666664,
+      "held_frac": 0.3044477794262691,
+      "dist_mean": 0.17776281632980764,
+      "n_touched": 25
+    },
+    {
+      "n_links": 4,
+      "seed": 5,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 2.368496157048734,
+      "n_touched": 0
+    },
+    {
+      "n_links": 4,
+      "seed": 6,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 55.333333333333336,
+      "held_frac": 0.17756060004045754,
+      "dist_mean": 0.16577804097586604,
+      "n_touched": 83
+    },
+    {
+      "n_links": 4,
+      "seed": 6,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "succ": 14.000000000000002,
+      "held_frac": 0.07953864630883266,
+      "dist_mean": 0.39895208628859724,
+      "n_touched": 21
+    },
+    {
+      "n_links": 4,
+      "seed": 7,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 74.66666666666667,
+      "held_frac": 0.09849260523740844,
+      "dist_mean": 0.24170910946728866,
+      "n_touched": 112
+    },
+    {
+      "n_links": 4,
+      "seed": 7,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "succ": 20.666666666666668,
+      "held_frac": 0.11160304862859673,
+      "dist_mean": 0.6814874414595548,
+      "n_touched": 31
+    },
+    {
+      "n_links": 4,
+      "seed": 8,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 84.66666666666667,
+      "held_frac": 0.13315798112569088,
+      "dist_mean": 0.17742968567333983,
+      "n_touched": 127
+    },
+    {
+      "n_links": 4,
+      "seed": 8,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "succ": 2.0,
+      "held_frac": 0.031628787878787874,
+      "dist_mean": 2.3378848382062096,
+      "n_touched": 3
+    },
+    {
+      "n_links": 4,
+      "seed": 9,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 44.0,
+      "held_frac": 0.12263344774563048,
+      "dist_mean": 0.6118288839735141,
+      "n_touched": 66
+    },
+    {
+      "n_links": 4,
+      "seed": 9,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "succ": 2.666666666666667,
+      "held_frac": 0.054440789473684206,
+      "dist_mean": 2.06865796720706,
+      "n_touched": 4
+    },
+    {
+      "n_links": 5,
+      "seed": 0,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 54.666666666666664,
+      "held_frac": 0.14599189132543916,
+      "dist_mean": 0.12625880460551697,
+      "n_touched": 82
+    },
+    {
+      "n_links": 5,
+      "seed": 0,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        2,
+        4,
+        3,
+        0,
+        1
+      ],
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 3.6546152090113235,
+      "n_touched": 0
+    },
+    {
+      "n_links": 5,
+      "seed": 1,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 44.666666666666664,
+      "held_frac": 0.11418602330976788,
+      "dist_mean": 0.22801579733621888,
+      "n_touched": 67
+    },
+    {
+      "n_links": 5,
+      "seed": 1,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        4,
+        0,
+        1,
+        2,
+        3
+      ],
+      "succ": 8.666666666666668,
+      "held_frac": 0.060687535284309486,
+      "dist_mean": 1.6084103505893435,
+      "n_touched": 13
+    },
+    {
+      "n_links": 5,
+      "seed": 2,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 60.66666666666667,
+      "held_frac": 0.12554872954352128,
+      "dist_mean": 0.15758010558438046,
+      "n_touched": 91
+    },
+    {
+      "n_links": 5,
+      "seed": 2,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        2,
+        4,
+        3,
+        0,
+        1
+      ],
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 3.6408157071799896,
+      "n_touched": 0
+    },
+    {
+      "n_links": 5,
+      "seed": 3,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 57.333333333333336,
+      "held_frac": 0.07357857337954973,
+      "dist_mean": 0.1578499897027534,
+      "n_touched": 86
+    },
+    {
+      "n_links": 5,
+      "seed": 3,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        4,
+        2,
+        1,
+        3,
+        0
+      ],
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 2.181965672289208,
+      "n_touched": 0
+    },
+    {
+      "n_links": 5,
+      "seed": 4,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 54.666666666666664,
+      "held_frac": 0.20920609389732947,
+      "dist_mean": 0.1400761026150303,
+      "n_touched": 82
+    },
+    {
+      "n_links": 5,
+      "seed": 4,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        2,
+        4,
+        0,
+        1,
+        3
+      ],
+      "succ": 2.666666666666667,
+      "held_frac": 0.05737766597867217,
+      "dist_mean": 3.2208922456091704,
+      "n_touched": 4
+    },
+    {
+      "n_links": 5,
+      "seed": 5,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 58.666666666666664,
+      "held_frac": 0.16886802656547145,
+      "dist_mean": 0.12303535286003257,
+      "n_touched": 88
+    },
+    {
+      "n_links": 5,
+      "seed": 5,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        4,
+        3,
+        1,
+        2,
+        0
+      ],
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 2.1975617633170064,
+      "n_touched": 0
+    },
+    {
+      "n_links": 5,
+      "seed": 6,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 48.0,
+      "held_frac": 0.23544660809082987,
+      "dist_mean": 0.17954641982012431,
+      "n_touched": 72
+    },
+    {
+      "n_links": 5,
+      "seed": 6,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        2,
+        4,
+        0,
+        3,
+        1
+      ],
+      "succ": 5.333333333333334,
+      "held_frac": 0.06340452847805789,
+      "dist_mean": 1.3736772342846946,
+      "n_touched": 8
+    },
+    {
+      "n_links": 5,
+      "seed": 7,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 32.666666666666664,
+      "held_frac": 0.09756434366515242,
+      "dist_mean": 0.26413388581164554,
+      "n_touched": 49
+    },
+    {
+      "n_links": 5,
+      "seed": 7,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        2,
+        0,
+        4,
+        1,
+        3
+      ],
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 2.1258612544405424,
+      "n_touched": 0
+    },
+    {
+      "n_links": 5,
+      "seed": 8,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 48.66666666666667,
+      "held_frac": 0.17199845234249467,
+      "dist_mean": 0.213582015973219,
+      "n_touched": 73
+    },
+    {
+      "n_links": 5,
+      "seed": 8,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "succ": 0.6666666666666667,
+      "held_frac": 0.041666666666666664,
+      "dist_mean": 1.185732306683153,
+      "n_touched": 1
+    },
+    {
+      "n_links": 5,
+      "seed": 9,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 36.666666666666664,
+      "held_frac": 0.10373919377367163,
+      "dist_mean": 0.21851323354282465,
+      "n_touched": 55
+    },
+    {
+      "n_links": 5,
+      "seed": 9,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        4,
+        3,
+        0,
+        2,
+        1
+      ],
+      "succ": 2.666666666666667,
+      "held_frac": 0.04743819776714513,
+      "dist_mean": 1.7860824597326015,
+      "n_touched": 4
+    },
+    {
+      "n_links": 6,
+      "seed": 0,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 62.0,
+      "held_frac": 0.09298107054547233,
+      "dist_mean": 0.3193102197096851,
+      "n_touched": 93
+    },
+    {
+      "n_links": 6,
+      "seed": 0,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        3,
+        2,
+        5,
+        4,
+        0,
+        1
+      ],
+      "succ": 2.666666666666667,
+      "held_frac": 0.04397233201581027,
+      "dist_mean": 2.7906420390295983,
+      "n_touched": 4
+    },
+    {
+      "n_links": 6,
+      "seed": 1,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 51.33333333333333,
+      "held_frac": 0.1213431672202332,
+      "dist_mean": 0.16026565594300388,
+      "n_touched": 77
+    },
+    {
+      "n_links": 6,
+      "seed": 1,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        4,
+        0,
+        2,
+        1,
+        5,
+        3
+      ],
+      "succ": 3.3333333333333335,
+      "held_frac": 0.036349715099715095,
+      "dist_mean": 2.9219756857713417,
+      "n_touched": 5
+    },
+    {
+      "n_links": 6,
+      "seed": 2,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 56.00000000000001,
+      "held_frac": 0.09165410087132192,
+      "dist_mean": 0.39992455239071384,
+      "n_touched": 84
+    },
+    {
+      "n_links": 6,
+      "seed": 2,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        3,
+        5,
+        2,
+        4,
+        0,
+        1
+      ],
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 3.2570631256897196,
+      "n_touched": 0
+    },
+    {
+      "n_links": 6,
+      "seed": 3,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 61.33333333333333,
+      "held_frac": 0.0923505727118991,
+      "dist_mean": 0.18303683034403861,
+      "n_touched": 92
+    },
+    {
+      "n_links": 6,
+      "seed": 3,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        2,
+        5,
+        4,
+        1,
+        3,
+        0
+      ],
+      "succ": 0.6666666666666667,
+      "held_frac": 0.05555555555555555,
+      "dist_mean": 2.134925356629336,
+      "n_touched": 1
+    },
+    {
+      "n_links": 6,
+      "seed": 4,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 23.333333333333332,
+      "held_frac": 0.10569867589335796,
+      "dist_mean": 0.5014105883723259,
+      "n_touched": 35
+    },
+    {
+      "n_links": 6,
+      "seed": 4,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        1,
+        2,
+        0,
+        5,
+        4,
+        3
+      ],
+      "succ": 13.333333333333334,
+      "held_frac": 0.06818014529917674,
+      "dist_mean": 2.063305397502726,
+      "n_touched": 20
+    },
+    {
+      "n_links": 6,
+      "seed": 5,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 26.0,
+      "held_frac": 0.1947836932148673,
+      "dist_mean": 0.3961158376845173,
+      "n_touched": 39
+    },
+    {
+      "n_links": 6,
+      "seed": 5,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        1,
+        4,
+        2,
+        3,
+        5,
+        0
+      ],
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 2.2076161833679318,
+      "n_touched": 0
+    },
+    {
+      "n_links": 6,
+      "seed": 6,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 34.66666666666667,
+      "held_frac": 0.20260628794282642,
+      "dist_mean": 0.21003419857408384,
+      "n_touched": 52
+    },
+    {
+      "n_links": 6,
+      "seed": 6,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        2,
+        3,
+        0,
+        5,
+        4,
+        1
+      ],
+      "succ": 1.3333333333333335,
+      "held_frac": 0.03571428571428571,
+      "dist_mean": 3.504893085210391,
+      "n_touched": 2
+    },
+    {
+      "n_links": 6,
+      "seed": 7,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 51.33333333333333,
+      "held_frac": 0.09974624820373935,
+      "dist_mean": 0.2078938083627356,
+      "n_touched": 77
+    },
+    {
+      "n_links": 6,
+      "seed": 7,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        5,
+        2,
+        0,
+        4,
+        1,
+        3
+      ],
+      "succ": 4.0,
+      "held_frac": 0.05476364522417154,
+      "dist_mean": 3.227737140618067,
+      "n_touched": 6
+    },
+    {
+      "n_links": 6,
+      "seed": 8,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 41.333333333333336,
+      "held_frac": 0.09587511518799756,
+      "dist_mean": 0.3058478525139061,
+      "n_touched": 62
+    },
+    {
+      "n_links": 6,
+      "seed": 8,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        0,
+        3,
+        5,
+        1,
+        2,
+        4
+      ],
+      "succ": 3.3333333333333335,
+      "held_frac": 0.04290311138137225,
+      "dist_mean": 1.6875197023487365,
+      "n_touched": 5
+    },
+    {
+      "n_links": 6,
+      "seed": 9,
+      "method": "geometric_correct_deterministic",
+      "perm": null,
+      "succ": 37.333333333333336,
+      "held_frac": 0.10562247706099984,
+      "dist_mean": 0.3437038845058878,
+      "n_touched": 56
+    },
+    {
+      "n_links": 6,
+      "seed": 9,
+      "method": "geometric_shuffled_deterministic",
+      "perm": [
+        3,
+        5,
+        2,
+        4,
+        0,
+        1
+      ],
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 3.6416046274799623,
+      "n_touched": 0
+    }
+  ],
+  "wall_s": 107.49550151824951
+}

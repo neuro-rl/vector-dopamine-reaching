@@ -1,0 +1,320 @@
+{
+  "config": "fragility_sweep.py",
+  "kind": "fragility_sweep",
+  "cfg": {
+    "n_links": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "n_episodes": 600,
+    "m": 5,
+    "eta": {
+      "scalar": 7.5e-05,
+      "vector": 1.5e-06
+    },
+    "last_n": 100,
+    "learned_threshold": 10.0,
+    "max_workers": 20,
+    "debug_spike_interval": 100,
+    "debug_dir": "runs/20261203-133904_fragility_sweep/debug",
+    "checkpoint_dir": "runs/20261203-133904_fragility_sweep/checkpoints"
+  },
+  "results": {
+    "n_links=2": {
+      "n_links": 2,
+      "frac_learned_scalar": 20.0,
+      "frac_learned_vector": 50.0,
+      "gap": 30.0,
+      "scalar_succ_per_seed": [
+        21.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        9.0,
+        13.0
+      ],
+      "vector_succ_per_seed": [
+        46.5,
+        0.0,
+        32.5,
+        0.0,
+        27.500000000000004,
+        0.0,
+        7.5,
+        14.000000000000002,
+        0.0,
+        26.5
+      ],
+      "scalar_dist_mean": 1.266029699077324,
+      "vector_dist_mean": 0.7303431874629331,
+      "scalar_tail_succ_per_seed": [
+        17.0,
+        0.0,
+        7.000000000000001,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        16.0,
+        6.0
+      ],
+      "vector_tail_succ_per_seed": [
+        42.0,
+        1.0,
+        31.0,
+        0.0,
+        26.0,
+        0.0,
+        25.0,
+        12.0,
+        0.0,
+        19.0
+      ]
+    },
+    "n_links=3": {
+      "n_links": 3,
+      "frac_learned_scalar": 0.0,
+      "frac_learned_vector": 50.0,
+      "gap": 50.0,
+      "scalar_succ_per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vector_succ_per_seed": [
+        7.5,
+        18.5,
+        8.0,
+        21.0,
+        9.0,
+        1.5,
+        0.0,
+        22.5,
+        28.499999999999996,
+        10.0
+      ],
+      "scalar_dist_mean": 2.331832149027942,
+      "vector_dist_mean": 0.7658702553564974,
+      "scalar_tail_succ_per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        3.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vector_tail_succ_per_seed": [
+        4.0,
+        17.0,
+        19.0,
+        23.0,
+        5.0,
+        6.0,
+        0.0,
+        16.0,
+        16.0,
+        12.0
+      ]
+    },
+    "n_links=4": {
+      "n_links": 4,
+      "frac_learned_scalar": 0.0,
+      "frac_learned_vector": 30.0,
+      "gap": 30.0,
+      "scalar_succ_per_seed": [
+        0.0,
+        0.0,
+        0.5,
+        1.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vector_succ_per_seed": [
+        11.0,
+        5.0,
+        5.5,
+        1.0,
+        5.5,
+        18.5,
+        3.0,
+        8.5,
+        5.0,
+        14.000000000000002
+      ],
+      "scalar_dist_mean": 3.021140689165145,
+      "vector_dist_mean": 1.0329257591677845,
+      "scalar_tail_succ_per_seed": [
+        0.0,
+        0.0,
+        3.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vector_tail_succ_per_seed": [
+        12.0,
+        3.0,
+        5.0,
+        4.0,
+        0.0,
+        12.0,
+        9.0,
+        3.0,
+        6.0,
+        9.0
+      ]
+    },
+    "n_links=5": {
+      "n_links": 5,
+      "frac_learned_scalar": 0.0,
+      "frac_learned_vector": 50.0,
+      "gap": 50.0,
+      "scalar_succ_per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vector_succ_per_seed": [
+        2.5,
+        13.0,
+        2.0,
+        26.5,
+        12.5,
+        1.0,
+        19.0,
+        18.0,
+        3.5000000000000004,
+        0.0
+      ],
+      "scalar_dist_mean": 3.20458459929511,
+      "vector_dist_mean": 0.8907352038021946,
+      "scalar_tail_succ_per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vector_tail_succ_per_seed": [
+        3.0,
+        10.0,
+        0.0,
+        10.0,
+        8.0,
+        3.0,
+        17.0,
+        11.0,
+        5.0,
+        2.0
+      ]
+    },
+    "n_links=6": {
+      "n_links": 6,
+      "frac_learned_scalar": 0.0,
+      "frac_learned_vector": 0.0,
+      "gap": 0.0,
+      "scalar_succ_per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.5
+      ],
+      "vector_succ_per_seed": [
+        3.5000000000000004,
+        9.5,
+        1.5,
+        1.0,
+        1.0,
+        3.0,
+        5.5,
+        3.0,
+        0.0,
+        8.5
+      ],
+      "scalar_dist_mean": 4.011824515559894,
+      "vector_dist_mean": 1.6040156915497377,
+      "scalar_tail_succ_per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        4.0
+      ],
+      "vector_tail_succ_per_seed": [
+        0.0,
+        8.0,
+        0.0,
+        1.0,
+        0.0,
+        8.0,
+        2.0,
+        1.0,
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "wall_s": 189.66514134407043
+}

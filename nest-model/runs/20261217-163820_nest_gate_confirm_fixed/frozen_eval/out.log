@@ -1,0 +1,42 @@
+
+             -- N E S T --
+
+ Copyright (C) 2004 The NEST Initiative
+
+ Version: 3.10.0
+ Built  : Jun 10 2026 07:01:20
+
+ This program is provided AS IS and comes with NO WARRANTY.
+ See the file LICENSE for details.
+
+ Problems or suggestions?
+   Visit https://www.nest-simulator.org
+
+ Type 'nest.help()' to find out more about NEST.
+
+=== VERIFICATION: no weight change under freeze_plasticity() (all 20 checkpoints, 200 episodes each) ===
+[scalar_seed1.npz] VERIFIED unchanged  frozen_succ=0.0% mean_d=1.1771 sem_d=0.0069 eval_seed=901
+[scalar_seed10.npz] VERIFIED unchanged  frozen_succ=0.0% mean_d=1.1654 sem_d=0.0049 eval_seed=910
+[scalar_seed2.npz] VERIFIED unchanged  frozen_succ=0.0% mean_d=1.1664 sem_d=0.0058 eval_seed=902
+[scalar_seed3.npz] VERIFIED unchanged  frozen_succ=0.0% mean_d=1.2336 sem_d=0.0105 eval_seed=903
+[scalar_seed4.npz] VERIFIED unchanged  frozen_succ=0.0% mean_d=1.2052 sem_d=0.0084 eval_seed=904
+[scalar_seed5.npz] VERIFIED unchanged  frozen_succ=0.0% mean_d=1.2739 sem_d=0.0064 eval_seed=905
+[scalar_seed6.npz] VERIFIED unchanged  frozen_succ=0.0% mean_d=1.2091 sem_d=0.0093 eval_seed=906
+[scalar_seed7.npz] VERIFIED unchanged  frozen_succ=0.0% mean_d=1.2075 sem_d=0.0061 eval_seed=907
+[scalar_seed8.npz] VERIFIED unchanged  frozen_succ=0.0% mean_d=1.3543 sem_d=0.0094 eval_seed=908
+[scalar_seed9.npz] VERIFIED unchanged  frozen_succ=0.0% mean_d=1.1707 sem_d=0.0051 eval_seed=909
+[vector_seed1.npz] VERIFIED unchanged  frozen_succ=18.5% mean_d=0.9345 sem_d=0.0309 eval_seed=901
+[vector_seed10.npz] VERIFIED unchanged  frozen_succ=9.0% mean_d=1.0534 sem_d=0.0233 eval_seed=910
+[vector_seed2.npz] VERIFIED unchanged  frozen_succ=10.5% mean_d=1.0208 sem_d=0.0245 eval_seed=902
+[vector_seed3.npz] VERIFIED unchanged  frozen_succ=11.5% mean_d=1.0141 sem_d=0.0255 eval_seed=903
+[vector_seed4.npz] VERIFIED unchanged  frozen_succ=14.5% mean_d=0.9579 sem_d=0.0277 eval_seed=904
+[vector_seed5.npz] VERIFIED unchanged  frozen_succ=11.0% mean_d=1.0229 sem_d=0.0250 eval_seed=905
+[vector_seed6.npz] VERIFIED unchanged  frozen_succ=11.0% mean_d=1.0234 sem_d=0.0252 eval_seed=906
+[vector_seed7.npz] VERIFIED unchanged  frozen_succ=13.5% mean_d=0.9903 sem_d=0.0271 eval_seed=907
+[vector_seed8.npz] VERIFIED unchanged  frozen_succ=9.0% mean_d=1.0451 sem_d=0.0231 eval_seed=908
+[vector_seed9.npz] VERIFIED unchanged  frozen_succ=10.0% mean_d=1.0338 sem_d=0.0241 eval_seed=909
+
+VERIFICATION PASSED on all 20 checkpoints: every dopsyn/adopsyn weight array is bit-identical before vs. after its frozen rollout.
+
+
+wrote runs/20261217-163820_nest_gate_confirm_fixed/frozen_eval/result.json

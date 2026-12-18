@@ -1,0 +1,20 @@
+[run] config=r_exp6_shuffled_credit.py kind=r_exp6_shuffled_credit run_dir=runs/20261205-233950_r_exp6_shuffled_credit smoke=False
+n_links=2 method=scalar               succ= 68.9%  (32.6s elapsed)
+n_links=2 method=geometric_correct    succ= 53.8%  (32.6s elapsed)
+n_links=2 method=geometric_shuffled   succ=  0.0%  (32.6s elapsed)
+n_links=3 method=scalar               succ= 56.3%  (67.6s elapsed)
+n_links=3 method=geometric_correct    succ= 28.6%  (67.6s elapsed)
+n_links=3 method=geometric_shuffled   succ= 10.0%  (67.6s elapsed)
+n_links=4 method=scalar               succ= 12.9%  (105.0s elapsed)
+n_links=4 method=geometric_correct    succ= 33.8%  (105.0s elapsed)
+n_links=4 method=geometric_shuffled   succ=  4.9%  (105.0s elapsed)
+n_links=5 method=scalar               succ=  6.7%  (144.4s elapsed)
+n_links=5 method=geometric_correct    succ= 39.1%  (144.4s elapsed)
+n_links=5 method=geometric_shuffled   succ=  1.1%  (144.4s elapsed)
+n_links=6 method=scalar               succ=  0.7%  (186.1s elapsed)
+n_links=6 method=geometric_correct    succ= 27.4%  (186.1s elapsed)
+n_links=6 method=geometric_shuffled   succ=  1.1%  (186.1s elapsed)
+
+total wall time: 186.1s
+
+[run] total wall time: 186.1s

@@ -1,0 +1,21 @@
+[run] config=rate_scaling.py kind=credit_scaling run_dir=runs/20261130-003747_rate_scaling smoke=False
+n_links=2 variant=          intended  succ= 61.0%(+/- 4.0)  d=0.1115  [done]
+n_links=2 variant=            vector  succ= 53.9%(+/- 2.9)  d=0.5512  [done]
+n_links=2 variant=       vector_pinv  succ=  7.2%(+/- 7.5)  d=0.9866  [done]
+n_links=3 variant=          intended  succ= 62.7%(+/- 5.1)  d=0.1132  [done]
+n_links=3 variant=            vector  succ= 24.3%(+/- 6.6)  d=0.2095  [done]
+n_links=3 variant=       vector_pinv  succ= 10.7%(+/-14.4)  d=0.8712  [done]
+n_links=4 variant=          intended  succ= 26.7%(+/-10.6)  d=0.5548  [done]
+n_links=4 variant=            vector  succ= 36.5%(+/-11.9)  d=0.5813  [done]
+n_links=4 variant=       vector_pinv  succ= 14.2%(+/-16.3)  d=0.6414  [done]
+n_links=5 variant=          intended  succ=  5.5%(+/- 5.3)  d=2.1500  [done]
+n_links=5 variant=            vector  succ= 36.1%(+/- 5.2)  d=0.3803  [done]
+n_links=5 variant=       vector_pinv  succ= 31.4%(+/- 5.6)  d=0.3193  [done]
+n_links=6 variant=          intended  succ=  1.7%(+/- 2.0)  d=3.0136  [done]
+n_links=6 variant=            vector  succ= 26.3%(+/- 7.0)  d=0.6295  [done]
+n_links=6 variant=       vector_pinv  succ= 24.3%(+/-12.2)  d=0.7233  [done]
+
+gap (vector-scalar) at n_links=2: -7.1
+gap (vector-scalar) at n_links=6: 24.6
+
+[run] total wall time: 191.5s

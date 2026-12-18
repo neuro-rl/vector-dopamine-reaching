@@ -1,0 +1,44 @@
+[run] config=so101_kinematic.py kind=so101_kinematic run_dir=runs/20261130-004943_so101_kinematic smoke=False
+  [calib intended] eta=0.01: last-20%-tail succ=0.142
+  [calib intended] eta=0.03: last-20%-tail succ=0.126
+  [calib intended] eta=0.1: last-20%-tail succ=0.132
+  [calib intended] eta=0.3: last-20%-tail succ=0.232
+  [calib intended] eta=1.0: last-20%-tail succ=0.517
+  [calib intended] eta=1.5: last-20%-tail succ=0.692
+  [calib intended] eta=2.0: last-20%-tail succ=0.882
+  [calib intended] eta=2.5: last-20%-tail succ=0.700
+  [calib intended] eta=3.0: last-20%-tail succ=0.668
+  [calib intended] eta=5.0: last-20%-tail succ=0.792
+[calib] intended: chosen eta=2.0
+  [calib vector] eta=0.01: last-20%-tail succ=0.919
+  [calib vector] eta=0.03: last-20%-tail succ=0.786
+  [calib vector] eta=0.1: last-20%-tail succ=0.746
+  [calib vector] eta=0.3: last-20%-tail succ=0.667
+  [calib vector] eta=1.0: last-20%-tail succ=0.693
+[calib] vector: chosen eta=0.01
+  [intended] seed=0 tail_succ=0.890 tail_d_mm=14.1  FROZEN succ=1.000 d_mm=13.1
+  [intended] seed=1 tail_succ=0.740 tail_d_mm=20.2  FROZEN succ=1.000 d_mm=12.5
+  [intended] seed=2 tail_succ=0.940 tail_d_mm=13.0  FROZEN succ=1.000 d_mm=13.0
+  [intended] seed=3 tail_succ=0.620 tail_d_mm=24.5  FROZEN succ=0.410 d_mm=31.2
+  [intended] seed=4 tail_succ=0.590 tail_d_mm=25.3  FROZEN succ=0.870 d_mm=16.6
+  [intended] seed=5 tail_succ=0.370 tail_d_mm=33.0  FROZEN succ=0.305 d_mm=34.7
+  [intended] seed=6 tail_succ=0.180 tail_d_mm=39.5  FROZEN succ=0.305 d_mm=35.1
+  [intended] seed=7 tail_succ=0.630 tail_d_mm=24.1  FROZEN succ=0.270 d_mm=36.0
+  [intended] seed=8 tail_succ=0.400 tail_d_mm=32.2  FROZEN succ=0.665 d_mm=23.5
+  [intended] seed=9 tail_succ=0.970 tail_d_mm=12.0  FROZEN succ=1.000 d_mm=14.2
+intended: eta=2.0 tail_succ=0.633 tail_d_mm=23.8  FROZEN_succ=0.682 FROZEN_d_mm=23.0 (10 seeds)
+  [vector] seed=0 tail_succ=0.940 tail_d_mm=14.3  FROZEN succ=0.920 d_mm=11.2
+  [vector] seed=1 tail_succ=0.950 tail_d_mm=14.5  FROZEN succ=0.950 d_mm=10.4
+  [vector] seed=2 tail_succ=0.900 tail_d_mm=15.2  FROZEN succ=0.810 d_mm=13.5
+  [vector] seed=3 tail_succ=0.930 tail_d_mm=14.2  FROZEN succ=0.005 d_mm=26.8
+  [vector] seed=4 tail_succ=0.850 tail_d_mm=15.1  FROZEN succ=0.915 d_mm=11.2
+  [vector] seed=5 tail_succ=0.920 tail_d_mm=14.1  FROZEN succ=0.930 d_mm=12.7
+  [vector] seed=6 tail_succ=0.950 tail_d_mm=14.2  FROZEN succ=0.925 d_mm=11.1
+  [vector] seed=7 tail_succ=0.900 tail_d_mm=14.2  FROZEN succ=0.915 d_mm=13.1
+  [vector] seed=8 tail_succ=0.960 tail_d_mm=14.1  FROZEN succ=0.935 d_mm=11.8
+  [vector] seed=9 tail_succ=0.940 tail_d_mm=14.6  FROZEN succ=0.905 d_mm=11.7
+vector: eta=0.01 tail_succ=0.924 tail_d_mm=14.5  FROZEN_succ=0.821 FROZEN_d_mm=13.3 (10 seeds)
+[video] intended: runs/20261130-004943_so101_kinematic/video/intended.mp4 (6/6 episodes reached the target)
+[video] vector: runs/20261130-004943_so101_kinematic/video/vector.mp4 (5/6 episodes reached the target)
+
+[run] total wall time: 2450.7s

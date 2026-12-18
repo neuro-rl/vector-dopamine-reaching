@@ -1,0 +1,21 @@
+Frozen, hand-preserved copy of the original phase2_e5_constant_length.py
+run (first produced 2026-12-03, originally at
+phase2_runs/e5_constant_length/result.json before that directory was
+retired on 2026-12-06).
+
+Why this one isn't a normal timestamped run.py output: during the
+2026-12-06 migration of the Phase 2 experiments into the configs/ +
+experiments/ + run.py convention, re-running this exact experiment
+(both the literal original script and the migrated version) reproduced
+190/200 rows exactly, but NOT the constant_length/n_links=6/variant=vector
+cell (all 10 seeds) -- that cell is chaotically sensitive to
+machine-precision perturbation under this training rule (same class of
+sensitivity E8's own docstring already documents) and is not
+bit-reproducible run to run.
+
+The paper's currently-reported numbers for that cell (68.9% mean
+success, rank-biserial +0.75, Holm-corrected p=0.19) come from THIS
+file, not from a fresh run. It is kept here, untouched, specifically so
+those numbers stay traceable to their source. phase2_stats_e8e3e5.py's
+E5_PATH points here rather than at a fresh runs/ directory for exactly
+this reason -- see rate-model's and the top-level README for more detail.

@@ -1,0 +1,3034 @@
+{
+  "config": "r_exp3_direct_controller.py",
+  "kind": "r_exp3_direct_controller",
+  "cfg": {
+    "n_links": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "n_episodes": 600,
+    "sigma": 0.4,
+    "eta": 0.1,
+    "baseline_alpha": 0.05,
+    "action_limit": 1.0,
+    "d_stop": 0.5
+  },
+  "results": [
+    {
+      "n_links": 2,
+      "seed": 0,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 100.0,
+      "held_frac": 0.17124683251618236,
+      "dist_mean": 0.035527927876135644,
+      "n_touched": 150
+    },
+    {
+      "n_links": 2,
+      "seed": 0,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 57.99999999999999,
+      "held_frac": 0.06369933351624393,
+      "dist_mean": 0.50867429002761,
+      "n_touched": 87
+    },
+    {
+      "n_links": 2,
+      "seed": 0,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 97.33333333333334,
+      "held_frac": 0.584190388803604,
+      "dist_mean": 0.028886021059691427,
+      "n_touched": 146
+    },
+    {
+      "n_links": 2,
+      "seed": 0,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 44.0,
+      "held_frac": 1.0,
+      "dist_mean": 0.05174381842290483,
+      "n_touched": 66
+    },
+    {
+      "n_links": 2,
+      "seed": 0,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.12709498319167858,
+      "n_touched": 0
+    },
+    {
+      "n_links": 2,
+      "seed": 0,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 34.66666666666667,
+      "held_frac": 1.0,
+      "dist_mean": 0.07785695966398479,
+      "n_touched": 52
+    },
+    {
+      "n_links": 2,
+      "seed": 1,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 100.0,
+      "held_frac": 0.13143083682170367,
+      "dist_mean": 0.029283773117154202,
+      "n_touched": 150
+    },
+    {
+      "n_links": 2,
+      "seed": 1,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 50.0,
+      "held_frac": 0.07214574165657756,
+      "dist_mean": 0.6036925664033953,
+      "n_touched": 75
+    },
+    {
+      "n_links": 2,
+      "seed": 1,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 96.66666666666667,
+      "held_frac": 0.5877090404524482,
+      "dist_mean": 0.03092843141932536,
+      "n_touched": 145
+    },
+    {
+      "n_links": 2,
+      "seed": 1,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 99.33333333333333,
+      "held_frac": 1.0,
+      "dist_mean": 0.047949863663815616,
+      "n_touched": 149
+    },
+    {
+      "n_links": 2,
+      "seed": 1,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.11905324965986383,
+      "n_touched": 0
+    },
+    {
+      "n_links": 2,
+      "seed": 1,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 39.33333333333333,
+      "held_frac": 1.0,
+      "dist_mean": 0.07757036595334792,
+      "n_touched": 59
+    },
+    {
+      "n_links": 2,
+      "seed": 2,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.20060396587265683,
+      "n_touched": 0
+    },
+    {
+      "n_links": 2,
+      "seed": 2,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 50.66666666666667,
+      "held_frac": 0.06712506048755436,
+      "dist_mean": 0.5900439744593399,
+      "n_touched": 76
+    },
+    {
+      "n_links": 2,
+      "seed": 2,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 96.66666666666667,
+      "held_frac": 0.6134411379695354,
+      "dist_mean": 0.027933512883350935,
+      "n_touched": 145
+    },
+    {
+      "n_links": 2,
+      "seed": 2,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.07802570158549903,
+      "n_touched": 0
+    },
+    {
+      "n_links": 2,
+      "seed": 2,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.09929946340758974,
+      "n_touched": 0
+    },
+    {
+      "n_links": 2,
+      "seed": 2,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 38.0,
+      "held_frac": 1.0,
+      "dist_mean": 0.07799554174720937,
+      "n_touched": 57
+    },
+    {
+      "n_links": 2,
+      "seed": 3,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 100.0,
+      "held_frac": 0.19621444983751482,
+      "dist_mean": 0.03408942852829082,
+      "n_touched": 150
+    },
+    {
+      "n_links": 2,
+      "seed": 3,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 49.333333333333336,
+      "held_frac": 0.0599562722627738,
+      "dist_mean": 0.6052265731722364,
+      "n_touched": 74
+    },
+    {
+      "n_links": 2,
+      "seed": 3,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 97.33333333333334,
+      "held_frac": 0.6093663141406898,
+      "dist_mean": 0.034485385056157176,
+      "n_touched": 146
+    },
+    {
+      "n_links": 2,
+      "seed": 3,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 51.33333333333333,
+      "held_frac": 1.0,
+      "dist_mean": 0.0519730946463414,
+      "n_touched": 77
+    },
+    {
+      "n_links": 2,
+      "seed": 3,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.13704617289786247,
+      "n_touched": 0
+    },
+    {
+      "n_links": 2,
+      "seed": 3,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 40.0,
+      "held_frac": 1.0,
+      "dist_mean": 0.08253158238481376,
+      "n_touched": 60
+    },
+    {
+      "n_links": 2,
+      "seed": 4,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 25.333333333333336,
+      "held_frac": 0.07604036536128764,
+      "dist_mean": 0.17627165561172892,
+      "n_touched": 38
+    },
+    {
+      "n_links": 2,
+      "seed": 4,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 60.66666666666667,
+      "held_frac": 0.06108911175806355,
+      "dist_mean": 0.47937263726214413,
+      "n_touched": 91
+    },
+    {
+      "n_links": 2,
+      "seed": 4,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 99.33333333333333,
+      "held_frac": 0.6048665534798578,
+      "dist_mean": 0.024761210344227198,
+      "n_touched": 149
+    },
+    {
+      "n_links": 2,
+      "seed": 4,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 21.333333333333336,
+      "held_frac": 1.0,
+      "dist_mean": 0.05827341213320498,
+      "n_touched": 32
+    },
+    {
+      "n_links": 2,
+      "seed": 4,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.09270775717593835,
+      "n_touched": 0
+    },
+    {
+      "n_links": 2,
+      "seed": 4,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 45.33333333333333,
+      "held_frac": 1.0,
+      "dist_mean": 0.06855976689185314,
+      "n_touched": 68
+    },
+    {
+      "n_links": 2,
+      "seed": 5,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 100.0,
+      "held_frac": 0.2928588281916455,
+      "dist_mean": 0.04100879048016861,
+      "n_touched": 150
+    },
+    {
+      "n_links": 2,
+      "seed": 5,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 61.33333333333333,
+      "held_frac": 0.06447868525747445,
+      "dist_mean": 0.4689858292091982,
+      "n_touched": 92
+    },
+    {
+      "n_links": 2,
+      "seed": 5,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 95.33333333333334,
+      "held_frac": 0.5858644029767025,
+      "dist_mean": 0.030118712669529774,
+      "n_touched": 143
+    },
+    {
+      "n_links": 2,
+      "seed": 5,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.07139799356644219,
+      "n_touched": 0
+    },
+    {
+      "n_links": 2,
+      "seed": 5,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.06971792356750577,
+      "n_touched": 0
+    },
+    {
+      "n_links": 2,
+      "seed": 5,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 34.66666666666667,
+      "held_frac": 1.0,
+      "dist_mean": 0.07829619606366425,
+      "n_touched": 52
+    },
+    {
+      "n_links": 2,
+      "seed": 6,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 100.0,
+      "held_frac": 0.1693719013471335,
+      "dist_mean": 0.03525093586740523,
+      "n_touched": 150
+    },
+    {
+      "n_links": 2,
+      "seed": 6,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 53.333333333333336,
+      "held_frac": 0.06273087045823114,
+      "dist_mean": 0.5613680770351734,
+      "n_touched": 80
+    },
+    {
+      "n_links": 2,
+      "seed": 6,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 97.33333333333334,
+      "held_frac": 0.5845674252553785,
+      "dist_mean": 0.030025406933346432,
+      "n_touched": 146
+    },
+    {
+      "n_links": 2,
+      "seed": 6,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 44.0,
+      "held_frac": 1.0,
+      "dist_mean": 0.05176727930037033,
+      "n_touched": 66
+    },
+    {
+      "n_links": 2,
+      "seed": 6,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.13273325545681328,
+      "n_touched": 0
+    },
+    {
+      "n_links": 2,
+      "seed": 6,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 36.666666666666664,
+      "held_frac": 1.0,
+      "dist_mean": 0.07920123695886147,
+      "n_touched": 55
+    },
+    {
+      "n_links": 2,
+      "seed": 7,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 33.33333333333333,
+      "held_frac": 0.08861468433527257,
+      "dist_mean": 0.15554019222226606,
+      "n_touched": 50
+    },
+    {
+      "n_links": 2,
+      "seed": 7,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 51.33333333333333,
+      "held_frac": 0.0642513899861815,
+      "dist_mean": 0.5771704341634517,
+      "n_touched": 77
+    },
+    {
+      "n_links": 2,
+      "seed": 7,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 98.0,
+      "held_frac": 0.5810009501636153,
+      "dist_mean": 0.02509432120266549,
+      "n_touched": 147
+    },
+    {
+      "n_links": 2,
+      "seed": 7,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.06647083704857906,
+      "n_touched": 0
+    },
+    {
+      "n_links": 2,
+      "seed": 7,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.114958261715709,
+      "n_touched": 0
+    },
+    {
+      "n_links": 2,
+      "seed": 7,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 37.333333333333336,
+      "held_frac": 1.0,
+      "dist_mean": 0.07350755273997556,
+      "n_touched": 56
+    },
+    {
+      "n_links": 2,
+      "seed": 8,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 31.333333333333336,
+      "held_frac": 0.07130031743940576,
+      "dist_mean": 0.18584088005429153,
+      "n_touched": 47
+    },
+    {
+      "n_links": 2,
+      "seed": 8,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 48.66666666666667,
+      "held_frac": 0.05996074064853487,
+      "dist_mean": 0.6103074614771041,
+      "n_touched": 73
+    },
+    {
+      "n_links": 2,
+      "seed": 8,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 98.66666666666667,
+      "held_frac": 0.6026260371848607,
+      "dist_mean": 0.02853926811776887,
+      "n_touched": 148
+    },
+    {
+      "n_links": 2,
+      "seed": 8,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 32.666666666666664,
+      "held_frac": 1.0,
+      "dist_mean": 0.054743791637789176,
+      "n_touched": 49
+    },
+    {
+      "n_links": 2,
+      "seed": 8,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.13602302727598597,
+      "n_touched": 0
+    },
+    {
+      "n_links": 2,
+      "seed": 8,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 35.333333333333336,
+      "held_frac": 1.0,
+      "dist_mean": 0.07582394960178003,
+      "n_touched": 53
+    },
+    {
+      "n_links": 2,
+      "seed": 9,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 98.66666666666667,
+      "held_frac": 0.11553889277379986,
+      "dist_mean": 0.03714628874567198,
+      "n_touched": 148
+    },
+    {
+      "n_links": 2,
+      "seed": 9,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 54.666666666666664,
+      "held_frac": 0.06170403714058851,
+      "dist_mean": 0.5450709402431746,
+      "n_touched": 82
+    },
+    {
+      "n_links": 2,
+      "seed": 9,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 98.66666666666667,
+      "held_frac": 0.6219891451509099,
+      "dist_mean": 0.029021791931768015,
+      "n_touched": 148
+    },
+    {
+      "n_links": 2,
+      "seed": 9,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 97.33333333333334,
+      "held_frac": 1.0,
+      "dist_mean": 0.048499367054516566,
+      "n_touched": 146
+    },
+    {
+      "n_links": 2,
+      "seed": 9,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.11187997388317797,
+      "n_touched": 0
+    },
+    {
+      "n_links": 2,
+      "seed": 9,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 35.333333333333336,
+      "held_frac": 1.0,
+      "dist_mean": 0.07697879436530544,
+      "n_touched": 53
+    },
+    {
+      "n_links": 3,
+      "seed": 0,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 98.66666666666667,
+      "held_frac": 0.08023192392471569,
+      "dist_mean": 0.035465483590509744,
+      "n_touched": 148
+    },
+    {
+      "n_links": 3,
+      "seed": 0,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 20.0,
+      "held_frac": 0.0659142892424626,
+      "dist_mean": 0.28001138293556044,
+      "n_touched": 30
+    },
+    {
+      "n_links": 3,
+      "seed": 0,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 98.0,
+      "held_frac": 0.3130887957300101,
+      "dist_mean": 0.0293558243547488,
+      "n_touched": 147
+    },
+    {
+      "n_links": 3,
+      "seed": 0,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 97.33333333333334,
+      "held_frac": 0.9867956434737258,
+      "dist_mean": 0.048529395686967236,
+      "n_touched": 146
+    },
+    {
+      "n_links": 3,
+      "seed": 0,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 28.000000000000004,
+      "held_frac": 0.8790532879818593,
+      "dist_mean": 0.209324958934731,
+      "n_touched": 42
+    },
+    {
+      "n_links": 3,
+      "seed": 0,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 86.0,
+      "held_frac": 1.0,
+      "dist_mean": 0.058243812175201484,
+      "n_touched": 129
+    },
+    {
+      "n_links": 3,
+      "seed": 1,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 100.0,
+      "held_frac": 0.10199379661782408,
+      "dist_mean": 0.03450420997887448,
+      "n_touched": 150
+    },
+    {
+      "n_links": 3,
+      "seed": 1,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 12.666666666666668,
+      "held_frac": 0.06338854101197265,
+      "dist_mean": 0.3334096731732273,
+      "n_touched": 19
+    },
+    {
+      "n_links": 3,
+      "seed": 1,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 98.66666666666667,
+      "held_frac": 0.34609433954441693,
+      "dist_mean": 0.029166152612386274,
+      "n_touched": 148
+    },
+    {
+      "n_links": 3,
+      "seed": 1,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 100.0,
+      "held_frac": 1.0,
+      "dist_mean": 0.04817861301564799,
+      "n_touched": 150
+    },
+    {
+      "n_links": 3,
+      "seed": 1,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 12.666666666666668,
+      "held_frac": 0.8976608187134504,
+      "dist_mean": 0.3078082917436592,
+      "n_touched": 19
+    },
+    {
+      "n_links": 3,
+      "seed": 1,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 88.66666666666667,
+      "held_frac": 1.0,
+      "dist_mean": 0.05600614932045185,
+      "n_touched": 133
+    },
+    {
+      "n_links": 3,
+      "seed": 2,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.170639822535,
+      "n_touched": 0
+    },
+    {
+      "n_links": 3,
+      "seed": 2,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 40.0,
+      "held_frac": 0.1633471968053522,
+      "dist_mean": 0.16845211586240344,
+      "n_touched": 60
+    },
+    {
+      "n_links": 3,
+      "seed": 2,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 96.0,
+      "held_frac": 0.3282990919278329,
+      "dist_mean": 0.0313443760533612,
+      "n_touched": 144
+    },
+    {
+      "n_links": 3,
+      "seed": 2,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.15487177379533784,
+      "n_touched": 0
+    },
+    {
+      "n_links": 3,
+      "seed": 2,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 25.333333333333336,
+      "held_frac": 0.45012630259860176,
+      "dist_mean": 0.1677844028137476,
+      "n_touched": 38
+    },
+    {
+      "n_links": 3,
+      "seed": 2,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 86.0,
+      "held_frac": 1.0,
+      "dist_mean": 0.061036933386911546,
+      "n_touched": 129
+    },
+    {
+      "n_links": 3,
+      "seed": 3,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 100.0,
+      "held_frac": 0.06382208429030017,
+      "dist_mean": 0.028373146107520515,
+      "n_touched": 150
+    },
+    {
+      "n_links": 3,
+      "seed": 3,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 6.666666666666667,
+      "held_frac": 0.11242071871483635,
+      "dist_mean": 0.23776713234066307,
+      "n_touched": 10
+    },
+    {
+      "n_links": 3,
+      "seed": 3,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 98.66666666666667,
+      "held_frac": 0.3333081553089293,
+      "dist_mean": 0.02453784953132016,
+      "n_touched": 148
+    },
+    {
+      "n_links": 3,
+      "seed": 3,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 100.0,
+      "held_frac": 0.9903989835700361,
+      "dist_mean": 0.04745658041929656,
+      "n_touched": 150
+    },
+    {
+      "n_links": 3,
+      "seed": 3,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 11.333333333333332,
+      "held_frac": 0.37118356210427816,
+      "dist_mean": 0.13998999849900934,
+      "n_touched": 17
+    },
+    {
+      "n_links": 3,
+      "seed": 3,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 84.0,
+      "held_frac": 1.0,
+      "dist_mean": 0.05316241988233925,
+      "n_touched": 126
+    },
+    {
+      "n_links": 3,
+      "seed": 4,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.12585821487438933,
+      "n_touched": 0
+    },
+    {
+      "n_links": 3,
+      "seed": 4,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 45.33333333333333,
+      "held_frac": 0.09035918213580475,
+      "dist_mean": 0.12202186799532477,
+      "n_touched": 68
+    },
+    {
+      "n_links": 3,
+      "seed": 4,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 99.33333333333333,
+      "held_frac": 0.30110840658038696,
+      "dist_mean": 0.024205507282655303,
+      "n_touched": 149
+    },
+    {
+      "n_links": 3,
+      "seed": 4,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.08422047849130976,
+      "n_touched": 0
+    },
+    {
+      "n_links": 3,
+      "seed": 4,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 66.0,
+      "held_frac": 0.4314061565926902,
+      "dist_mean": 0.08034617382916058,
+      "n_touched": 99
+    },
+    {
+      "n_links": 3,
+      "seed": 4,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 91.33333333333333,
+      "held_frac": 1.0,
+      "dist_mean": 0.050015987577340146,
+      "n_touched": 137
+    },
+    {
+      "n_links": 3,
+      "seed": 5,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 83.33333333333334,
+      "held_frac": 0.10259632974195902,
+      "dist_mean": 0.05990575462363175,
+      "n_touched": 125
+    },
+    {
+      "n_links": 3,
+      "seed": 5,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 21.333333333333336,
+      "held_frac": 0.26565907717768467,
+      "dist_mean": 0.1606132229300986,
+      "n_touched": 32
+    },
+    {
+      "n_links": 3,
+      "seed": 5,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 99.33333333333333,
+      "held_frac": 0.32823109872998707,
+      "dist_mean": 0.024731550396292885,
+      "n_touched": 149
+    },
+    {
+      "n_links": 3,
+      "seed": 5,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 81.33333333333333,
+      "held_frac": 1.0,
+      "dist_mean": 0.05138379821360761,
+      "n_touched": 122
+    },
+    {
+      "n_links": 3,
+      "seed": 5,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 2.666666666666667,
+      "held_frac": 0.05750752870318088,
+      "dist_mean": 0.15689536750425717,
+      "n_touched": 4
+    },
+    {
+      "n_links": 3,
+      "seed": 5,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 86.0,
+      "held_frac": 1.0,
+      "dist_mean": 0.05429073096198702,
+      "n_touched": 129
+    },
+    {
+      "n_links": 3,
+      "seed": 6,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 0.6666666666666667,
+      "held_frac": 0.05,
+      "dist_mean": 0.1483213128193997,
+      "n_touched": 1
+    },
+    {
+      "n_links": 3,
+      "seed": 6,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 56.00000000000001,
+      "held_frac": 0.13922216530024387,
+      "dist_mean": 0.18544516096322697,
+      "n_touched": 84
+    },
+    {
+      "n_links": 3,
+      "seed": 6,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 97.33333333333334,
+      "held_frac": 0.35395542194892254,
+      "dist_mean": 0.026076087437747718,
+      "n_touched": 146
+    },
+    {
+      "n_links": 3,
+      "seed": 6,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.12356205168430175,
+      "n_touched": 0
+    },
+    {
+      "n_links": 3,
+      "seed": 6,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 28.000000000000004,
+      "held_frac": 0.4975339063488785,
+      "dist_mean": 0.12425296572873007,
+      "n_touched": 42
+    },
+    {
+      "n_links": 3,
+      "seed": 6,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 85.33333333333334,
+      "held_frac": 1.0,
+      "dist_mean": 0.055462228093536264,
+      "n_touched": 128
+    },
+    {
+      "n_links": 3,
+      "seed": 7,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 97.33333333333334,
+      "held_frac": 0.13983688404772382,
+      "dist_mean": 0.038881037434310636,
+      "n_touched": 146
+    },
+    {
+      "n_links": 3,
+      "seed": 7,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 22.666666666666664,
+      "held_frac": 0.19163808318519981,
+      "dist_mean": 0.15562681206249435,
+      "n_touched": 34
+    },
+    {
+      "n_links": 3,
+      "seed": 7,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 100.0,
+      "held_frac": 0.3474350988708574,
+      "dist_mean": 0.022496145338745718,
+      "n_touched": 150
+    },
+    {
+      "n_links": 3,
+      "seed": 7,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 96.66666666666667,
+      "held_frac": 1.0,
+      "dist_mean": 0.04874601206743242,
+      "n_touched": 145
+    },
+    {
+      "n_links": 3,
+      "seed": 7,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 0.6666666666666667,
+      "held_frac": 0.22727272727272727,
+      "dist_mean": 0.1402241638853954,
+      "n_touched": 1
+    },
+    {
+      "n_links": 3,
+      "seed": 7,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 91.33333333333333,
+      "held_frac": 1.0,
+      "dist_mean": 0.049158393609174296,
+      "n_touched": 137
+    },
+    {
+      "n_links": 3,
+      "seed": 8,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 83.33333333333334,
+      "held_frac": 0.3875118930395819,
+      "dist_mean": 0.10649658028566718,
+      "n_touched": 125
+    },
+    {
+      "n_links": 3,
+      "seed": 8,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 14.000000000000002,
+      "held_frac": 0.21388411743249527,
+      "dist_mean": 0.179911365753457,
+      "n_touched": 21
+    },
+    {
+      "n_links": 3,
+      "seed": 8,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 98.0,
+      "held_frac": 0.3310141412308595,
+      "dist_mean": 0.029417120883677886,
+      "n_touched": 147
+    },
+    {
+      "n_links": 3,
+      "seed": 8,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 57.99999999999999,
+      "held_frac": 1.0,
+      "dist_mean": 0.05882484588045436,
+      "n_touched": 87
+    },
+    {
+      "n_links": 3,
+      "seed": 8,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 4.0,
+      "held_frac": 0.4670355731225296,
+      "dist_mean": 0.15538405094151905,
+      "n_touched": 6
+    },
+    {
+      "n_links": 3,
+      "seed": 8,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 86.0,
+      "held_frac": 1.0,
+      "dist_mean": 0.05937544698827698,
+      "n_touched": 129
+    },
+    {
+      "n_links": 3,
+      "seed": 9,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.2004641596886443,
+      "n_touched": 0
+    },
+    {
+      "n_links": 3,
+      "seed": 9,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 47.333333333333336,
+      "held_frac": 0.20822082653054744,
+      "dist_mean": 0.13780391073630388,
+      "n_touched": 71
+    },
+    {
+      "n_links": 3,
+      "seed": 9,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 98.0,
+      "held_frac": 0.34125822697646163,
+      "dist_mean": 0.0259159804395281,
+      "n_touched": 147
+    },
+    {
+      "n_links": 3,
+      "seed": 9,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.10264241686928821,
+      "n_touched": 0
+    },
+    {
+      "n_links": 3,
+      "seed": 9,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 18.666666666666668,
+      "held_frac": 0.4713418593955535,
+      "dist_mean": 0.19183237417752802,
+      "n_touched": 28
+    },
+    {
+      "n_links": 3,
+      "seed": 9,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 83.33333333333334,
+      "held_frac": 1.0,
+      "dist_mean": 0.055158101583287926,
+      "n_touched": 125
+    },
+    {
+      "n_links": 4,
+      "seed": 0,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.8576688652265979,
+      "n_touched": 0
+    },
+    {
+      "n_links": 4,
+      "seed": 0,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 46.666666666666664,
+      "held_frac": 0.0681071704303756,
+      "dist_mean": 0.3259687143371957,
+      "n_touched": 70
+    },
+    {
+      "n_links": 4,
+      "seed": 0,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 79.33333333333333,
+      "held_frac": 0.22146956236747722,
+      "dist_mean": 0.04628856617465952,
+      "n_touched": 119
+    },
+    {
+      "n_links": 4,
+      "seed": 0,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.4033871654505304,
+      "n_touched": 0
+    },
+    {
+      "n_links": 4,
+      "seed": 0,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 63.33333333333333,
+      "held_frac": 0.5287413522859518,
+      "dist_mean": 0.0702416952677872,
+      "n_touched": 95
+    },
+    {
+      "n_links": 4,
+      "seed": 0,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 94.0,
+      "held_frac": 1.0,
+      "dist_mean": 0.047402516900447625,
+      "n_touched": 141
+    },
+    {
+      "n_links": 4,
+      "seed": 1,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 1.4152154870826723,
+      "n_touched": 0
+    },
+    {
+      "n_links": 4,
+      "seed": 1,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 53.333333333333336,
+      "held_frac": 0.20542391066965368,
+      "dist_mean": 0.11875538208909778,
+      "n_touched": 80
+    },
+    {
+      "n_links": 4,
+      "seed": 1,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 82.66666666666667,
+      "held_frac": 0.20459275380105205,
+      "dist_mean": 0.052417824265799974,
+      "n_touched": 124
+    },
+    {
+      "n_links": 4,
+      "seed": 1,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.8272075397891591,
+      "n_touched": 0
+    },
+    {
+      "n_links": 4,
+      "seed": 1,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.0864607612840203,
+      "n_touched": 0
+    },
+    {
+      "n_links": 4,
+      "seed": 1,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 97.33333333333334,
+      "held_frac": 1.0,
+      "dist_mean": 0.053743597051770446,
+      "n_touched": 146
+    },
+    {
+      "n_links": 4,
+      "seed": 2,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 16.0,
+      "held_frac": 0.0658981085339781,
+      "dist_mean": 1.294607371212276,
+      "n_touched": 24
+    },
+    {
+      "n_links": 4,
+      "seed": 2,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 20.666666666666668,
+      "held_frac": 0.3229670715945313,
+      "dist_mean": 0.23558517545025576,
+      "n_touched": 31
+    },
+    {
+      "n_links": 4,
+      "seed": 2,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 86.66666666666667,
+      "held_frac": 0.19569990577759766,
+      "dist_mean": 0.045718122359556794,
+      "n_touched": 130
+    },
+    {
+      "n_links": 4,
+      "seed": 2,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 21.333333333333336,
+      "held_frac": 0.9798611111111111,
+      "dist_mean": 0.2475970158366054,
+      "n_touched": 32
+    },
+    {
+      "n_links": 4,
+      "seed": 2,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 35.333333333333336,
+      "held_frac": 0.2554072782683713,
+      "dist_mean": 0.11462729378152654,
+      "n_touched": 53
+    },
+    {
+      "n_links": 4,
+      "seed": 2,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 94.66666666666667,
+      "held_frac": 1.0,
+      "dist_mean": 0.053688433833608044,
+      "n_touched": 142
+    },
+    {
+      "n_links": 4,
+      "seed": 3,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 17.333333333333336,
+      "held_frac": 0.09813666970241516,
+      "dist_mean": 0.5927880984091684,
+      "n_touched": 26
+    },
+    {
+      "n_links": 4,
+      "seed": 3,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 22.666666666666664,
+      "held_frac": 0.08899350613316359,
+      "dist_mean": 1.0089509859172208,
+      "n_touched": 34
+    },
+    {
+      "n_links": 4,
+      "seed": 3,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 84.0,
+      "held_frac": 0.1946866719504035,
+      "dist_mean": 0.05083442409022272,
+      "n_touched": 126
+    },
+    {
+      "n_links": 4,
+      "seed": 3,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 18.0,
+      "held_frac": 0.9533556112503481,
+      "dist_mean": 0.23986056918594073,
+      "n_touched": 27
+    },
+    {
+      "n_links": 4,
+      "seed": 3,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 34.0,
+      "held_frac": 0.7438048094823597,
+      "dist_mean": 0.23683286400238468,
+      "n_touched": 51
+    },
+    {
+      "n_links": 4,
+      "seed": 3,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 97.33333333333334,
+      "held_frac": 1.0,
+      "dist_mean": 0.047619330417213585,
+      "n_touched": 146
+    },
+    {
+      "n_links": 4,
+      "seed": 4,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 4.666666666666667,
+      "held_frac": 0.15170336909467344,
+      "dist_mean": 1.5858900101290154,
+      "n_touched": 7
+    },
+    {
+      "n_links": 4,
+      "seed": 4,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 45.33333333333333,
+      "held_frac": 0.1586877204803129,
+      "dist_mean": 0.274678016463404,
+      "n_touched": 68
+    },
+    {
+      "n_links": 4,
+      "seed": 4,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 81.33333333333333,
+      "held_frac": 0.19722260345512102,
+      "dist_mean": 0.051106379215979006,
+      "n_touched": 122
+    },
+    {
+      "n_links": 4,
+      "seed": 4,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 2.0,
+      "held_frac": 1.0,
+      "dist_mean": 0.12502193368205244,
+      "n_touched": 3
+    },
+    {
+      "n_links": 4,
+      "seed": 4,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 0.6666666666666667,
+      "held_frac": 0.13793103448275862,
+      "dist_mean": 0.13230916823376396,
+      "n_touched": 1
+    },
+    {
+      "n_links": 4,
+      "seed": 4,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 98.0,
+      "held_frac": 1.0,
+      "dist_mean": 0.0453812013592003,
+      "n_touched": 147
+    },
+    {
+      "n_links": 4,
+      "seed": 5,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 36.666666666666664,
+      "held_frac": 0.08176770362563139,
+      "dist_mean": 0.3552572772762348,
+      "n_touched": 55
+    },
+    {
+      "n_links": 4,
+      "seed": 5,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 24.0,
+      "held_frac": 0.10999471434520454,
+      "dist_mean": 0.7201848749715054,
+      "n_touched": 36
+    },
+    {
+      "n_links": 4,
+      "seed": 5,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 80.0,
+      "held_frac": 0.2112541624278988,
+      "dist_mean": 0.04812573211903677,
+      "n_touched": 120
+    },
+    {
+      "n_links": 4,
+      "seed": 5,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 36.0,
+      "held_frac": 0.9714045214045214,
+      "dist_mean": 0.21545715991362996,
+      "n_touched": 54
+    },
+    {
+      "n_links": 4,
+      "seed": 5,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 7.333333333333333,
+      "held_frac": 0.7760703812316714,
+      "dist_mean": 0.296784860009424,
+      "n_touched": 11
+    },
+    {
+      "n_links": 4,
+      "seed": 5,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 96.66666666666667,
+      "held_frac": 1.0,
+      "dist_mean": 0.04845303378039339,
+      "n_touched": 145
+    },
+    {
+      "n_links": 4,
+      "seed": 6,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 1.6250700589941787,
+      "n_touched": 0
+    },
+    {
+      "n_links": 4,
+      "seed": 6,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 46.666666666666664,
+      "held_frac": 0.11378578424000622,
+      "dist_mean": 0.3928003295405438,
+      "n_touched": 70
+    },
+    {
+      "n_links": 4,
+      "seed": 6,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 78.66666666666666,
+      "held_frac": 0.1726463748192897,
+      "dist_mean": 0.04855869788128606,
+      "n_touched": 118
+    },
+    {
+      "n_links": 4,
+      "seed": 6,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 1.6250700589941787,
+      "n_touched": 0
+    },
+    {
+      "n_links": 4,
+      "seed": 6,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 30.0,
+      "held_frac": 0.8218194326672883,
+      "dist_mean": 0.07654554465096883,
+      "n_touched": 45
+    },
+    {
+      "n_links": 4,
+      "seed": 6,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 98.0,
+      "held_frac": 1.0,
+      "dist_mean": 0.044625316937020106,
+      "n_touched": 147
+    },
+    {
+      "n_links": 4,
+      "seed": 7,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.5756897773761434,
+      "n_touched": 0
+    },
+    {
+      "n_links": 4,
+      "seed": 7,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 2.0,
+      "held_frac": 0.04353315766359245,
+      "dist_mean": 1.2628849359233838,
+      "n_touched": 3
+    },
+    {
+      "n_links": 4,
+      "seed": 7,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 81.33333333333333,
+      "held_frac": 0.19188121878180664,
+      "dist_mean": 0.05325032889035764,
+      "n_touched": 122
+    },
+    {
+      "n_links": 4,
+      "seed": 7,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 0.25049212209990895,
+      "n_touched": 0
+    },
+    {
+      "n_links": 4,
+      "seed": 7,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 8.0,
+      "held_frac": 0.3781343677822005,
+      "dist_mean": 0.8910063251320658,
+      "n_touched": 12
+    },
+    {
+      "n_links": 4,
+      "seed": 7,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 96.66666666666667,
+      "held_frac": 1.0,
+      "dist_mean": 0.04828905479491969,
+      "n_touched": 145
+    },
+    {
+      "n_links": 4,
+      "seed": 8,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 52.666666666666664,
+      "held_frac": 0.10037361372804408,
+      "dist_mean": 0.6924611286297626,
+      "n_touched": 79
+    },
+    {
+      "n_links": 4,
+      "seed": 8,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 40.0,
+      "held_frac": 0.09927377361200888,
+      "dist_mean": 0.3925322809804594,
+      "n_touched": 60
+    },
+    {
+      "n_links": 4,
+      "seed": 8,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 82.0,
+      "held_frac": 0.1858545189569947,
+      "dist_mean": 0.04972335887395767,
+      "n_touched": 123
+    },
+    {
+      "n_links": 4,
+      "seed": 8,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 4.0,
+      "held_frac": 0.9222222222222224,
+      "dist_mean": 0.1653094056758133,
+      "n_touched": 6
+    },
+    {
+      "n_links": 4,
+      "seed": 8,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 24.0,
+      "held_frac": 0.8092532467532467,
+      "dist_mean": 0.13654940955076744,
+      "n_touched": 36
+    },
+    {
+      "n_links": 4,
+      "seed": 8,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 94.66666666666667,
+      "held_frac": 1.0,
+      "dist_mean": 0.0496225270702997,
+      "n_touched": 142
+    },
+    {
+      "n_links": 4,
+      "seed": 9,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 1.3333333333333335,
+      "held_frac": 0.11490683229813664,
+      "dist_mean": 1.5020745618442568,
+      "n_touched": 2
+    },
+    {
+      "n_links": 4,
+      "seed": 9,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 36.666666666666664,
+      "held_frac": 0.0864079464101858,
+      "dist_mean": 0.3671248827009643,
+      "n_touched": 55
+    },
+    {
+      "n_links": 4,
+      "seed": 9,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 86.0,
+      "held_frac": 0.20641605695514478,
+      "dist_mean": 0.04434209250921083,
+      "n_touched": 129
+    },
+    {
+      "n_links": 4,
+      "seed": 9,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 0.6666666666666667,
+      "held_frac": 1.0,
+      "dist_mean": 0.40831084494089104,
+      "n_touched": 1
+    },
+    {
+      "n_links": 4,
+      "seed": 9,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 12.666666666666668,
+      "held_frac": 0.9853041695146958,
+      "dist_mean": 0.0824593618124513,
+      "n_touched": 19
+    },
+    {
+      "n_links": 4,
+      "seed": 9,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 97.33333333333334,
+      "held_frac": 1.0,
+      "dist_mean": 0.04585292968265629,
+      "n_touched": 146
+    },
+    {
+      "n_links": 5,
+      "seed": 0,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 10.0,
+      "held_frac": 0.08485458985458984,
+      "dist_mean": 2.027496084862567,
+      "n_touched": 15
+    },
+    {
+      "n_links": 5,
+      "seed": 0,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 31.333333333333336,
+      "held_frac": 0.08721318279131579,
+      "dist_mean": 0.35375830900825017,
+      "n_touched": 47
+    },
+    {
+      "n_links": 5,
+      "seed": 0,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 55.333333333333336,
+      "held_frac": 0.12561170952948048,
+      "dist_mean": 0.09944644653045649,
+      "n_touched": 83
+    },
+    {
+      "n_links": 5,
+      "seed": 0,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 8.0,
+      "held_frac": 1.0,
+      "dist_mean": 1.4712384701821828,
+      "n_touched": 12
+    },
+    {
+      "n_links": 5,
+      "seed": 0,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 44.666666666666664,
+      "held_frac": 0.4104256948386903,
+      "dist_mean": 0.11765980862628296,
+      "n_touched": 67
+    },
+    {
+      "n_links": 5,
+      "seed": 0,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 95.33333333333334,
+      "held_frac": 1.0,
+      "dist_mean": 0.04837611390709318,
+      "n_touched": 143
+    },
+    {
+      "n_links": 5,
+      "seed": 1,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 5.333333333333334,
+      "held_frac": 0.0640422398798229,
+      "dist_mean": 0.41357005325584,
+      "n_touched": 8
+    },
+    {
+      "n_links": 5,
+      "seed": 1,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 56.666666666666664,
+      "held_frac": 0.11470441742666251,
+      "dist_mean": 0.20656323554887365,
+      "n_touched": 85
+    },
+    {
+      "n_links": 5,
+      "seed": 1,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 62.66666666666667,
+      "held_frac": 0.1101605747046952,
+      "dist_mean": 0.08912504420300578,
+      "n_touched": 94
+    },
+    {
+      "n_links": 5,
+      "seed": 1,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 4.666666666666667,
+      "held_frac": 0.5053636839351124,
+      "dist_mean": 0.13334691210427552,
+      "n_touched": 7
+    },
+    {
+      "n_links": 5,
+      "seed": 1,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 46.666666666666664,
+      "held_frac": 0.7532407362405151,
+      "dist_mean": 0.081018569009885,
+      "n_touched": 70
+    },
+    {
+      "n_links": 5,
+      "seed": 1,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 98.66666666666667,
+      "held_frac": 1.0,
+      "dist_mean": 0.04462077845568617,
+      "n_touched": 148
+    },
+    {
+      "n_links": 5,
+      "seed": 2,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 7.333333333333333,
+      "held_frac": 0.049474616292798104,
+      "dist_mean": 2.434355770992656,
+      "n_touched": 11
+    },
+    {
+      "n_links": 5,
+      "seed": 2,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 42.0,
+      "held_frac": 0.07600056900746281,
+      "dist_mean": 0.2577179604948937,
+      "n_touched": 63
+    },
+    {
+      "n_links": 5,
+      "seed": 2,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 52.666666666666664,
+      "held_frac": 0.14228841664660669,
+      "dist_mean": 0.1110403026639343,
+      "n_touched": 79
+    },
+    {
+      "n_links": 5,
+      "seed": 2,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 8.0,
+      "held_frac": 0.8204454858866623,
+      "dist_mean": 1.794576328492476,
+      "n_touched": 12
+    },
+    {
+      "n_links": 5,
+      "seed": 2,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 78.0,
+      "held_frac": 0.8332973862127628,
+      "dist_mean": 0.05658902773331183,
+      "n_touched": 117
+    },
+    {
+      "n_links": 5,
+      "seed": 2,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 96.0,
+      "held_frac": 1.0,
+      "dist_mean": 0.04806651091117579,
+      "n_touched": 144
+    },
+    {
+      "n_links": 5,
+      "seed": 3,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 0.6666666666666667,
+      "held_frac": 0.03333333333333333,
+      "dist_mean": 2.613143326576649,
+      "n_touched": 1
+    },
+    {
+      "n_links": 5,
+      "seed": 3,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 23.333333333333332,
+      "held_frac": 0.10901556505315903,
+      "dist_mean": 0.32661790625097303,
+      "n_touched": 35
+    },
+    {
+      "n_links": 5,
+      "seed": 3,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 52.666666666666664,
+      "held_frac": 0.1329591013555455,
+      "dist_mean": 0.11207661811846312,
+      "n_touched": 79
+    },
+    {
+      "n_links": 5,
+      "seed": 3,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 6.0,
+      "held_frac": 0.10120111901721097,
+      "dist_mean": 2.4298007768201795,
+      "n_touched": 9
+    },
+    {
+      "n_links": 5,
+      "seed": 3,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 20.0,
+      "held_frac": 0.6567503695882345,
+      "dist_mean": 0.20751240066235818,
+      "n_touched": 30
+    },
+    {
+      "n_links": 5,
+      "seed": 3,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 96.0,
+      "held_frac": 1.0,
+      "dist_mean": 0.049564869236020936,
+      "n_touched": 144
+    },
+    {
+      "n_links": 5,
+      "seed": 4,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 3.7269723574334055,
+      "n_touched": 0
+    },
+    {
+      "n_links": 5,
+      "seed": 4,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 8.666666666666668,
+      "held_frac": 0.07558925323571668,
+      "dist_mean": 0.6942193345375006,
+      "n_touched": 13
+    },
+    {
+      "n_links": 5,
+      "seed": 4,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 57.333333333333336,
+      "held_frac": 0.11959812412192619,
+      "dist_mean": 0.10217105592607548,
+      "n_touched": 86
+    },
+    {
+      "n_links": 5,
+      "seed": 4,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 1.3333333333333335,
+      "held_frac": 0.23157894736842105,
+      "dist_mean": 3.6594914274084274,
+      "n_touched": 2
+    },
+    {
+      "n_links": 5,
+      "seed": 4,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 16.0,
+      "held_frac": 0.24853001248874115,
+      "dist_mean": 0.23816778904338776,
+      "n_touched": 24
+    },
+    {
+      "n_links": 5,
+      "seed": 4,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 98.66666666666667,
+      "held_frac": 1.0,
+      "dist_mean": 0.04911696249904362,
+      "n_touched": 148
+    },
+    {
+      "n_links": 5,
+      "seed": 5,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 1.3333333333333335,
+      "held_frac": 0.04083333333333333,
+      "dist_mean": 4.253924519773318,
+      "n_touched": 2
+    },
+    {
+      "n_links": 5,
+      "seed": 5,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 53.333333333333336,
+      "held_frac": 0.07369013490230174,
+      "dist_mean": 0.20036137540809315,
+      "n_touched": 80
+    },
+    {
+      "n_links": 5,
+      "seed": 5,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 54.666666666666664,
+      "held_frac": 0.12438643739816385,
+      "dist_mean": 0.10531833238908343,
+      "n_touched": 82
+    },
+    {
+      "n_links": 5,
+      "seed": 5,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 6.0,
+      "held_frac": 0.21882280360541229,
+      "dist_mean": 3.971953915298772,
+      "n_touched": 9
+    },
+    {
+      "n_links": 5,
+      "seed": 5,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 21.333333333333336,
+      "held_frac": 0.759939236111111,
+      "dist_mean": 0.09748787937813504,
+      "n_touched": 32
+    },
+    {
+      "n_links": 5,
+      "seed": 5,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 97.33333333333334,
+      "held_frac": 1.0,
+      "dist_mean": 0.044293216001522216,
+      "n_touched": 146
+    },
+    {
+      "n_links": 5,
+      "seed": 6,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 2.0,
+      "held_frac": 0.04059829059829059,
+      "dist_mean": 2.3192632669404265,
+      "n_touched": 3
+    },
+    {
+      "n_links": 5,
+      "seed": 6,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 40.0,
+      "held_frac": 0.09670740507579247,
+      "dist_mean": 0.5057632679088248,
+      "n_touched": 60
+    },
+    {
+      "n_links": 5,
+      "seed": 6,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 58.666666666666664,
+      "held_frac": 0.13902097256912616,
+      "dist_mean": 0.09255019277485994,
+      "n_touched": 88
+    },
+    {
+      "n_links": 5,
+      "seed": 6,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 4.666666666666667,
+      "held_frac": 0.22568793525315264,
+      "dist_mean": 2.1163294017009875,
+      "n_touched": 7
+    },
+    {
+      "n_links": 5,
+      "seed": 6,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 31.333333333333336,
+      "held_frac": 0.7754650317697876,
+      "dist_mean": 0.09111700164032936,
+      "n_touched": 47
+    },
+    {
+      "n_links": 5,
+      "seed": 6,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 99.33333333333333,
+      "held_frac": 1.0,
+      "dist_mean": 0.04220153043766366,
+      "n_touched": 149
+    },
+    {
+      "n_links": 5,
+      "seed": 7,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 34.66666666666667,
+      "held_frac": 0.10570193695193691,
+      "dist_mean": 0.36401002859991394,
+      "n_touched": 52
+    },
+    {
+      "n_links": 5,
+      "seed": 7,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 38.0,
+      "held_frac": 0.10634459512087018,
+      "dist_mean": 0.30197078625672447,
+      "n_touched": 57
+    },
+    {
+      "n_links": 5,
+      "seed": 7,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 53.333333333333336,
+      "held_frac": 0.136798252359482,
+      "dist_mean": 0.10688570718124359,
+      "n_touched": 80
+    },
+    {
+      "n_links": 5,
+      "seed": 7,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 34.0,
+      "held_frac": 0.9950980392156863,
+      "dist_mean": 0.0871469324704286,
+      "n_touched": 51
+    },
+    {
+      "n_links": 5,
+      "seed": 7,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 28.000000000000004,
+      "held_frac": 0.6430461449018872,
+      "dist_mean": 0.22517921546578834,
+      "n_touched": 42
+    },
+    {
+      "n_links": 5,
+      "seed": 7,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 98.0,
+      "held_frac": 1.0,
+      "dist_mean": 0.04251276798202804,
+      "n_touched": 147
+    },
+    {
+      "n_links": 5,
+      "seed": 8,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 4.0,
+      "held_frac": 0.042596618357487924,
+      "dist_mean": 1.9960041229939005,
+      "n_touched": 6
+    },
+    {
+      "n_links": 5,
+      "seed": 8,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 60.0,
+      "held_frac": 0.07821771560844303,
+      "dist_mean": 0.14902510544354222,
+      "n_touched": 90
+    },
+    {
+      "n_links": 5,
+      "seed": 8,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 56.666666666666664,
+      "held_frac": 0.13566043454315568,
+      "dist_mean": 0.10075615363039556,
+      "n_touched": 85
+    },
+    {
+      "n_links": 5,
+      "seed": 8,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 10.666666666666668,
+      "held_frac": 0.4066931477535193,
+      "dist_mean": 1.8626055162920454,
+      "n_touched": 16
+    },
+    {
+      "n_links": 5,
+      "seed": 8,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 65.33333333333333,
+      "held_frac": 0.661084639477014,
+      "dist_mean": 0.0658798405085553,
+      "n_touched": 98
+    },
+    {
+      "n_links": 5,
+      "seed": 8,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 98.0,
+      "held_frac": 1.0,
+      "dist_mean": 0.04687383126086358,
+      "n_touched": 147
+    },
+    {
+      "n_links": 5,
+      "seed": 9,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 1.3333333333333335,
+      "held_frac": 0.036375661375661374,
+      "dist_mean": 3.6812708932759954,
+      "n_touched": 2
+    },
+    {
+      "n_links": 5,
+      "seed": 9,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 37.333333333333336,
+      "held_frac": 0.07015781639769679,
+      "dist_mean": 0.2994259181829512,
+      "n_touched": 56
+    },
+    {
+      "n_links": 5,
+      "seed": 9,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 57.99999999999999,
+      "held_frac": 0.11785600035706792,
+      "dist_mean": 0.10513901001611488,
+      "n_touched": 87
+    },
+    {
+      "n_links": 5,
+      "seed": 9,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 2.666666666666667,
+      "held_frac": 0.1273931623931624,
+      "dist_mean": 3.6344383679840395,
+      "n_touched": 4
+    },
+    {
+      "n_links": 5,
+      "seed": 9,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 80.0,
+      "held_frac": 0.9175792774476985,
+      "dist_mean": 0.05277067450385115,
+      "n_touched": 120
+    },
+    {
+      "n_links": 5,
+      "seed": 9,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 98.0,
+      "held_frac": 1.0,
+      "dist_mean": 0.04757178015260084,
+      "n_touched": 147
+    },
+    {
+      "n_links": 6,
+      "seed": 0,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 0.6666666666666667,
+      "held_frac": 0.038461538461538464,
+      "dist_mean": 3.5086597398267965,
+      "n_touched": 1
+    },
+    {
+      "n_links": 6,
+      "seed": 0,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 18.0,
+      "held_frac": 0.10967600388737775,
+      "dist_mean": 0.26299382393343723,
+      "n_touched": 27
+    },
+    {
+      "n_links": 6,
+      "seed": 0,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 38.666666666666664,
+      "held_frac": 0.09271677521425713,
+      "dist_mean": 0.1711833599370567,
+      "n_touched": 58
+    },
+    {
+      "n_links": 6,
+      "seed": 0,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 0.6666666666666667,
+      "held_frac": 0.2608695652173913,
+      "dist_mean": 3.488779198962327,
+      "n_touched": 1
+    },
+    {
+      "n_links": 6,
+      "seed": 0,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 60.0,
+      "held_frac": 0.2835377307541125,
+      "dist_mean": 0.1207074244662986,
+      "n_touched": 90
+    },
+    {
+      "n_links": 6,
+      "seed": 0,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 98.0,
+      "held_frac": 1.0,
+      "dist_mean": 0.042242216544507334,
+      "n_touched": 147
+    },
+    {
+      "n_links": 6,
+      "seed": 1,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 1.3333333333333335,
+      "held_frac": 0.03774928774928775,
+      "dist_mean": 3.498064037232986,
+      "n_touched": 2
+    },
+    {
+      "n_links": 6,
+      "seed": 1,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 34.0,
+      "held_frac": 0.10595023550145763,
+      "dist_mean": 0.29673145064978806,
+      "n_touched": 51
+    },
+    {
+      "n_links": 6,
+      "seed": 1,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 32.666666666666664,
+      "held_frac": 0.07760539573555855,
+      "dist_mean": 0.19230913361998864,
+      "n_touched": 49
+    },
+    {
+      "n_links": 6,
+      "seed": 1,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 7.333333333333333,
+      "held_frac": 0.22491175491175494,
+      "dist_mean": 3.290323044302161,
+      "n_touched": 11
+    },
+    {
+      "n_links": 6,
+      "seed": 1,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 24.666666666666668,
+      "held_frac": 0.5147931351298225,
+      "dist_mean": 0.16255958457362402,
+      "n_touched": 37
+    },
+    {
+      "n_links": 6,
+      "seed": 1,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 98.0,
+      "held_frac": 1.0,
+      "dist_mean": 0.04202902783349928,
+      "n_touched": 147
+    },
+    {
+      "n_links": 6,
+      "seed": 2,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 3.633838857914487,
+      "n_touched": 0
+    },
+    {
+      "n_links": 6,
+      "seed": 2,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 50.66666666666667,
+      "held_frac": 0.1907448264751215,
+      "dist_mean": 0.20217903218165545,
+      "n_touched": 76
+    },
+    {
+      "n_links": 6,
+      "seed": 2,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 30.666666666666664,
+      "held_frac": 0.08322797452183173,
+      "dist_mean": 0.18954614553670135,
+      "n_touched": 46
+    },
+    {
+      "n_links": 6,
+      "seed": 2,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 2.0,
+      "held_frac": 0.12172352976950679,
+      "dist_mean": 3.5620681735813755,
+      "n_touched": 3
+    },
+    {
+      "n_links": 6,
+      "seed": 2,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 48.0,
+      "held_frac": 0.3118134331280939,
+      "dist_mean": 0.1358399470632996,
+      "n_touched": 72
+    },
+    {
+      "n_links": 6,
+      "seed": 2,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 97.33333333333334,
+      "held_frac": 1.0,
+      "dist_mean": 0.04491518426826898,
+      "n_touched": 146
+    },
+    {
+      "n_links": 6,
+      "seed": 3,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 0.6666666666666667,
+      "held_frac": 0.03225806451612903,
+      "dist_mean": 3.6310628986101863,
+      "n_touched": 1
+    },
+    {
+      "n_links": 6,
+      "seed": 3,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 0.6666666666666667,
+      "held_frac": 0.034482758620689655,
+      "dist_mean": 1.0302093502960232,
+      "n_touched": 1
+    },
+    {
+      "n_links": 6,
+      "seed": 3,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 30.666666666666664,
+      "held_frac": 0.08402849838249886,
+      "dist_mean": 0.17916778904370925,
+      "n_touched": 46
+    },
+    {
+      "n_links": 6,
+      "seed": 3,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 4.0,
+      "held_frac": 0.15095984262650927,
+      "dist_mean": 3.537565925411459,
+      "n_touched": 6
+    },
+    {
+      "n_links": 6,
+      "seed": 3,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 0.6666666666666667,
+      "held_frac": 0.37037037037037035,
+      "dist_mean": 1.026341333005836,
+      "n_touched": 1
+    },
+    {
+      "n_links": 6,
+      "seed": 3,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 98.0,
+      "held_frac": 1.0,
+      "dist_mean": 0.041963413657817035,
+      "n_touched": 147
+    },
+    {
+      "n_links": 6,
+      "seed": 4,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 2.9469092770432455,
+      "n_touched": 0
+    },
+    {
+      "n_links": 6,
+      "seed": 4,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 22.0,
+      "held_frac": 0.19367677282115783,
+      "dist_mean": 0.4252235463388642,
+      "n_touched": 33
+    },
+    {
+      "n_links": 6,
+      "seed": 4,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 28.000000000000004,
+      "held_frac": 0.0633759441200358,
+      "dist_mean": 0.18151330675799612,
+      "n_touched": 42
+    },
+    {
+      "n_links": 6,
+      "seed": 4,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 2.9469092770432455,
+      "n_touched": 0
+    },
+    {
+      "n_links": 6,
+      "seed": 4,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 52.0,
+      "held_frac": 0.5525676809175569,
+      "dist_mean": 0.06925135945908006,
+      "n_touched": 78
+    },
+    {
+      "n_links": 6,
+      "seed": 4,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 98.66666666666667,
+      "held_frac": 1.0,
+      "dist_mean": 0.044815845262482376,
+      "n_touched": 148
+    },
+    {
+      "n_links": 6,
+      "seed": 5,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 1.3333333333333335,
+      "held_frac": 0.03774928774928775,
+      "dist_mean": 1.87631424336532,
+      "n_touched": 2
+    },
+    {
+      "n_links": 6,
+      "seed": 5,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 14.666666666666666,
+      "held_frac": 0.06510633036632194,
+      "dist_mean": 0.7803552198246674,
+      "n_touched": 22
+    },
+    {
+      "n_links": 6,
+      "seed": 5,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 42.0,
+      "held_frac": 0.0653138425583979,
+      "dist_mean": 0.16312457335839567,
+      "n_touched": 63
+    },
+    {
+      "n_links": 6,
+      "seed": 5,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 4.0,
+      "held_frac": 0.4258212560386474,
+      "dist_mean": 1.7850452064798235,
+      "n_touched": 6
+    },
+    {
+      "n_links": 6,
+      "seed": 5,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 14.666666666666666,
+      "held_frac": 0.8195710898297105,
+      "dist_mean": 0.4198985002385813,
+      "n_touched": 22
+    },
+    {
+      "n_links": 6,
+      "seed": 5,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 96.0,
+      "held_frac": 1.0,
+      "dist_mean": 0.051474543150330614,
+      "n_touched": 144
+    },
+    {
+      "n_links": 6,
+      "seed": 6,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 3.917183639820458,
+      "n_touched": 0
+    },
+    {
+      "n_links": 6,
+      "seed": 6,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 25.333333333333336,
+      "held_frac": 0.0814627703268225,
+      "dist_mean": 0.3270596435778889,
+      "n_touched": 38
+    },
+    {
+      "n_links": 6,
+      "seed": 6,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 32.666666666666664,
+      "held_frac": 0.09011059306343096,
+      "dist_mean": 0.18792813769296246,
+      "n_touched": 49
+    },
+    {
+      "n_links": 6,
+      "seed": 6,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 0.6666666666666667,
+      "held_frac": 0.5625,
+      "dist_mean": 3.8738985926083984,
+      "n_touched": 1
+    },
+    {
+      "n_links": 6,
+      "seed": 6,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 30.666666666666664,
+      "held_frac": 0.4321127439943032,
+      "dist_mean": 0.20742296752334846,
+      "n_touched": 46
+    },
+    {
+      "n_links": 6,
+      "seed": 6,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 95.33333333333334,
+      "held_frac": 1.0,
+      "dist_mean": 0.048245599429901205,
+      "n_touched": 143
+    },
+    {
+      "n_links": 6,
+      "seed": 7,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 3.5030321479128257,
+      "n_touched": 0
+    },
+    {
+      "n_links": 6,
+      "seed": 7,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 22.0,
+      "held_frac": 0.1937350336793857,
+      "dist_mean": 0.33034585877732886,
+      "n_touched": 33
+    },
+    {
+      "n_links": 6,
+      "seed": 7,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 30.666666666666664,
+      "held_frac": 0.08100238670339245,
+      "dist_mean": 0.19221734167231574,
+      "n_touched": 46
+    },
+    {
+      "n_links": 6,
+      "seed": 7,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 3.491435373038461,
+      "n_touched": 0
+    },
+    {
+      "n_links": 6,
+      "seed": 7,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 75.33333333333333,
+      "held_frac": 0.46416657475453604,
+      "dist_mean": 0.05682933547126716,
+      "n_touched": 113
+    },
+    {
+      "n_links": 6,
+      "seed": 7,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 92.66666666666666,
+      "held_frac": 1.0,
+      "dist_mean": 0.05244662024651397,
+      "n_touched": 139
+    },
+    {
+      "n_links": 6,
+      "seed": 8,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 2.666666666666667,
+      "held_frac": 0.08643483709273182,
+      "dist_mean": 1.5688219040108071,
+      "n_touched": 4
+    },
+    {
+      "n_links": 6,
+      "seed": 8,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 52.0,
+      "held_frac": 0.09743764525896544,
+      "dist_mean": 0.24767219390606138,
+      "n_touched": 78
+    },
+    {
+      "n_links": 6,
+      "seed": 8,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 36.666666666666664,
+      "held_frac": 0.07945559796114135,
+      "dist_mean": 0.16329169255364204,
+      "n_touched": 55
+    },
+    {
+      "n_links": 6,
+      "seed": 8,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 2.666666666666667,
+      "held_frac": 0.9375,
+      "dist_mean": 1.3441074851515675,
+      "n_touched": 4
+    },
+    {
+      "n_links": 6,
+      "seed": 8,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 48.66666666666667,
+      "held_frac": 0.5652996207356942,
+      "dist_mean": 0.16570891717431196,
+      "n_touched": 73
+    },
+    {
+      "n_links": 6,
+      "seed": 8,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 96.66666666666667,
+      "held_frac": 1.0,
+      "dist_mean": 0.04385749980446507,
+      "n_touched": 145
+    },
+    {
+      "n_links": 6,
+      "seed": 9,
+      "gate": "ungated",
+      "method": "scalar",
+      "succ": 0.0,
+      "held_frac": NaN,
+      "dist_mean": 2.174085141341849,
+      "n_touched": 0
+    },
+    {
+      "n_links": 6,
+      "seed": 9,
+      "gate": "ungated",
+      "method": "geometric_learned",
+      "succ": 34.66666666666667,
+      "held_frac": 0.189016758314799,
+      "dist_mean": 0.2819699363615074,
+      "n_touched": 52
+    },
+    {
+      "n_links": 6,
+      "seed": 9,
+      "gate": "ungated",
+      "method": "direct_controller",
+      "succ": 41.333333333333336,
+      "held_frac": 0.08926964192621555,
+      "dist_mean": 0.16823937830989086,
+      "n_touched": 62
+    },
+    {
+      "n_links": 6,
+      "seed": 9,
+      "gate": "gated",
+      "method": "scalar",
+      "succ": 0.6666666666666667,
+      "held_frac": 0.5,
+      "dist_mean": 2.136694231859714,
+      "n_touched": 1
+    },
+    {
+      "n_links": 6,
+      "seed": 9,
+      "gate": "gated",
+      "method": "geometric_learned",
+      "succ": 81.33333333333333,
+      "held_frac": 0.6293004433302515,
+      "dist_mean": 0.05847255301658945,
+      "n_touched": 122
+    },
+    {
+      "n_links": 6,
+      "seed": 9,
+      "gate": "gated",
+      "method": "direct_controller",
+      "succ": 98.0,
+      "held_frac": 1.0,
+      "dist_mean": 0.04871750601973848,
+      "n_touched": 147
+    }
+  ],
+  "wall_s": 200.04528522491455
+}

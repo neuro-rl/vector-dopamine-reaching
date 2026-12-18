@@ -1,0 +1,43 @@
+[run] config=physics_full_gravity.py kind=physics_training run_dir=runs/20261129-133521_physics_full_gravity smoke=False
+[target pool] n=300 torque=1.912 N*m accept_rate=72.6% build_time=0.7s
+[target pool] bbox lo=[ 0.1   -0.299 -0.13 ] hi=[0.47  0.298 0.379] (meters, xyz)
+  [intended calib] eta=0.03 tail_succ=0.006 tail_d=0.3154
+  [intended calib] eta=0.1 tail_succ=0.006 tail_d=0.2610
+  [intended calib] eta=0.3 tail_succ=0.017 tail_d=0.2029
+  [intended calib] eta=1 tail_succ=0.006 tail_d=0.1234
+  [intended calib] eta=3 tail_succ=0.122 tail_d=0.0782
+  [intended calib] eta=10 tail_succ=0.111 tail_d=0.0998
+[intended] calibrated eta=3 (tail_succ=0.122)
+  [vector calib] eta=0.03 tail_succ=0.072 tail_d=0.0830
+  [vector calib] eta=0.1 tail_succ=0.044 tail_d=0.1536
+  [vector calib] eta=0.3 tail_succ=0.028 tail_d=0.1512
+  [vector calib] eta=1 tail_succ=0.033 tail_d=0.1636
+  [vector calib] eta=3 tail_succ=0.033 tail_d=0.1447
+  [vector calib] eta=10 tail_succ=0.061 tail_d=0.1381
+[vector] calibrated eta=0.03 (tail_succ=0.072)
+  [intended] seed=100 tail_succ=0.107 tail_d_mm=91.6  FROZEN succ=0.055 d_mm=115.2
+  [intended] seed=101 tail_succ=0.140 tail_d_mm=76.2  FROZEN succ=0.045 d_mm=115.4
+  [intended] seed=102 tail_succ=0.093 tail_d_mm=95.1  FROZEN succ=0.000 d_mm=125.7
+  [intended] seed=103 tail_succ=0.140 tail_d_mm=93.2  FROZEN succ=0.020 d_mm=109.1
+  [intended] seed=104 tail_succ=0.093 tail_d_mm=104.8  FROZEN succ=0.025 d_mm=128.7
+  [intended] seed=105 tail_succ=0.113 tail_d_mm=93.6  FROZEN succ=0.035 d_mm=119.8
+  [intended] seed=106 tail_succ=0.120 tail_d_mm=83.1  FROZEN succ=0.030 d_mm=108.2
+  [intended] seed=107 tail_succ=0.100 tail_d_mm=91.0  FROZEN succ=0.015 d_mm=112.8
+  [intended] seed=108 tail_succ=0.140 tail_d_mm=79.0  FROZEN succ=0.020 d_mm=116.2
+  [intended] seed=109 tail_succ=0.133 tail_d_mm=90.3  FROZEN succ=0.000 d_mm=126.4
+intended: eta=3.0 gravity=-9.81 tail_succ=0.118 tail_d_mm=89.8  FROZEN_succ=0.025 FROZEN_d_mm=117.7 (10 seeds)
+  [vector] seed=100 tail_succ=0.087 tail_d_mm=73.3  FROZEN succ=0.020 d_mm=95.1
+  [vector] seed=101 tail_succ=0.060 tail_d_mm=75.7  FROZEN succ=0.015 d_mm=90.0
+  [vector] seed=102 tail_succ=0.087 tail_d_mm=68.6  FROZEN succ=0.030 d_mm=94.9
+  [vector] seed=103 tail_succ=0.093 tail_d_mm=68.8  FROZEN succ=0.020 d_mm=97.1
+  [vector] seed=104 tail_succ=0.053 tail_d_mm=72.0  FROZEN succ=0.035 d_mm=91.2
+  [vector] seed=105 tail_succ=0.120 tail_d_mm=65.8  FROZEN succ=0.055 d_mm=91.3
+  [vector] seed=106 tail_succ=0.060 tail_d_mm=76.3  FROZEN succ=0.025 d_mm=95.7
+  [vector] seed=107 tail_succ=0.107 tail_d_mm=65.3  FROZEN succ=0.020 d_mm=91.2
+  [vector] seed=108 tail_succ=0.093 tail_d_mm=77.3  FROZEN succ=0.005 d_mm=105.6
+  [vector] seed=109 tail_succ=0.073 tail_d_mm=70.3  FROZEN succ=0.005 d_mm=89.2
+vector: eta=0.03 gravity=-9.81 tail_succ=0.083 tail_d_mm=71.3  FROZEN_succ=0.023 FROZEN_d_mm=94.1 (10 seeds)
+[video] intended: runs/20261129-133521_physics_full_gravity/video/intended.mp4 (1/6 episodes reached the target)
+[video] vector: runs/20261129-133521_physics_full_gravity/video/vector.mp4 (0/6 episodes reached the target)
+
+[run] total wall time: 1467.0s

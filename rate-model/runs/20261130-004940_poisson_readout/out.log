@@ -1,0 +1,16 @@
+[run] config=poisson_readout.py kind=credit_scaling run_dir=runs/20261130-004940_poisson_readout smoke=False
+n_links=2 variant=          intended  succ= 45.6%(+/- 3.9)  d=0.2050  [done]
+n_links=2 variant=            vector  succ= 68.6%(+/- 4.3)  d=0.1832  [done]
+n_links=3 variant=          intended  succ= 36.6%(+/- 9.4)  d=0.2968  [done]
+n_links=3 variant=            vector  succ= 24.2%(+/- 2.8)  d=0.3332  [done]
+n_links=4 variant=          intended  succ= 18.4%(+/- 6.5)  d=0.6344  [done]
+n_links=4 variant=            vector  succ= 33.1%(+/-13.9)  d=0.3431  [done]
+n_links=5 variant=          intended  succ=  4.7%(+/- 2.6)  d=1.4801  [done]
+n_links=5 variant=            vector  succ= 24.9%(+/- 6.5)  d=0.5374  [done]
+n_links=6 variant=          intended  succ=  1.6%(+/- 1.7)  d=2.9490  [done]
+n_links=6 variant=            vector  succ= 17.9%(+/- 6.5)  d=0.9402  [done]
+
+gap (vector-scalar) at n_links=2: 23.0
+gap (vector-scalar) at n_links=6: 16.3
+
+[run] total wall time: 98.4s

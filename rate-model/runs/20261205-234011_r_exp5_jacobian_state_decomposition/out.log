@@ -1,0 +1,70 @@
+[run] config=r_exp5_jacobian_state_decomposition.py kind=r_exp5_jacobian_state_decomposition run_dir=runs/20261205-234011_r_exp5_jacobian_state_decomposition smoke=False
+=== Part A: main decomposition factorial ===
+n_links=3 exact                        scalar= 56.3%  exact: geom= 28.6% direct= 98.3%  (21.3s elapsed)
+n_links=3 nonuniform_length=±0.01      scalar= 56.3%  jac_only: geom= 31.0% direct= 98.3%  state_only: geom= 26.5% direct= 98.3%  combined: geom= 29.0% direct= 98.3%  (67.6s elapsed)
+n_links=3 nonuniform_length=±0.02      scalar= 56.3%  jac_only: geom= 23.3% direct= 98.5%  state_only: geom= 19.3% direct= 98.3%  combined: geom= 25.7% direct= 98.5%  (113.7s elapsed)
+n_links=3 nonuniform_length=±0.05      scalar= 56.3%  jac_only: geom= 29.2% direct= 98.6%  state_only: geom= 27.2% direct= 98.1%  combined: geom= 24.9% direct= 98.5%  (159.7s elapsed)
+n_links=3 nonuniform_length=±0.1       scalar= 56.3%  jac_only: geom= 23.1% direct= 98.7%  state_only: geom= 37.4% direct= 95.5%  combined: geom= 43.4% direct= 94.7%  (202.7s elapsed)
+n_links=3 nonuniform_length=±0.25      scalar= 56.3%  jac_only: geom= 23.2% direct= 98.8%  state_only: geom= 19.5% direct= 76.4%  combined: geom= 33.3% direct= 81.0%  (246.0s elapsed)
+n_links=3 nonuniform_length=±0.5       scalar= 56.3%  jac_only: geom= 45.1% direct= 99.3%  state_only: geom= 13.1% direct= 32.3%  combined: geom= 25.6% direct= 45.4%  (288.4s elapsed)
+n_links=3 angle=+0.01                  scalar= 56.3%  jac_only: geom= 24.2% direct= 98.5%  state_only: geom= 26.6% direct= 78.8%  combined: geom= 36.9% direct= 78.3%  (329.9s elapsed)
+n_links=3 angle=+0.02                  scalar= 56.3%  jac_only: geom= 24.0% direct= 99.3%  state_only: geom= 21.7% direct= 46.2%  combined: geom= 27.5% direct= 45.8%  (371.5s elapsed)
+n_links=3 angle=+0.05                  scalar= 56.3%  jac_only: geom= 23.0% direct= 99.9%  state_only: geom= 16.9% direct= 23.2%  combined: geom= 20.7% direct= 22.9%  (413.8s elapsed)
+n_links=3 angle=+0.1                   scalar= 56.3%  jac_only: geom= 13.5% direct=100.0%  state_only: geom= 10.3% direct=  0.0%  combined: geom=  2.5% direct=  0.0%  (458.1s elapsed)
+n_links=3 angle=+0.3                   scalar= 56.3%  jac_only: geom=  0.0% direct= 76.2%  state_only: geom=  0.0% direct=  0.0%  combined: geom=  0.0% direct=  0.0%  (503.7s elapsed)
+n_links=5 exact                        scalar=  6.7%  exact: geom= 39.1% direct= 56.2%  (525.8s elapsed)
+n_links=5 nonuniform_length=±0.01      scalar=  6.7%  jac_only: geom= 40.2% direct= 56.1%  state_only: geom= 41.1% direct= 56.1%  combined: geom= 37.5% direct= 55.8%  (571.3s elapsed)
+n_links=5 nonuniform_length=±0.02      scalar=  6.7%  jac_only: geom= 44.1% direct= 55.3%  state_only: geom= 36.0% direct= 56.2%  combined: geom= 40.0% direct= 55.5%  (616.9s elapsed)
+n_links=5 nonuniform_length=±0.05      scalar=  6.7%  jac_only: geom= 43.1% direct= 55.6%  state_only: geom= 37.9% direct= 56.0%  combined: geom= 38.0% direct= 55.5%  (662.4s elapsed)
+n_links=5 nonuniform_length=±0.1       scalar=  6.7%  jac_only: geom= 39.5% direct= 56.5%  state_only: geom= 31.6% direct= 54.8%  combined: geom= 31.1% direct= 55.2%  (707.9s elapsed)
+n_links=5 nonuniform_length=±0.25      scalar=  6.7%  jac_only: geom= 38.5% direct= 58.5%  state_only: geom= 24.5% direct= 36.2%  combined: geom= 22.5% direct= 41.6%  (753.8s elapsed)
+n_links=5 nonuniform_length=±0.5       scalar=  6.7%  jac_only: geom= 18.9% direct= 62.1%  state_only: geom=  7.3% direct= 20.5%  combined: geom= 15.1% direct= 29.3%  (800.8s elapsed)
+n_links=5 angle=+0.01                  scalar=  6.7%  jac_only: geom= 38.3% direct= 57.6%  state_only: geom= 36.9% direct= 26.5%  combined: geom= 35.3% direct= 23.3%  (845.4s elapsed)
+n_links=5 angle=+0.02                  scalar=  6.7%  jac_only: geom= 44.1% direct= 61.5%  state_only: geom= 32.5% direct= 32.9%  combined: geom= 41.7% direct= 31.7%  (890.2s elapsed)
+n_links=5 angle=+0.05                  scalar=  6.7%  jac_only: geom= 34.0% direct= 60.3%  state_only: geom= 16.6% direct=  0.0%  combined: geom= 27.9% direct=  0.0%  (935.6s elapsed)
+n_links=5 angle=+0.1                   scalar=  6.7%  jac_only: geom= 27.1% direct= 56.1%  state_only: geom=  6.1% direct=  0.0%  combined: geom= 12.7% direct=  0.0%  (982.3s elapsed)
+n_links=5 angle=+0.3                   scalar=  6.7%  jac_only: geom=  0.0% direct=  0.0%  state_only: geom=  0.0% direct=  0.0%  combined: geom=  0.0% direct=  0.0%  (1030.3s elapsed)
+
+=== Part B0: instantaneous (training-free) uniform-scale check ===
+[instantaneous check] n_links=3: max|d_exact - d_jac_only| over 12000 random (q,target,scale) draws = 2.054e-15
+[instantaneous check] n_links=5: max|d_exact - d_jac_only| over 12000 random (q,target,scale) draws = 1.263e-15
+
+=== Part B: uniform-scale sanity check (jac_only), full training ===
+[sanity] n_links=3 uniform_length_scale=0.5     max|Δw| over seeds = 0.000e+00  (20.0s elapsed)
+[sanity] n_links=3 uniform_length_scale=0.75    max|Δw| over seeds = 5.664e+01  (39.9s elapsed)
+[sanity] n_links=3 uniform_length_scale=0.9     max|Δw| over seeds = 8.296e+01  (59.8s elapsed)
+[sanity] n_links=3 uniform_length_scale=1.1     max|Δw| over seeds = 5.086e+01  (79.8s elapsed)
+[sanity] n_links=3 uniform_length_scale=1.25    max|Δw| over seeds = 8.138e+01  (99.8s elapsed)
+[sanity] n_links=3 uniform_length_scale=1.5     max|Δw| over seeds = 5.664e+01  (119.7s elapsed)
+[sanity] n_links=5 uniform_length_scale=0.5     max|Δw| over seeds = 0.000e+00  (141.6s elapsed)
+[sanity] n_links=5 uniform_length_scale=0.75    max|Δw| over seeds = 7.708e+01  (163.4s elapsed)
+[sanity] n_links=5 uniform_length_scale=0.9     max|Δw| over seeds = 7.784e+01  (185.3s elapsed)
+[sanity] n_links=5 uniform_length_scale=1.1     max|Δw| over seeds = 1.098e+02  (207.2s elapsed)
+[sanity] n_links=5 uniform_length_scale=1.25    max|Δw| over seeds = 1.305e+02  (229.0s elapsed)
+[sanity] n_links=5 uniform_length_scale=1.5     max|Δw| over seeds = 7.708e+01  (250.9s elapsed)
+
+=== Part C: exploratory-deterministic ablation ===
+[partC] n_links=2 variant=squared                    succ(r=0.05)= 53.8%  (8.5s elapsed)
+[partC] n_links=2 variant=deterministic              succ(r=0.05)= 53.9%  (16.1s elapsed)
+[partC] n_links=2 variant=signed                     succ(r=0.05)=  1.2%  (26.5s elapsed)
+[partC] n_links=2 variant=exploratory_deterministic  succ(r=0.05)= 55.4%  (34.7s elapsed)
+[partC] n_links=3 variant=squared                    succ(r=0.05)= 28.6%  (44.5s elapsed)
+[partC] n_links=3 variant=deterministic              succ(r=0.05)= 19.2%  (53.9s elapsed)
+[partC] n_links=3 variant=signed                     succ(r=0.05)=  0.0%  (64.8s elapsed)
+[partC] n_links=3 variant=exploratory_deterministic  succ(r=0.05)= 18.1%  (74.5s elapsed)
+[partC] n_links=4 variant=squared                    succ(r=0.05)= 33.8%  (84.7s elapsed)
+[partC] n_links=4 variant=deterministic              succ(r=0.05)= 52.7%  (94.2s elapsed)
+[partC] n_links=4 variant=signed                     succ(r=0.05)=  0.7%  (105.5s elapsed)
+[partC] n_links=4 variant=exploratory_deterministic  succ(r=0.05)= 61.7%  (115.0s elapsed)
+[partC] n_links=5 variant=squared                    succ(r=0.05)= 39.1%  (125.8s elapsed)
+[partC] n_links=5 variant=deterministic              succ(r=0.05)= 49.7%  (135.3s elapsed)
+[partC] n_links=5 variant=signed                     succ(r=0.05)=  0.2%  (147.1s elapsed)
+[partC] n_links=5 variant=exploratory_deterministic  succ(r=0.05)= 49.2%  (157.0s elapsed)
+[partC] n_links=6 variant=squared                    succ(r=0.05)= 27.4%  (168.5s elapsed)
+[partC] n_links=6 variant=deterministic              succ(r=0.05)= 44.5%  (178.6s elapsed)
+[partC] n_links=6 variant=signed                     succ(r=0.05)=  0.0%  (190.8s elapsed)
+[partC] n_links=6 variant=exploratory_deterministic  succ(r=0.05)= 40.2%  (201.4s elapsed)
+
+total wall time: 1483.3s
+
+[run] total wall time: 1483.3s
