@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "A Model-Dependence Trade in Per-Joint Credit for Multi-Joint Reaching: code and results"
+authors:
+  - family-names: Markov
+    given-names: Borislav
+    orcid: "https://orcid.org/0009-0001-9785-367X"
+    affiliation: "Institute of Information and Communication Technologies, Bulgarian Academy of Sciences"
+license: MIT
+repository-code: "https://github.com/neuro-rl/vector-dopamine-reaching"
+version: "1.0.0"
+doi: "10.5281/zenodo.25384952"

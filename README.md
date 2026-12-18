@@ -7,6 +7,8 @@ Multi-Joint Reaching."**
 Institute of Information and Communication Technologies, Bulgarian Academy of
 Sciences, Sofia, Bulgaria — borisslav.markov@iict.bas.bg
 
+Archived version used for the paper: https://doi.org/10.5281/zenodo.25384952
+
 ## What this is about
 
 A simulated arm with two to six joints has to reach a target. The question is
